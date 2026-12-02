@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PMBA Tático — Questões Certo ou Errado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy-950:#08162c;
+  --navy-900:#0f274c;
+  --navy-800:#173a70;
+  --navy-700:#214f96;
+  --gold:#d9a426;
+  --gold-soft:rgba(217,164,38,.14);
+  --bg:#eef2f7;
+  --surface:#ffffff;
+  --surface-2:#f7f9fc;
+  --text:#101828;
+  --muted:#475467;
+  --border:#dde4ee;
+  --ok:#16803c;
+  --ok-bg:#ecfdf3;
+  --ok-border:#86efac;
+  --err:#b42318;
+  --err-bg:#fef3f2;
+  --err-border:#fca5a5;
+  --shadow:0 10px 28px rgba(15,39,76,.07);
+  --shadow-sm:0 2px 8px rgba(15,39,76,.05);
+  --radius:16px;
+  --radius-sm:10px;
+}
+
+*{box-sizing:border-box;font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  min-height:100vh;
+  background:
+    radial-gradient(circle at top right, rgba(23,58,112,.08), transparent 42%),
+    radial-gradient(circle at bottom left, rgba(217,164,38,.08), transparent 38%),
+    var(--bg);
+  color:var(--text);
+  line-height:1.5;
+}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(8px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+.animar{animation:fadeUp .24s ease-out}
+
+/* Cabeçalho Tático */
+header{
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 65%, var(--navy-800) 100%);
+  color:#fff;
+  border-bottom:3px solid var(--gold);
+  box-shadow:0 6px 20px rgba(8,22,44,.18);
+}
+
+.topo-interno{
+  max-width:920px;
+  margin:0 auto;
+  padding:14px 18px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.marca{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.escudo{
+  width:40px;
+  height:40px;
+  border-radius:11px;
+  background:linear-gradient(160deg, var(--navy-700), var(--navy-950));
+  border:1.5px solid var(--gold);
+  display:grid;
+  place-items:center;
+  color:var(--gold);
+  font-weight:800;
+  font-size:13px;
+  letter-spacing:.5px;
+  box-shadow:0 4px 12px rgba(0,0,0,.25);
+  flex-shrink:0;
+}
+
+.marca-texto h1{
+  margin:0;
+  font-size:18px;
+  font-weight:800;
+  letter-spacing:.3px;
+}
+
+.marca-texto h1 span{color:var(--gold)}
+.marca-texto small{
+  display:block;
+  font-size:11px;
+  color:#cbd5e1;
+  letter-spacing:.6px;
+  text-transform:uppercase;
+}
+
+nav{
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:6px;
+}
+
+nav button{
+  background:rgba(255,255,255,.08);
+  color:#e2e8f0;
+  border:1px solid rgba(255,255,255,.12);
+  padding:8px 13px;
+  border-radius:999px;
+  cursor:pointer;
+  font-size:13.5px;
+  font-weight:600;
+  transition:all .18s ease;
+}
+
+nav button:hover{
+  background:rgba(255,255,255,.16);
+  color:#fff;
+  transform:translateY(-1px);
+}
+
+nav button.ativo{
+  background:var(--gold);
+  color:var(--navy-950);
+  border-color:var(--gold);
+  box-shadow:0 4px 12px rgba(217,164,38,.35);
+}
+
+nav button.sair-btn{
+  background:transparent;
+  border-color:rgba(252,165,165,.35);
+  color:#fecaca;
+}
+
+nav button.sair-btn:hover{
+  background:rgba(217,69,61,.2);
+  color:#fff;
+}
+
+/* Conteúdo */
+main{
+  max-width:920px;
+  margin:26px auto 44px;
+  padding:0 16px;
+}
+
+.oculto{display:none!important}
+
+.caixa{
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:24px;
+  box-shadow:var(--shadow);
+  margin-bottom:18px;
+  animation:fadeUp .24s ease-out;
+}
+
+.caixa h2{
+  margin:0 0 6px;
+  font-size:21px;
+  font-weight:800;
+  color:var(--navy-900);
+}
+
+.caixa h3{
+  margin:0 0 12px;
+  font-size:16px;
+  font-weight:700;
+  color:var(--navy-900);
+}
+
+.subtexto{
+  margin:0 0 16px;
+  color:var(--muted);
+  font-size:14.5px;
+}
+
+input,select{
+  width:100%;
+  padding:12px 14px;
+  border:1.5px solid #cbd5e1;
+  border-radius:var(--radius-sm);
+  font-size:15px;
+  background:var(--surface-2);
+  color:var(--text);
+  margin:8px 0 14px;
+  transition:border-color .18s ease, box-shadow .18s ease, background .18s ease;
+}
+
+input:focus,select:focus{
+  outline:none;
+  border-color:var(--navy-700);
+  background:#fff;
+  box-shadow:0 0 0 4px rgba(33,79,150,.12);
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  background:linear-gradient(180deg, var(--navy-700), var(--navy-800));
+  color:#fff;
+  border:0;
+  padding:12px 20px;
+  border-radius:var(--radius-sm);
+  cursor:pointer;
+  font-size:15px;
+  font-weight:700;
+  margin:4px 8px 4px 0;
+  box-shadow:0 4px 12px rgba(23,58,112,.18);
+  transition:transform .15s ease, box-shadow .15s ease, filter .15s ease;
+}
+
+.btn:hover{
+  transform:translateY(-1.5px);
+  box-shadow:0 6px 16px rgba(23,58,112,.25);
+  filter:brightness(1.04);
+}
+
+.btn:active{transform:translateY(0)}
+
+.btn.verde{
+  background:linear-gradient(180deg, #1b9649, var(--ok));
+  box-shadow:0 4px 12px rgba(22,128,60,.22);
+  min-width:136px;
+}
+
+.btn.verm{
+  background:linear-gradient(180deg, #d92d20, var(--err));
+  box-shadow:0 4px 12px rgba(180,35,24,.22);
+  min-width:136px;
+}
+
+.btn.cinza{
+  background:#64748b;
+  box-shadow:0 4px 10px rgba(100,116,139,.18);
+}
+
+.btn.claro{
+  background:var(--surface-2);
+  color:var(--navy-900);
+  border:1px solid #cbd5e1;
+  box-shadow:var(--shadow-sm);
+}
+
+.btn.claro:hover{background:#eef2f7}
+
+/* Barra superior do cartão */
+.meta-topo{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-bottom:12px;
+}
+
+.tag{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  background:var(--navy-900);
+  color:#fff;
+  padding:5px 12px;
+  border-radius:999px;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.3px;
+}
+
+.tag::before{
+  content:"";
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  background:var(--gold);
+}
+
+.contador{
+  font-size:13.5px;
+  font-weight:600;
+  color:var(--muted);
+}
+
+.trilha-progresso{
+  height:6px;
+  background:#e2e8f0;
+  border-radius:999px;
+  overflow:hidden;
+  margin-bottom:16px;
+}
+
+.trilha-progresso div{
+  height:100%;
+  background:linear-gradient(90deg, var(--navy-700), var(--gold));
+  transition:width .28s ease;
+}
+
+/* Cartão da afirmação */
+.cartao{
+  min-height:175px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  font-size:20px;
+  font-weight:500;
+  line-height:1.55;
+  padding:28px 24px;
+  border:1.5px solid #cbd5e1;
+  border-top:4px solid var(--navy-800);
+  border-radius:14px;
+  background:linear-gradient(180deg, #ffffff 0%, #f9fbfe 100%);
+  margin:10px 0 18px;
+  box-shadow:inset 0 1px 0 #fff;
+}
+
+.acoes-julgamento{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  align-items:center;
+}
+
+.atalho-dica{
+  font-size:12.5px;
+  color:var(--muted);
+  margin-top:10px;
+}
+
+/* Feedback Certo / Errado */
+.feedback{
+  padding:18px 20px;
+  border-radius:12px;
+  margin-top:16px;
+  border:1px solid transparent;
+  border-left-width:6px;
+  animation:fadeUp .2s ease-out;
+}
+
+.feedback.ok{
+  background:var(--ok-bg);
+  border-color:var(--ok-border);
+  border-left-color:var(--ok);
+  color:#14532d;
+}
+
+.feedback.err{
+  background:var(--err-bg);
+  border-color:var(--err-border);
+  border-left-color:var(--err);
+  color:#7f1d1d;
+}
+
+.feedback b{
+  font-size:16.5px;
+  display:block;
+  margin-bottom:6px;
+}
+
+.feedback .explicacao{
+  font-size:14.5px;
+  color:inherit;
+  opacity:.95;
+}
+
+.aviso-salvo{
+  font-size:12.5px;
+  font-weight:600;
+  margin-top:10px;
+  opacity:.85;
+}
+
+/* Painel de progresso */
+.grade{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:12px;
+  text-align:center;
+  margin-top:14px;
+}
+
+.stat-card{
+  background:var(--surface-2);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:16px 12px;
+}
+
+.stat-card b{
+  display:block;
+  font-size:28px;
+  font-weight:800;
+  color:var(--navy-900);
+  line-height:1.15;
+}
+
+.stat-card span{
+  font-size:12.5px;
+  font-weight:600;
+  color:var(--muted);
+  text-transform:uppercase;
+  letter-spacing:.4px;
+}
+
+.stat-card.ok-card b{color:var(--ok)}
+.stat-card.err-card b{color:var(--err)}
+
+.linha{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  margin:14px 0 6px;
+  font-size:14px;
+  font-weight:600;
+}
+
+.linha small{
+  color:var(--muted);
+  font-weight:500;
+}
+
+.barra{
+  background:#e2e8f0;
+  border-radius:999px;
+  height:11px;
+  overflow:hidden;
+}
+
+.barra div{
+  height:100%;
+  background:linear-gradient(90deg, var(--navy-700), #1b9649);
+  border-radius:999px;
+  transition:width .35s ease;
+}
+
+@media (max-width:600px){
+  .cartao{font-size:18px;padding:20px 16px;min-height:150px}
+  .caixa{padding:18px}
+  .btn.verde,.btn.verm{flex:1 1 120px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="topo-interno">
+    <div class="marca">
+      <div class="escudo">PMBA</div>
+      <div class="marca-texto">
+        <h1>Estudos <span>PMBA</span></h1>
+        <small>Treino Tático • Certo ou Errado</small>
+      </div>
+    </div>
+    <nav id="menu" class="oculto">
+      <button onclick="mostrar('hoje')" id="b-hoje">Hoje</button>
+      <button onclick="mostrar('materia')" id="b-materia">Matérias</button>
+      <button onclick="mostrar('revisao')" id="b-revisao">Revisão</button>
+      <button onclick="mostrar('painel')" id="b-painel">Progresso</button>
+      <button onclick="sair()" class="sair-btn">Sair</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="tela-login" class="caixa">
+    <h2>Acesso do Candidato</h2>
+    <p class="subtexto">Digite seu nome de usuário ou matrícula. Se for o primeiro acesso, o perfil é criado automaticamente e fica salvo neste navegador.</p>
+    <input id="usuario" placeholder="Ex.: amanda_pmba" onkeydown="if(event.key==='Enter') entrar()">
+    <button class="btn" onclick="entrar()">Iniciar Estudos</button>
+  </section>
+
+  <section id="tela-hoje" class="oculto"></section>
+  <section id="tela-materia" class="oculto"></section>
+  <section id="tela-revisao" class="oculto"></section>
+  <section id="tela-painel" class="oculto"></section>
+</main>
+
+<script>
+const BANCO = [
+// PORTUGUÊS
+{m:"Português",p:"Em 'Ele correu rapidamente', a palavra 'rapidamente' é um advérbio de modo.",c:true,r:"Certo. Advérbios são invariáveis e modificam o verbo indicando circunstância (neste caso, de modo)."},
+{m:"Português",p:"Ocorre crase na fusão da preposição 'a' com o artigo 'a', como em 'Fui à escola'.",c:true,r:"Certo. 'Ir' pede preposição 'a' e 'escola' admite artigo 'a': a + a = à."},
+{m:"Português",p:"O sujeito oculto (elíptico) não aparece na frase, mas pode ser identificado pela desinência verbal, como em 'Cheguei cedo'.",c:true,r:"Certo. Em 'Cheguei cedo', a terminação '-ei' indica o sujeito 'eu'."},
+{m:"Português",p:"'Mal' é o antônimo de 'bom', enquanto 'mau' é o antônimo de 'bem'.",c:false,r:"Errado. É o inverso: 'mal' opõe-se a 'bem'; 'mau' opõe-se a 'bom'."},
+{m:"Português",p:"Deve-se usar vírgula entre o sujeito e o verbo mesmo quando não há termo intercalado.",c:false,r:"Errado. Não se separa por vírgula sujeito de verbo nem verbo de seu complemento sem intercalação."},
+{m:"Português",p:"Orações coordenadas são sintaticamente independentes e podem ser ligadas por conjunções como 'e', 'mas', 'ou' e 'logo'.",c:true,r:"Certo. Cada oração coordenada tem sentido próprio e liga-se sem dependência sintática de subordinação."},
+{m:"Português",p:"Na frase 'Não me disseram', ocorre próclise por causa da palavra atrativa 'Não'.",c:true,r:"Certo. Palavras de sentido negativo atraem o pronome oblíquo átono para antes do verbo."},
+{m:"Português",p:"Substantivo coletivo é uma palavra no plural que indica um grupo de seres da mesma espécie.",c:false,r:"Errado. O substantivo coletivo fica no singular e designa um conjunto de seres da mesma espécie (ex.: 'matilha')."},
+{m:"Português",p:"'Enxame', 'colmeia' e 'cortiço' são coletivos de abelhas.",c:true,r:"Certo. Todos esses substantivos coletivos designam agrupamentos de abelhas."},
+{m:"Português",p:"O plural de 'cidadão' é 'cidadões'.",c:false,r:"Errado. O plural correto de 'cidadão' é 'cidadãos'."},
+{m:"Português",p:"O plural de 'alemão' é 'alemães'.",c:true,r:"Certo. 'Alemão' faz o plural em '-ães'."},
+{m:"Português",p:"Em 'cidade-satélite', apenas o primeiro elemento vai para o plural ('cidades-satélite').",c:false,r:"Errado. Como são dois substantivos (substantivo + substantivo), ambos vão para o plural: 'cidades-satélites'."},
+{m:"Português",p:"O superlativo absoluto sintético de 'amigo' é 'amicíssimo' e o de 'pobre' é 'paupérrimo'.",c:true,r:"Certo. Ambas as formas eruditas estão corretas ('difícil' faz 'dificílimo')."},
+{m:"Português",p:"O numeral ordinal correspondente a 80 é 'octogésimo' e o de 100 é 'centésimo'.",c:true,r:"Certo. 80º = octogésimo; 100º = centésimo."},
+{m:"Português",p:"O pronome oblíquo 'lhe' exerce, via de regra, função de objeto indireto.",c:true,r:"Certo. 'Lhe/lhes' costumam atuar como objeto indireto (ex.: 'Entreguei-lhe o documento')."},
+{m:"Português",p:"O pronome relativo 'cujo' indica posse, concorda com o antecedente e exige artigo depois dele.",c:false,r:"Errado. 'Cujo' indica posse, concorda em gênero e número com o consequente (o termo que vem depois) e NÃO admite artigo."},
+{m:"Português",p:"Usa-se 'aonde' quando há ideia de movimento/destino ('a + onde'), como em 'Aonde você vai?'.",c:true,r:"Certo. O verbo 'ir' pede preposição 'a', formando 'aonde'."},
+{m:"Português",p:"Na norma culta, 'este' refere-se ao que está próximo de quem fala, e 'esse', ao que está próximo de quem ouve.",c:true,r:"Certo. 'Este' = 1ª pessoa; 'esse' = 2ª pessoa."},
+{m:"Português",p:"O modo subjuntivo expressa certeza ou fato real, enquanto o indicativo expressa dúvida ou hipótese.",c:false,r:"Errado. É o contrário: o indicativo expressa certeza/fato, e o subjuntivo expressa dúvida, desejo ou hipótese."},
+{m:"Português",p:"O verbo 'pôr' e seus derivados pertencem à 2ª conjugação.",c:true,r:"Certo. Historicamente, 'pôr' vem de 'poer', integrando a 2ª conjugação."},
+{m:"Português",p:"Na frase 'Assisti ao filme', o verbo 'assistir' no sentido de ver é transitivo indireto regido por 'a'.",c:true,r:"Certo. No sentido de presenciar/ver, 'assistir' é transitivo indireto com preposição 'a'."},
+{m:"Português",p:"O verbo 'obedecer' é transitivo direto e não exige preposição.",c:false,r:"Errado. 'Obedecer' é transitivo indireto e rege a preposição 'a' ('obedecer a algo/alguém')."},
+{m:"Português",p:"Na norma culta, diz-se 'Prefiro café a chá', sem usar 'do que' ou 'mais'.",c:true,r:"Certo. 'Preferir' rege a preposição 'a' e dispensa intensificadores como 'mais' ou 'do que'."},
+{m:"Português",p:"No sentido de desejar ou almejar, os verbos 'aspirar' e 'visar' são transitivos indiretos regidos por 'a'.",c:true,r:"Certo. Ex.: 'Aspiro a um bom cargo' e 'Visamos ao sucesso'."},
+{m:"Português",p:"'Porém' indica conclusão, enquanto 'portanto' indica oposição.",c:false,r:"Errado. 'Porém' é adversativa (oposição/contraste); 'portanto' é conclusiva (conclusão)."},
+{m:"Português",p:"A conjunção 'embora' introduz ideia concessiva e exige o verbo no modo subjuntivo.",c:true,r:"Certo. Ex.: 'Embora chova, sairemos'."},
+{m:"Português",p:"Na oração 'Bateram à porta', há oração sem sujeito.",c:false,r:"Errado. Há sujeito indeterminado ('Bateram' na 3ª pessoa do plural sem referência explícita)."},
+{m:"Português",p:"O verbo 'haver' no sentido de 'existir' é impessoal e fica na 3ª pessoa do singular, como em 'Havia muitas pessoas'.",c:true,r:"Certo. Por ser impessoal, não concorda com o termo que o acompanha."},
+{m:"Português",p:"O verbo 'fazer' indicando tempo decorrido vai para o plural em 'Fazem dois anos que ele saiu'.",c:false,r:"Errado. Indicando tempo decorrido, 'fazer' é impessoal e fica no singular: 'Faz dois anos...'."},
+{m:"Português",p:"O vocativo é usado para chamar ou interpelar alguém e fica isolado por vírgula, como em 'Soldado, venha aqui'.",c:true,r:"Certo. O vocativo não possui função sintática de sujeito ou complemento e é separado por vírgula."},
+{m:"Português",p:"Na oração adjetiva explicativa, há vírgulas; na restritiva, não há vírgulas.",c:true,r:"Certo. A explicativa apenas acrescenta informação geral (entre vírgulas); a restritiva delimita o sentido (sem vírgulas)."},
+{m:"Português",p:"Em 'Ela está meio cansada', a palavra 'meio' varia para 'meia' por concordar com 'ela'.",c:false,r:"Errado. Quando 'meio' funciona como advérbio (= um pouco), é invariável: 'meio cansada'."},
+{m:"Português",p:"A expressão 'em anexo' é invariável, mas o adjetivo 'anexo' concorda em gênero e número com o substantivo ('Seguem anexas as fotos').",c:true,r:"Certo. Como adjetivo, 'anexo' concorda; na locução 'em anexo', permanece invariável."},
+{m:"Português",p:"Há crase obrigatória antes de verbos e antes de palavras masculinas sem expressão subentendida.",c:false,r:"Errado. Não ocorre crase antes de verbo nem antes de palavra masculina (salvo locuções como 'à moda de')."},
+{m:"Português",p:"Antes de horas determinadas há crase, como em 'Saí às oito horas'.",c:true,r:"Certo. 'Às' resulta da fusão da preposição 'a' com o artigo definido feminino plural 'as'."},
+{m:"Português",p:"Todas as palavras proparoxítonas são acentuadas graficamente.",c:true,r:"Certo. É uma regra absoluta da acentuação gráfica na língua portuguesa."},
+{m:"Português",p:"Em 'sa-ú-de' ocorre hiato, pois há encontro de duas vogais em sílabas separadas.",c:true,r:"Certo. Na separação silábica, 'a' e 'ú' ficam em sílabas distintas."},
+{m:"Português",p:"'Há' indica tempo passado ('há dois anos'), enquanto 'a' pode indicar tempo futuro ou distância ('daqui a dois anos').",c:true,r:"Certo. Essa distinção é muito cobrada em provas."},
+{m:"Português",p:"'Infringir' significa violar ou desrespeitar uma lei/norma, enquanto 'infligir' significa aplicar uma pena ou castigo.",c:true,r:"Certo. São palavras parônimas com sentidos distintos."},
+{m:"Português",p:"Na metonímia há comparação implícita sem conectivo, como em 'Ele é uma fera'.",c:false,r:"Errado. Isso é metáfora. A metonímia substitui um termo por outro com relação de proximidade (ex.: ler o autor pela obra)."},
+
+// MATEMÁTICA
+{m:"Matemática",p:"20% de 350 é igual a 70.",c:true,r:"Certo. 0,20 × 350 = 70."},
+{m:"Matemática",p:"A fórmula dos juros simples é J = C × i × t (capital × taxa × tempo).",c:true,r:"Certo. Lembrando que taxa (i) e tempo (t) devem estar na mesma unidade."},
+{m:"Matemática",p:"O mínimo múltiplo comum (MMC) entre 12 e 18 é 24.",c:false,r:"Errado. O MMC de 12 e 18 é 36."},
+{m:"Matemática",p:"Se 5 operários fazem uma obra em 12 dias, 10 operários (com mesmo ritmo) farão a mesma obra em 6 dias.",c:true,r:"Certo. O número de operários e o tempo são grandezas inversamente proporcionais: dobrando os operários, o tempo cai pela metade."},
+{m:"Matemática",p:"A área de um círculo de raio 3 é 9π.",c:true,r:"Certo. Área = π × r² = π × 3² = 9π (aproximadamente 28,27)."},
+{m:"Matemática",p:"A média aritmética simples de 4, 8 e 12 é 8.",c:true,r:"Certo. (4 + 8 + 12) / 3 = 24 / 3 = 8."},
+{m:"Matemática",p:"A soma das frações 3/4 + 1/2 é igual a 4/6.",c:false,r:"Errado. 3/4 + 2/4 = 5/4 (ou 1,25)."},
+{m:"Matemática",p:"15% de 200 é igual a 30.",c:true,r:"Certo. 0,15 × 200 = 30."},
+{m:"Matemática",p:"8% de 450 é igual a 36.",c:true,r:"Certo. 0,08 × 450 = 36."},
+
+// INFORMÁTICA
+{m:"Informática",p:"No Windows, Ctrl + C copia e Ctrl + V cola o conteúdo selecionado.",c:true,r:"Certo. São atalhos padrão da área de transferência no Windows."},
+{m:"Informática",p:"Phishing é um tipo de ataque/golpe que busca enganar o usuário para obter dados pessoais, credenciais ou senhas.",c:true,r:"Certo. Costuma ocorrer por e-mails, mensagens ou páginas falsas que imitam serviços legítimos."},
+{m:"Informática",p:"A memória RAM armazena dados permanentemente mesmo após desligar o computador, ao contrário do disco rígido.",c:false,r:"Errado. É o oposto: a RAM é volátil (perde os dados ao desligar), e o disco/SSD armazena de forma permanente."},
+{m:"Informática",p:"Um firewall atua filtrando o tráfego de rede e bloqueando acessos não autorizados.",c:true,r:"Certo. Ele controla o fluxo de dados com base em regras de segurança."},
+{m:"Informática",p:"O protocolo HTTPS transmite dados de forma criptografada, oferecendo maior segurança na comunicação web.",c:true,r:"Certo. Utiliza criptografia (TLS/SSL) para proteger os dados em trânsito."},
+{m:"Informática",p:"Backup é a criação de cópias de segurança dos dados para permitir recuperação em caso de perda ou falha.",c:true,r:"Certo. Manter backups regulares é fundamental para continuidade e segurança da informação."},
+
+// DIREITO PENAL
+{m:"Direito Penal",p:"Pelo princípio da legalidade (art. 1º do Código Penal), não há crime sem lei anterior que o defina, nem pena sem prévia cominação legal.",c:true,r:"Certo. 'Não há crime sem lei anterior que o defina. Não há pena sem prévia cominação legal.'"},
+{m:"Direito Penal",p:"Na teoria tripartida do crime, os elementos são: fato típico, ilicitude (antijuridicidade) e culpabilidade.",c:true,r:"Certo. Esses são os três substratos do crime na concepção tripartida."},
+{m:"Direito Penal",p:"Configura legítima defesa repelir, usando moderadamente dos meios necessários, injusta agressão, atual ou iminente, a direito próprio ou de outrem.",c:true,r:"Certo. É o que prevê o art. 25 do Código Penal."},
+{m:"Direito Penal",p:"Na culpa, o agente quer o resultado ou assume o risco de produzi-lo; no dolo, o resultado ocorre por negligência.",c:false,r:"Errado. É o inverso: dolo é vontade/assunção do risco; culpa envolve imprudência, negligência ou imperícia sem querer o resultado."},
+{m:"Direito Penal",p:"Há tentativa quando se inicia a execução do crime e ele não se consuma por circunstâncias alheias à vontade do agente.",c:true,r:"Certo. Art. 14, II, do Código Penal."},
+{m:"Direito Penal",p:"No concurso de pessoas, cada agente responde na medida de sua culpabilidade.",c:true,r:"Certo. Art. 29 do Código Penal."},
+
+// DIREITO CONSTITUCIONAL
+{m:"Direito Constitucional",p:"São fundamentos da República Federativa do Brasil: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, e pluralismo político.",c:true,r:"Certo. Estão elencados no art. 1º da Constituição Federal."},
+{m:"Direito Constitucional",p:"As polícias penais integram o rol de órgãos de segurança pública do art. 144 da Constituição Federal.",c:true,r:"Certo. O art. 144, inciso VI, inclui as polícias penais federal, estaduais e distrital."},
+{m:"Direito Constitucional",p:"Cabe às polícias civis a polícia ostensiva e a preservação da ordem pública.",c:false,r:"Errado. Isso cabe às polícias militares (art. 144, § 5º da CF); às polícias civis cabem as funções de polícia judiciária e apuração de infrações penais (exceto militares)."},
+{m:"Direito Constitucional",p:"O habeas corpus protege a liberdade de locomoção contra violência ou coação ilegal.",c:true,r:"Certo. Art. 5º, LXVIII, da Constituição Federal."},
+{m:"Direito Constitucional",p:"São Poderes da União, independentes e harmônicos entre si, o Legislativo, o Executivo e o Judiciário.",c:true,r:"Certo. Art. 2º da Constituição Federal."},
+{m:"Direito Constitucional",p:"Pela presunção de inocência, ninguém será considerado culpado até o trânsito em julgado de sentença penal condenatória.",c:true,r:"Certo. Art. 5º, LVII, da Constituição Federal."},
+
+// DIREITO ADMINISTRATIVO
+{m:"Direito Administrativo",p:"Os princípios expressos da Administração Pública no art. 37 da CF formam o mnemônico LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência.",c:true,r:"Certo. São os cinco princípios expressos no caput do art. 37."},
+{m:"Direito Administrativo",p:"O poder de polícia permite à Administração limitar ou disciplinar direitos individuais em prol do interesse público.",c:true,r:"Certo. É a atividade de condicionamento e limitação de direitos em favor da coletividade."},
+{m:"Direito Administrativo",p:"A revogação do ato administrativo ocorre por vício de ilegalidade, enquanto a anulação ocorre por conveniência e oportunidade.",c:false,r:"Errado. É o contrário: a anulação decorre de ilegalidade; a revogação decorre de conveniência e oportunidade (mérito administrativo)."},
+{m:"Direito Administrativo",p:"O abuso de poder divide-se em excesso de poder e desvio de finalidade.",c:true,r:"Certo. Excesso é agir além da competência; desvio é agir fora da finalidade pública."},
+{m:"Direito Administrativo",p:"O poder hierárquico existe entre órgãos/agentes de mesma hierarquia em relações de coordenação.",c:false,r:"Errado. O poder hierárquico pressupõe escalonamento vertical e subordinação dentro da mesma pessoa jurídica."},
+
+// IGUALDADE RACIAL E DE GÊNERO
+{m:"Igualdade Racial e de Gênero",p:"A Lei nº 12.288/2010 instituiu o Estatuto da Igualdade Racial.",c:true,r:"Certo. A Lei nº 12.288, de 20 de julho de 2010, é o Estatuto da Igualdade Racial."},
+{m:"Igualdade Racial e de Gênero",p:"A Lei Maria da Penha (Lei nº 11.340/2006) cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher.",c:true,r:"Certo. É o objetivo central da Lei nº 11.340/2006."},
+{m:"Igualdade Racial e de Gênero",p:"Segundo a Constituição Federal, a prática do racismo é crime afiançável e prescritível.",c:false,r:"Errado. O racismo é crime INAFIAÇÁVEL e IMPRESCRITÍVEL, sujeito à pena de reclusão (art. 5º, XLII, da CF)."},
+{m:"Igualdade Racial e de Gênero",p:"A Lei nº 7.716/1989 define os crimes resultantes de preconceito de raça ou de cor.",c:true,r:"Certo. É a chamada Lei do Racismo/Preconceito."},
+
+// HISTÓRIA
+{m:"História",p:"A Independência do Brasil ocorreu em 1822, e a Proclamação da República em 15 de novembro de 1889.",c:true,r:"Certo. Ambas as datas históricas estão corretas."},
+{m:"História",p:"A Conjuração Baiana (ou Revolta dos Alfaiates), em 1798, defendia pautas como igualdade social e abolição da escravidão.",c:true,r:"Certo. Teve forte participação popular e de artesãos/alfaiates em Salvador."},
+{m:"História",p:"A Lei Áurea foi assinada em 13 de maio de 1888.",c:true,r:"Certo. Aboliu formalmente a escravidão no Brasil."},
+{m:"História",p:"O 2 de Julho de 1823 marca a consolidação da independência na Bahia com a expulsão das tropas portuguesas de Salvador.",c:true,r:"Certo. É a data magna da independência do Brasil na Bahia."},
+
+// GEOGRAFIA
+{m:"Geografia",p:"A Bahia possui áreas de três biomas: Caatinga, Cerrado e Mata Atlântica.",c:true,r:"Certo. A Bahia é o único estado brasileiro com presença desses três biomas."},
+{m:"Geografia",p:"Salvador é a capital da Bahia e o rio São Francisco é o maior rio que corta o estado.",c:true,r:"Certo. O São Francisco atravessa o território baiano e é fundamental para a região."},
+{m:"Geografia",p:"O Brasil é dividido oficialmente em quatro regiões geográficas.",c:false,r:"Errado. O Brasil é dividido em cinco regiões: Norte, Nordeste, Centro-Oeste, Sudeste e Sul."},
+{m:"Geografia",p:"A Baía de Todos os Santos é a maior baía do Brasil e banha Salvador e municípios do Recôncavo Baiano.",c:true,r:"Certo. Destaca-se por sua extensão e importância histórica e econômica."},
+
+// LEGISLAÇÃO PM-BA
+{m:"Legislação PM-BA",p:"A Lei nº 7.990, de 27 de dezembro de 2001, dispõe sobre o Estatuto dos Policiais Militares do Estado da Bahia.",c:true,r:"Certo. É o Estatuto dos PMs da Bahia."},
+{m:"Legislação PM-BA",p:"A missão constitucional da Polícia Militar é a polícia ostensiva e a preservação da ordem pública.",c:true,r:"Certo. Prevista na Constituição Federal e na legislação estadual."},
+{m:"Legislação PM-BA",p:"A Polícia Militar da Bahia subordina-se ao Governador do Estado e é força auxiliar e reserva do Exército.",c:true,r:"Certo. Essa subordinação e condição de força auxiliar/reserva constam na legislação."}
+];
+
+BANCO.forEach((q, i) => q.id = i);
+const NOMES_MAT = [...new Set(BANCO.map(q => q.m))];
+let usuario = null, dados = null, fila = [], pos = 0, respondido = false, acertouAtual = false, escolhaAtual = null;
+let sessaoFeitas = 0, sessaoAcertos = 0;
+
+function chave(){ return "pmba_" + usuario; }
+function salvar(){ localStorage.setItem(chave(), JSON.stringify(dados)); }
+
+function embaralhar(lista){
+  const copia = lista.slice();
+  for(let i = copia.length - 1; i > 0; i--){
+    const j = Math.floor(Math.random() * (i + 1));
+    [copia[i], copia[j]] = [copia[j], copia[i]];
+  }
+  return copia;
+}
+
+function ativarSessao(nome){
+  usuario = nome;
+  localStorage.setItem("pmba_ultimo", nome);
+  dados = JSON.parse(localStorage.getItem(chave())) || {hist:{}, sorteio:[]};
+  document.getElementById("tela-login").classList.add("oculto");
+  document.getElementById("menu").classList.remove("oculto");
+  mostrar("hoje");
+}
+
+function entrar(){
+  const nome = document.getElementById("usuario").value.trim().toLowerCase();
+  if(!nome){ alert("Digite um nome de usuário."); return; }
+  ativarSessao(nome);
+}
+
+function sair(){
+  usuario = null;
+  localStorage.removeItem("pmba_ultimo");
+  document.getElementById("menu").classList.add("oculto");
+  ["hoje","materia","revisao","painel"].forEach(t => document.getElementById("tela-"+t).classList.add("oculto"));
+  document.getElementById("usuario").value = "";
+  document.getElementById("tela-login").classList.remove("oculto");
+}
+
+function mostrar(tela){
+  ["hoje","materia","revisao","painel"].forEach(t => {
+    document.getElementById("tela-"+t).classList.add("oculto");
+    document.getElementById("b-"+t).classList.remove("ativo");
+  });
+  document.getElementById("tela-"+tela).classList.remove("oculto");
+  document.getElementById("b-"+tela).classList.add("ativo");
+  if(tela==="hoje") telaHoje();
+  if(tela==="materia") telaMaterias();
+  if(tela==="revisao") telaRevisao();
+  if(tela==="painel") telaPainel();
+}
+
+function sortearDia(){
+  const ids = BANCO.map(q => q.id);
+  const novas = ids.filter(i => !dados.hist[i]);
+  const resto = ids.filter(i => dados.hist[i]);
+  dados.sorteio = embaralhar(novas).concat(embaralhar(resto));
+}
+
+function iniciar(lista){
+  fila = embaralhar(lista);
+  pos = 0;
+  respondido = false;
+  acertouAtual = false;
+  escolhaAtual = null;
+  sessaoFeitas = 0;
+  sessaoAcertos = 0;
+  desenharCartao();
+}
+
+function telaHoje(){
+  sortearDia();
+  const el = document.getElementById("tela-hoje");
+  el.innerHTML = '<div class="caixa"><h2>Questões do dia</h2><p class="subtexto">Olá, <b>' + usuario + '</b>! Julgue cada afirmação como <b>Certo</b> ou <b>Errado</b> (' + dados.sorteio.length + ' questões embaralhadas).</p><button class="btn" onclick="iniciar(dados.sorteio)">Começar bateria</button></div><div id="area-cartao"></div>';
+}
+
+function telaMaterias(){
+  const el = document.getElementById("tela-materia");
+  let h = '<div class="caixa"><h2>Treino por matéria</h2><p class="subtexto">Selecione uma disciplina do edital para iniciar uma bateria embaralhada.</p><select id="sel-mat">';
+  NOMES_MAT.forEach(m => h += '<option>' + m + '</option>');
+  h += '</select><button class="btn" onclick="estudarMateria()">Estudar matéria</button></div><div id="area-cartao"></div>';
+  el.innerHTML = h;
+}
+
+function estudarMateria(){
+  const m = document.getElementById("sel-mat").value;
+  iniciar(BANCO.filter(q => q.m === m).map(q => q.id));
+}
+
+function telaRevisao(){
+  const erradas = BANCO.filter(q => dados.hist[q.id] && dados.hist[q.id].ultimo === "erro").map(q => q.id);
+  const el = document.getElementById("tela-revisao");
+  el.innerHTML = '<div class="caixa"><h2>Revisão de erros</h2><p class="subtexto">Você tem <b>' + erradas.length + '</b> questão(ões) pendente(s) de revisão. Elas saem da fila assim que você acerta.</p>' + (erradas.length ? '<button class="btn" onclick="iniciar([' + erradas.join(',') + '])">Revisar agora</button>' : '') + '</div><div id="area-cartao"></div>';
+}
+
+function desenharCartao(){
+  const area = document.getElementById("area-cartao");
+  if(!area) return;
+
+  if(pos >= fila.length){
+    const pctSessao = sessaoFeitas ? Math.round((sessaoAcertos * 100) / sessaoFeitas) : 0;
+    area.innerHTML = '<div class="caixa"><h2>Bateria concluída! 🎯</h2><p class="subtexto">Você concluiu este conjunto com <b>' + sessaoAcertos + '</b> acerto(s) em <b>' + sessaoFeitas + '</b> questão(ões) (<b>' + pctSessao + '%</b>). Confira o desempenho geral na aba Progresso.</p><button class="btn claro" onclick="mostrar(\'painel\')">Ver progresso</button></div>';
+    return;
+  }
+
+  const q = BANCO[fila[pos]];
+  const gabaritoTexto = q.c ? "CERTA" : "ERRADA";
+  const escolhaTexto = escolhaAtual === true ? "CERTA" : (escolhaAtual === false ? "ERRADA" : "");
+  const pctTrilha = Math.round(((pos + (respondido ? 1 : 0)) * 100) / fila.length);
+  const resumoBateria = sessaoFeitas ? ' • Bateria: ' + sessaoAcertos + '/' + sessaoFeitas : '';
+
+  let h = '<div class="caixa">';
+  h += '<div class="meta-topo"><span class="tag">' + q.m + '</span><span class="contador">Questão ' + (pos+1) + ' de ' + fila.length + resumoBateria + '</span></div>';
+  h += '<div class="trilha-progresso"><div style="width:' + pctTrilha + '%"></div></div>';
+  h += '<div class="cartao">' + q.p + '</div>';
+
+  if(!respondido){
+    h += '<div class="acoes-julgamento">';
+    h += '<button class="btn verde" onclick="julgar(true)">Certo</button>';
+    h += '<button class="btn verm" onclick="julgar(false)">Errado</button>';
+    h += '</div>';
+    h += '<div class="atalho-dica">Atalhos: <b>1</b> ou <b>C</b> para Certo • <b>2</b> ou <b>E</b> para Errado</div>';
+  } else {
+    if(acertouAtual){
+      h += '<div class="feedback ok"><b>Você acertou! Essa afirmação é ' + gabaritoTexto + '.</b>';
+    } else {
+      h += '<div class="feedback err"><b>Você errou! Você marcou ' + escolhaTexto + ', mas essa afirmação é ' + gabaritoTexto + '.</b>';
+    }
+    h += '<div class="explicacao">' + q.r + '</div>';
+    h += '<div class="aviso-salvo">✓ Salvo no perfil de ' + usuario + '</div></div>';
+    h += '<p style="margin:14px 0 0"><button class="btn" onclick="proxima()">Próxima questão</button> <span class="atalho-dica" style="margin-left:6px">ou pressione <b>Enter</b> / <b>Espaço</b></span></p>';
+  }
+
+  h += '</div>';
+  area.innerHTML = h;
+}
+
+function julgar(marcouCerto){
+  if(respondido || pos >= fila.length) return;
+  const q = BANCO[fila[pos]];
+  escolhaAtual = marcouCerto;
+  acertouAtual = (marcouCerto === q.c);
+  respondido = true;
+  sessaoFeitas++;
+  if(acertouAtual) sessaoAcertos++;
+
+  const r = dados.hist[q.id] || {acertos:0, erros:0, ultimo:null};
+  if(acertouAtual){
+    r.acertos++;
+    r.ultimo = "acerto";
+  } else {
+    r.erros++;
+    r.ultimo = "erro";
+  }
+  dados.hist[q.id] = r;
+  salvar();
+  desenharCartao();
+}
+
+function proxima(){
+  if(!respondido) return;
+  pos++;
+  respondido = false;
+  acertouAtual = false;
+  escolhaAtual = null;
+  desenharCartao();
+}
+
+function telaPainel(){
+  let ac = 0, er = 0;
+  Object.values(dados.hist).forEach(r => { ac += r.acertos; er += r.erros; });
+  const total = ac + er;
+  const pct = total ? Math.round(ac*100/total) : 0;
+
+  let h = '<div class="caixa"><h2>Desempenho de ' + usuario + '</h2><p class="subtexto">Estatísticas acumuladas salvas localmente neste navegador.</p>';
+  h += '<div class="grade">';
+  h += '<div class="stat-card"><b>' + total + '</b><span>Respondidas</span></div>';
+  h += '<div class="stat-card ok-card"><b>' + ac + '</b><span>Acertos</span></div>';
+  h += '<div class="stat-card err-card"><b>' + er + '</b><span>Erros</span></div>';
+  h += '<div class="stat-card"><b>' + pct + '%</b><span>Aproveitamento</span></div>';
+  h += '</div></div>';
+
+  h += '<div class="caixa"><h3>Aproveitamento por matéria</h3>';
+  NOMES_MAT.forEach(m => {
+    let a = 0, e = 0;
+    BANCO.filter(q => q.m === m).forEach(q => { const r = dados.hist[q.id]; if(r){ a += r.acertos; e += r.erros; } });
+    const t = a + e, p = t ? Math.round(a*100/t) : 0;
+    h += '<div class="linha"><span>' + m + '</span><small>' + a + ' acertos • ' + e + ' erros (' + p + '%)</small></div>';
+    h += '<div class="barra"><div style="width:' + p + '%"></div></div>';
+  });
+  h += '</div>';
+
+  h += '<div class="caixa"><h3>Backup e gerenciamento</h3><p class="subtexto">Salve uma cópia do seu histórico em arquivo ou restaure quando precisar.</p>';
+  h += '<button class="btn" onclick="exportar()">Baixar backup (.json)</button>';
+  h += '<button class="btn claro" onclick="document.getElementById(\'arq-importar\').click()">Restaurar backup</button>';
+  h += '<input type="file" id="arq-importar" accept=".json" class="oculto" onchange="importar(event)">';
+  h += '<button class="btn cinza" onclick="zerar()">Zerar progresso</button>';
+  h += '</div>';
+
+  document.getElementById("tela-painel").innerHTML = h;
+}
+
+function exportar(){
+  const blob = new Blob([JSON.stringify({usuario, dados}, null, 2)], {type:"application/json"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "progresso_pmba_" + usuario + ".json";
+  a.click();
+  URL.revokeObjectURL(url);
+}
+
+function importar(ev){
+  const file = ev.target.files[0];
+  if(!file) return;
+  const leitor = new FileReader();
+  leitor.onload = () => {
+    try{
+      const obj = JSON.parse(leitor.result);
+      if(!obj.dados || typeof obj.dados.hist !== "object"){ alert("Arquivo inválido."); return; }
+      dados = obj.dados;
+      salvar();
+      alert("Progresso restaurado com sucesso!");
+      telaPainel();
+    }catch(_){
+      alert("Não foi possível ler o arquivo.");
+    }
+  };
+  leitor.readAsText(file);
+}
+
+function zerar(){
+  if(confirm("Tem certeza? Isso apaga todo o seu progresso.")){
+    dados = {hist:{}, sorteio:[]};
+    salvar();
+    telaPainel();
+  }
+}
+
+document.addEventListener("keydown", (e) => {
+  if(!usuario) return;
+  const tag = document.activeElement && document.activeElement.tagName;
+  if(tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
+  if(!document.getElementById("area-cartao") || document.getElementById("tela-hoje").classList.contains("oculto") && document.getElementById("tela-materia").classList.contains("oculto") && document.getElementById("tela-revisao").classList.contains("oculto")) return;
+  if(pos >= fila.length) return;
+
+  const k = e.key.toLowerCase();
+  if(!respondido){
+    if(k === "1" || k === "c") julgar(true);
+    if(k === "2" || k === "e") julgar(false);
+  } else {
+    if(e.key === "Enter" || e.key === " "){
+      e.preventDefault();
+      proxima();
+    }
+  }
+});
+
+window.onload = () => {
+  const u = localStorage.getItem("pmba_ultimo");
+  if(u) ativarSessao(u);
+};
+</script>
+</body>
+</html>
+
+
