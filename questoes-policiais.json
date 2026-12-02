@@ -1,0 +1,25 @@
+{
+  "versao": 1,
+  "atualizado_em": "2026-12-02",
+  "questoes": [
+    {
+      "id": "pmba-2023-001",
+      "tipo": "multipla",
+      "ano": 2023,
+      "banca": "FCC",
+      "prova": "PMBA Soldado",
+      "m": "Direito Constitucional",
+      "p": "Exemplo de enunciado de questão.",
+      "alternativas": {
+        "A": "Alternativa A",
+        "B": "Alternativa B",
+        "C": "Alternativa C",
+        "D": "Alternativa D",
+        "E": "Alternativa E"
+      },
+      "gabarito": "C",
+      "r": "Comentário explicando a resposta correta.",
+      "fonte": "PMBA"
+    }
+  ]
+}
