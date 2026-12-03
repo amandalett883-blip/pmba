@@ -917,7 +917,22 @@ function telaRevisao(){
 
 
 function desenharCartao(){
-  const area = document.getElementById("area-cartao");
+  const telas = [
+  "tela-hoje",
+  "tela-pmba",
+  "tela-ampliado",
+  "tela-simulado",
+  "tela-materia",
+  "tela-revisao"
+];
+
+const telaAtiva = telas
+  .map(id => document.getElementById(id))
+  .find(el => el && !el.classList.contains("oculto"));
+
+const area = telaAtiva
+  ? telaAtiva.querySelector("#area-cartao")
+  : null;
   if(!area) return;
 
   if(pos >= fila.length){
