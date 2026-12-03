@@ -789,8 +789,7 @@ async function integrarBancoOnline(){
 
     const nova = { ...oq, id: BANCO.length, _onlineId: idOnline };
 
-    if(nova.tipo === "multipla" || nova.tipo === "multipla_escolha"){
-  nova.tipo = "multipla";
+    if(nova.tipo === "multipla"){
       if(!nova.alternativas || typeof nova.alternativas !== "object" || !nova.gabarito){
         ignoradas++; problemas.push(ref + ': múltipla escolha precisa de "alternativas" e "gabarito".'); return;
       }
@@ -1296,7 +1295,6 @@ window.onload = () => {
   if(u) ativarSessao(u);
 };
 </script>
-  <script src="melhorias.js"></script>
 </body>
 </html>
 
