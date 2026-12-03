@@ -871,41 +871,7 @@ function desenharCartao(){
   h += '</div>';
   area.innerHTML = h;
 }
-
-
-  const q = BANCO[fila[pos]];
-  const gabaritoTexto = q.c ? "CERTA" : "ERRADA";
-  const escolhaTexto = escolhaAtual === true ? "CERTA" : (escolhaAtual === false ? "ERRADA" : "");
-  const pctTrilha = Math.round(((pos + (respondido ? 1 : 0)) * 100) / fila.length);
-  const resumoBateria = sessaoFeitas ? ' • Bateria: ' + sessaoAcertos + '/' + sessaoFeitas : '';
-
-  let h = '<div class="caixa">';
-  h += '<div class="meta-topo"><span class="tag">' + q.m + '</span><span class="contador">Questão ' + (pos+1) + ' de ' + fila.length + resumoBateria + '</span></div>';
-  h += '<div class="trilha-progresso"><div style="width:' + pctTrilha + '%"></div></div>';
-  h += '<div class="cartao">' + q.p + '</div>';
-
-  if(!respondido){
-    h += '<div class="acoes-julgamento">';
-    h += '<button class="btn verde" onclick="julgar(true)">Certo</button>';
-    h += '<button class="btn verm" onclick="julgar(false)">Errado</button>';
-    h += '</div>';
-    h += '<div class="atalho-dica">Atalhos: <b>1</b> ou <b>C</b> para Certo • <b>2</b> ou <b>E</b> para Errado</div>';
-  } else {
-    if(acertouAtual){
-      h += '<div class="feedback ok"><b>Você acertou! Essa afirmação é ' + gabaritoTexto + '.</b>';
-    } else {
-      h += '<div class="feedback err"><b>Você errou! Você marcou ' + escolhaTexto + ', mas essa afirmação é ' + gabaritoTexto + '.</b>';
-    }
-    h += '<div class="explicacao">' + q.r + '</div>';
-    h += '<div class="aviso-salvo">✓ Salvo no perfil de ' + usuario + '</div></div>';
-    h += '<p style="margin:14px 0 0"><button class="btn" onclick="proxima()">Próxima questão</button> <span class="atalho-dica" style="margin-left:6px">ou pressione <b>Enter</b> / <b>Espaço</b></span></p>';
-  }
-
-  h += '</div>';
-  area.innerHTML = h;
-}
-
-
+  
 function julgar(marcouCerto){
   if(respondido || pos >= fila.length) return;
 
