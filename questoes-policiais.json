@@ -1,25 +1,727 @@
 {
-  "versao": 1,
+  "versao": 2,
   "atualizado_em": "2026-12-02",
+  "observacao": "Questões autorais para estudo, elaboradas em estilo semelhante ao de provas objetivas da FCC. Não são questões oficiais nem foram extraídas de provas anteriores.",
   "questoes": [
     {
-      "id": "pmba-2023-001",
+      "id": "pmba-aut-001",
       "tipo": "multipla",
-      "ano": 2023,
-      "banca": "FCC",
-      "prova": "PMBA Soldado",
-      "m": "Direito Constitucional",
-      "p": "Exemplo de enunciado de questão.",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Português",
+      "p": "Leia: “Embora a operação tenha sido planejada com antecedência, a equipe precisou adaptar a estratégia diante das condições encontradas.” A oração introduzida por “Embora” expressa ideia de",
       "alternativas": {
-        "A": "Alternativa A",
-        "B": "Alternativa B",
-        "C": "Alternativa C",
-        "D": "Alternativa D",
-        "E": "Alternativa E"
+        "A": "causa.",
+        "B": "concessão.",
+        "C": "consequência.",
+        "D": "condição.",
+        "E": "finalidade."
+      },
+      "gabarito": "B",
+      "r": "“Embora” é conjunção subordinativa concessiva: apresenta um fato que poderia contrariar a oração principal, mas não impede que ela se realize."
+    },
+    {
+      "id": "pmba-aut-002",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Português",
+      "p": "Assinale a alternativa em que o emprego da crase está correto.",
+      "alternativas": {
+        "A": "O policial dirigiu-se à uma testemunha.",
+        "B": "A equipe permaneceu frente à frente com o suspeito.",
+        "C": "A ocorrência foi comunicada à autoridade competente.",
+        "D": "O relatório foi entregue à ele.",
+        "E": "Os agentes começaram à investigar o caso."
       },
       "gabarito": "C",
-      "r": "Comentário explicando a resposta correta.",
-      "fonte": "PMBA"
+      "r": "O verbo “comunicar”, nesse contexto, rege a preposição “a”, e “autoridade” admite artigo feminino “a”: a + a = à. Não há crase antes de “uma”, pronome pessoal ou verbo."
+    },
+    {
+      "id": "pmba-aut-003",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Português",
+      "p": "Considere: “Os documentos que foram recolhidos serão encaminhados à perícia.” O termo “que” exerce função de",
+      "alternativas": {
+        "A": "conjunção integrante, sem função sintática.",
+        "B": "pronome relativo, com função de sujeito da oração adjetiva.",
+        "C": "pronome relativo, com função de objeto direto da oração adjetiva.",
+        "D": "conjunção subordinativa causal.",
+        "E": "partícula expletiva."
+      },
+      "gabarito": "B",
+      "r": "“Que” retoma “documentos” e introduz oração adjetiva. Na oração “que foram recolhidos”, o pronome relativo funciona como sujeito da locução verbal “foram recolhidos”."
+    },
+    {
+      "id": "pmba-aut-004",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Português",
+      "p": "Assinale a frase cuja concordância verbal está de acordo com a norma-padrão.",
+      "alternativas": {
+        "A": "Fazem três meses que a unidade iniciou as atividades.",
+        "B": "Houveram diversas ocorrências durante o plantão.",
+        "C": "Existe, no arquivo, registros incompletos.",
+        "D": "Devem existir medidas preventivas eficazes.",
+        "E": "Tratam-se de procedimentos administrativos."
+      },
+      "gabarito": "D",
+      "r": "“Existir” é verbo pessoal e concorda com o sujeito “medidas preventivas eficazes”; por isso, “devem existir”. “Fazer” indicando tempo e “haver” no sentido de existir são impessoais."
+    },
+    {
+      "id": "pmba-aut-005",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Matemática",
+      "p": "Uma equipe de 12 agentes realiza determinada atividade em 5 horas, mantendo ritmo constante. Para executar a mesma atividade em 3 horas, serão necessários, nas mesmas condições,",
+      "alternativas": {
+        "A": "15 agentes.",
+        "B": "18 agentes.",
+        "C": "20 agentes.",
+        "D": "22 agentes.",
+        "E": "24 agentes."
+      },
+      "gabarito": "C",
+      "r": "O trabalho total é constante: 12 × 5 = 60 agente-horas. Em 3 horas, são necessários 60 ÷ 3 = 20 agentes."
+    },
+    {
+      "id": "pmba-aut-006",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Matemática",
+      "p": "Em um treinamento, 40% dos participantes são mulheres. Se há 18 mulheres, o total de participantes é",
+      "alternativas": {
+        "A": "36.",
+        "B": "40.",
+        "C": "42.",
+        "D": "45.",
+        "E": "48."
+      },
+      "gabarito": "D",
+      "r": "Se 18 correspondem a 40%, então o total é 18 ÷ 0,40 = 45 participantes."
+    },
+    {
+      "id": "pmba-aut-007",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Matemática",
+      "p": "Uma viatura percorre 150 km com 12 litros de combustível. Mantido o consumo médio, para percorrer 275 km serão necessários",
+      "alternativas": {
+        "A": "20 litros.",
+        "B": "21 litros.",
+        "C": "22 litros.",
+        "D": "23 litros.",
+        "E": "24 litros."
+      },
+      "gabarito": "C",
+      "r": "O consumo é 12/150 = 0,08 litro por quilômetro. Para 275 km: 275 × 0,08 = 22 litros."
+    },
+    {
+      "id": "pmba-aut-008",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Matemática",
+      "p": "A média aritmética de cinco avaliações foi 7,2. Quatro notas foram 6,0; 7,5; 8,0 e 7,0. A quinta nota foi",
+      "alternativas": {
+        "A": "7,0.",
+        "B": "7,2.",
+        "C": "7,3.",
+        "D": "7,5.",
+        "E": "7,8."
+      },
+      "gabarito": "D",
+      "r": "A soma das cinco notas é 5 × 7,2 = 36. As quatro conhecidas somam 28,5. Logo, a quinta nota é 36 − 28,5 = 7,5."
+    },
+    {
+      "id": "pmba-aut-009",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Informática",
+      "p": "Em uma mensagem de correio eletrônico, o campo Cco (cópia oculta) é utilizado para",
+      "alternativas": {
+        "A": "impedir que o destinatário responda à mensagem.",
+        "B": "criptografar automaticamente o conteúdo enviado.",
+        "C": "enviar cópia a destinatários sem revelar seus endereços aos demais destinatários.",
+        "D": "anexar arquivos executáveis com segurança.",
+        "E": "confirmar que a mensagem foi lida."
+      },
+      "gabarito": "C",
+      "r": "O campo Cco oculta dos demais destinatários os endereços nele inseridos. Ele não criptografa a mensagem nem garante confirmação de leitura."
+    },
+    {
+      "id": "pmba-aut-010",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Informática",
+      "p": "Um programa malicioso que bloqueia o acesso aos arquivos da vítima, geralmente por meio de criptografia, e exige pagamento para restaurá-los é classificado como",
+      "alternativas": {
+        "A": "spyware.",
+        "B": "ransomware.",
+        "C": "adware.",
+        "D": "firewall.",
+        "E": "keylogger."
+      },
+      "gabarito": "B",
+      "r": "Ransomware é um tipo de malware que sequestra dados ou sistemas, frequentemente criptografando arquivos e exigindo resgate. O pagamento não garante a recuperação."
+    },
+    {
+      "id": "pmba-aut-011",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Informática",
+      "p": "Em uma planilha eletrônica, a fórmula =$A$1+B1, inserida na célula C1 e copiada para C2, passa a ser",
+      "alternativas": {
+        "A": "=$A$2+B2",
+        "B": "=A1+B1",
+        "C": "=$A$1+B2",
+        "D": "=$A$1+B1",
+        "E": "=$A2+B$1"
+      },
+      "gabarito": "C",
+      "r": "A referência $A$1 é absoluta e não se altera. A referência B1 é relativa; ao copiar uma linha para baixo, passa a ser B2."
+    },
+    {
+      "id": "pmba-aut-012",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Informática",
+      "p": "A autenticação em dois fatores aumenta a segurança de uma conta porque",
+      "alternativas": {
+        "A": "substitui a necessidade de senha por uma pergunta pública.",
+        "B": "exige duas senhas iguais em todos os acessos.",
+        "C": "combina fatores distintos de verificação, dificultando o acesso indevido.",
+        "D": "impede qualquer tentativa de phishing.",
+        "E": "dispensa atualizações do sistema."
+      },
+      "gabarito": "C",
+      "r": "A autenticação multifator combina categorias distintas, como algo que a pessoa sabe (senha) e algo que possui (token ou celular). Ela reduz riscos, mas não elimina todos os ataques."
+    },
+    {
+      "id": "pmba-aut-013",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Penal",
+      "p": "De acordo com o Código Penal, há tentativa quando o agente",
+      "alternativas": {
+        "A": "inicia a preparação e desiste antes de praticar qualquer ato executório.",
+        "B": "inicia a execução, mas o crime não se consuma por circunstâncias alheias à sua vontade.",
+        "C": "consuma o crime e posteriormente se arrepende.",
+        "D": "deixa de agir quando não tinha dever jurídico de agir.",
+        "E": "pratica ato absolutamente incapaz de produzir o resultado, em qualquer hipótese."
+      },
+      "gabarito": "B",
+      "r": "O art. 14, II, do Código Penal define o crime tentado como aquele cuja execução foi iniciada, mas não se consuma por circunstâncias alheias à vontade do agente."
+    },
+    {
+      "id": "pmba-aut-014",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Penal",
+      "p": "Age em legítima defesa quem",
+      "alternativas": {
+        "A": "repele injusta agressão, atual ou iminente, usando moderadamente os meios necessários.",
+        "B": "reage a uma agressão passada para aplicar uma punição ao agressor.",
+        "C": "atua para proteger direito próprio ou alheio diante de perigo que provocou voluntariamente.",
+        "D": "utiliza qualquer meio, ainda que excessivo, para afastar uma ameaça futura e incerta.",
+        "E": "pratica o fato por medo de sofrer crítica social."
+      },
+      "gabarito": "A",
+      "r": "O art. 25 do Código Penal exige injusta agressão atual ou iminente, a direito próprio ou alheio, e uso moderado dos meios necessários."
+    },
+    {
+      "id": "pmba-aut-015",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Penal",
+      "p": "No concurso de pessoas, segundo o Código Penal, quem concorre de qualquer modo para o crime incide nas penas a este cominadas,",
+      "alternativas": {
+        "A": "sempre na mesma medida dos demais agentes.",
+        "B": "independentemente de sua culpabilidade.",
+        "C": "na medida de sua culpabilidade.",
+        "D": "somente se executar pessoalmente o núcleo do tipo.",
+        "E": "apenas se houver ajuste escrito entre os envolvidos."
+      },
+      "gabarito": "C",
+      "r": "O art. 29 do Código Penal estabelece que quem concorre para o crime incide nas penas a ele cominadas, na medida de sua culpabilidade."
+    },
+    {
+      "id": "pmba-aut-016",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Penal",
+      "p": "O funcionário público que, em razão do cargo, apropria-se de dinheiro de que tem a posse pratica, em tese, o crime de",
+      "alternativas": {
+        "A": "concussão.",
+        "B": "corrupção passiva.",
+        "C": "prevaricação.",
+        "D": "peculato.",
+        "E": "excesso de exação."
+      },
+      "gabarito": "D",
+      "r": "O peculato-apropriação está previsto no art. 312 do Código Penal: o funcionário público apropria-se de dinheiro, valor ou outro bem móvel, público ou particular, de que tem posse em razão do cargo."
+    },
+    {
+      "id": "pmba-aut-017",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Constitucional",
+      "p": "Nos termos da Constituição Federal, a segurança pública é",
+      "alternativas": {
+        "A": "dever exclusivo das Forças Armadas.",
+        "B": "dever do Estado, direito e responsabilidade de todos.",
+        "C": "responsabilidade exclusiva dos municípios.",
+        "D": "atividade facultativa dos órgãos policiais.",
+        "E": "competência privativa do Poder Judiciário."
+      },
+      "gabarito": "B",
+      "r": "O caput do art. 144 da Constituição Federal dispõe que a segurança pública é dever do Estado, direito e responsabilidade de todos."
+    },
+    {
+      "id": "pmba-aut-018",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Constitucional",
+      "p": "A Constituição Federal assegura que ninguém será submetido a tortura nem a tratamento",
+      "alternativas": {
+        "A": "desumano ou degradante.",
+        "B": "administrativo ou disciplinar.",
+        "C": "restritivo de liberdade em qualquer circunstância.",
+        "D": "que limite o exercício de atividade econômica.",
+        "E": "que envolva investigação criminal."
+      },
+      "gabarito": "A",
+      "r": "O art. 5º, III, da Constituição Federal estabelece que ninguém será submetido a tortura nem a tratamento desumano ou degradante."
+    },
+    {
+      "id": "pmba-aut-019",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Constitucional",
+      "p": "É correto afirmar que a casa é asilo inviolável do indivíduo, nela ninguém podendo penetrar sem consentimento do morador, salvo",
+      "alternativas": {
+        "A": "a qualquer hora, por ordem judicial.",
+        "B": "durante a noite, para cumprimento de mandado judicial.",
+        "C": "em flagrante delito, desastre, para prestar socorro ou, durante o dia, por determinação judicial.",
+        "D": "somente com autorização do Ministério Público.",
+        "E": "em qualquer investigação administrativa."
+      },
+      "gabarito": "C",
+      "r": "O art. 5º, XI, prevê as exceções: flagrante delito, desastre, prestação de socorro, ou, durante o dia, por determinação judicial."
+    },
+    {
+      "id": "pmba-aut-020",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Constitucional",
+      "p": "Conforme a Constituição Federal, às polícias militares cabem",
+      "alternativas": {
+        "A": "a polícia judiciária da União e a apuração de infrações penais federais.",
+        "B": "a polícia ostensiva e a preservação da ordem pública.",
+        "C": "exclusivamente a investigação de crimes dolosos contra a vida.",
+        "D": "a defesa externa do território nacional.",
+        "E": "a fiscalização das fronteiras marítimas."
+      },
+      "gabarito": "B",
+      "r": "O art. 144, § 5º, da Constituição Federal atribui às polícias militares a polícia ostensiva e a preservação da ordem pública."
+    },
+    {
+      "id": "pmba-aut-021",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Administrativo",
+      "p": "O poder de polícia administrativa permite à Administração Pública",
+      "alternativas": {
+        "A": "criar crimes e estabelecer penas privativas de liberdade.",
+        "B": "condicionar ou restringir o uso de bens, atividades e direitos em benefício do interesse público, nos limites legais.",
+        "C": "afastar a aplicação da lei por conveniência.",
+        "D": "julgar definitivamente conflitos entre particulares.",
+        "E": "delegar irrestritamente toda atividade estatal a particulares."
+      },
+      "gabarito": "B",
+      "r": "O poder de polícia limita ou disciplina direitos, interesses ou liberdades em razão do interesse público, observados a lei e os direitos fundamentais."
+    },
+    {
+      "id": "pmba-aut-022",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Administrativo",
+      "p": "Quando um agente público pratica ato visando finalidade diversa daquela prevista, explícita ou implicitamente, na regra de competência, ocorre",
+      "alternativas": {
+        "A": "excesso de poder.",
+        "B": "desvio de finalidade.",
+        "C": "convalidação automática.",
+        "D": "poder hierárquico regular.",
+        "E": "delegação de competência."
+      },
+      "gabarito": "B",
+      "r": "O desvio de finalidade, também chamado desvio de poder, ocorre quando a competência é exercida para alcançar finalidade distinta da prevista no ordenamento."
+    },
+    {
+      "id": "pmba-aut-023",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Administrativo",
+      "p": "A Administração Pública anula seus próprios atos quando",
+      "alternativas": {
+        "A": "forem inconvenientes, ainda que legais.",
+        "B": "houver vício de legalidade, respeitados os limites legais aplicáveis.",
+        "C": "deixar de existir interesse político em sua manutenção.",
+        "D": "um particular discordar de seu conteúdo.",
+        "E": "o ato for discricionário, independentemente de vício."
+      },
+      "gabarito": "B",
+      "r": "A autotutela permite à Administração anular atos ilegais e revogar atos válidos por conveniência e oportunidade, respeitados os direitos e limites legais."
+    },
+    {
+      "id": "pmba-aut-024",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Administrativo",
+      "p": "A responsabilidade civil objetiva do Estado, prevista no art. 37, § 6º, da Constituição Federal, exige, em regra,",
+      "alternativas": {
+        "A": "prova de dolo do agente público em todos os casos.",
+        "B": "demonstração de dano e nexo causal entre a atuação estatal e o prejuízo.",
+        "C": "condenação criminal prévia do agente.",
+        "D": "comprovação de culpa exclusiva da vítima.",
+        "E": "existência de contrato entre a vítima e o Estado."
+      },
+      "gabarito": "B",
+      "r": "A responsabilidade objetiva estatal, em regra, baseia-se na teoria do risco administrativo e exige conduta estatal, dano e nexo causal, sem necessidade de provar culpa do agente."
+    },
+    {
+      "id": "pmba-aut-025",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Igualdade Racial e de Gênero",
+      "p": "O princípio da igualdade material significa que",
+      "alternativas": {
+        "A": "todas as pessoas devem receber tratamento idêntico, ainda que estejam em situações distintas.",
+        "B": "a lei pode estabelecer privilégios sem justificativa constitucional.",
+        "C": "devem ser consideradas desigualdades concretas para promover igualdade efetiva, nos limites constitucionais.",
+        "D": "a igualdade somente se aplica aos direitos políticos.",
+        "E": "a Administração pode discriminar livremente grupos sociais."
+      },
+      "gabarito": "C",
+      "r": "A igualdade material busca reduzir desigualdades reais e admite medidas diferenciadas justificadas para alcançar igualdade efetiva, respeitando a Constituição."
+    },
+    {
+      "id": "pmba-aut-026",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Igualdade Racial e de Gênero",
+      "p": "A Lei nº 7.716/1989 trata dos crimes resultantes de",
+      "alternativas": {
+        "A": "abuso de autoridade exclusivamente no serviço público.",
+        "B": "preconceito de raça ou de cor, entre outras formas previstas na legislação.",
+        "C": "infrações disciplinares militares sem repercussão penal.",
+        "D": "crimes eleitorais praticados durante campanhas.",
+        "E": "atos de improbidade administrativa."
+      },
+      "gabarito": "B",
+      "r": "A Lei nº 7.716/1989 define crimes resultantes de preconceito de raça ou de cor e teve seu alcance ampliado por alterações legislativas, inclusive quanto a outras formas de discriminação."
+    },
+    {
+      "id": "pmba-aut-027",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Igualdade Racial e de Gênero",
+      "p": "A Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (CEDAW) tem como objetivo central",
+      "alternativas": {
+        "A": "restringir a participação feminina na vida pública.",
+        "B": "eliminar a discriminação contra a mulher e promover a igualdade de direitos.",
+        "C": "substituir integralmente as constituições nacionais.",
+        "D": "disciplinar exclusivamente relações de trabalho privadas.",
+        "E": "estabelecer direitos políticos apenas para mulheres."
+      },
+      "gabarito": "B",
+      "r": "A CEDAW é tratado internacional voltado à eliminação da discriminação contra a mulher e à promoção da igualdade substantiva."
+    },
+    {
+      "id": "pmba-aut-028",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Igualdade Racial e de Gênero",
+      "p": "Uma política pública que reserva vagas a grupos historicamente sub-representados, com critérios legais e finalidade de corrigir desigualdades, é exemplo de",
+      "alternativas": {
+        "A": "ação afirmativa.",
+        "B": "censura prévia.",
+        "C": "privilégio incompatível, em qualquer hipótese, com a igualdade.",
+        "D": "responsabilidade penal objetiva.",
+        "E": "poder disciplinar."
+      },
+      "gabarito": "A",
+      "r": "Ações afirmativas são medidas específicas destinadas a enfrentar desigualdades históricas e ampliar oportunidades de grupos sub-representados, observados os parâmetros constitucionais."
+    },
+    {
+      "id": "pmba-aut-029",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "História",
+      "p": "A transferência da Corte portuguesa para o Brasil, em 1808, teve como consequência importante",
+      "alternativas": {
+        "A": "o fechamento dos portos brasileiros ao comércio internacional.",
+        "B": "a abertura dos portos às nações amigas e a instalação de instituições administrativas no território colonial.",
+        "C": "a imediata proclamação da República.",
+        "D": "a extinção da escravidão em todo o Império português.",
+        "E": "a independência política automática do Brasil."
+      },
+      "gabarito": "B",
+      "r": "A chegada da Corte em 1808 levou à abertura dos portos às nações amigas e à criação ou transferência de órgãos e instituições, alterando a condição política e econômica do Brasil."
+    },
+    {
+      "id": "pmba-aut-030",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "História",
+      "p": "A Independência do Brasil, proclamada em 1822, caracterizou-se, entre outros aspectos, pela",
+      "alternativas": {
+        "A": "implantação imediata de uma república federativa.",
+        "B": "manutenção da monarquia, sob D. Pedro I, e continuidade de estruturas sociais escravistas.",
+        "C": "abolição imediata da escravidão e distribuição de terras.",
+        "D": "separação entre Brasil e Portugal sem conflitos ou disputas políticas.",
+        "E": "adoção do voto universal para toda a população."
+      },
+      "gabarito": "B",
+      "r": "A independência manteve a monarquia e não promoveu ruptura imediata com estruturas sociais, econômicas e escravistas existentes."
+    },
+    {
+      "id": "pmba-aut-031",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "História",
+      "p": "A Conjuração Baiana de 1798 distinguiu-se por",
+      "alternativas": {
+        "A": "defender a restauração do domínio holandês na Bahia.",
+        "B": "reunir exclusivamente grandes proprietários rurais em defesa do absolutismo.",
+        "C": "apresentar propostas republicanas e igualitárias, com participação de setores populares e defesa do fim de privilégios e da escravidão.",
+        "D": "pretender transferir a capital do Brasil para o Rio de Janeiro.",
+        "E": "ser movimento organizado pela Corte portuguesa após 1808."
+      },
+      "gabarito": "C",
+      "r": "A Conjuração Baiana, também chamada Revolta dos Alfaiates, teve caráter popular e ideias republicanas, igualitárias e anticoloniais, incluindo reivindicações abolicionistas."
+    },
+    {
+      "id": "pmba-aut-032",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "História",
+      "p": "A abolição legal da escravidão no Brasil ocorreu por meio da Lei Áurea, assinada em",
+      "alternativas": {
+        "A": "1822.",
+        "B": "1850.",
+        "C": "1871.",
+        "D": "1888.",
+        "E": "1889."
+      },
+      "gabarito": "D",
+      "r": "A Lei nº 3.353, de 13 de maio de 1888, declarou extinta a escravidão no Brasil. A abolição não foi acompanhada de políticas amplas de integração social e econômica dos libertos."
+    },
+    {
+      "id": "pmba-aut-033",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Geografia",
+      "p": "O clima semiárido, predominante em grande parte do interior nordestino, caracteriza-se principalmente por",
+      "alternativas": {
+        "A": "chuvas abundantes e bem distribuídas durante todo o ano.",
+        "B": "baixa irregularidade pluviométrica, elevada umidade e temperaturas sempre baixas.",
+        "C": "precipitações escassas e irregulares, altas taxas de evaporação e períodos de estiagem.",
+        "D": "neve frequente no inverno e verões amenos.",
+        "E": "ausência completa de vegetação natural."
+      },
+      "gabarito": "C",
+      "r": "O semiárido apresenta chuvas escassas e irregulares, elevada evapotranspiração e estiagens recorrentes. A Caatinga é a vegetação característica de grande parte dessa região."
+    },
+    {
+      "id": "pmba-aut-034",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Geografia",
+      "p": "A Baía de Todos-os-Santos, localizada no litoral da Bahia, destaca-se por",
+      "alternativas": {
+        "A": "ser uma área exclusivamente de água doce, sem comunicação com o oceano.",
+        "B": "constituir uma das maiores baías do Brasil e abrigar ilhas e importantes atividades portuárias e econômicas.",
+        "C": "estar situada no extremo oeste do estado, na divisa com Goiás.",
+        "D": "ser formada por rios temporários do semiárido.",
+        "E": "não possuir ocupação urbana em suas margens."
+      },
+      "gabarito": "B",
+      "r": "A Baía de Todos-os-Santos é uma grande reentrância costeira no litoral baiano, com ilhas, municípios costeiros e atividades portuárias, pesqueiras e turísticas."
+    },
+    {
+      "id": "pmba-aut-035",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Geografia",
+      "p": "A transposição do rio São Francisco é um projeto associado principalmente",
+      "alternativas": {
+        "A": "à ampliação da oferta hídrica em áreas do semiárido nordestino.",
+        "B": "à drenagem de áreas alagadas da Amazônia.",
+        "C": "à criação de uma hidrovia entre o Sul e o Sudeste.",
+        "D": "à transferência de água do rio Paraná para o Nordeste.",
+        "E": "à eliminação de todos os efeitos das secas na região."
+      },
+      "gabarito": "A",
+      "r": "O Projeto de Integração do Rio São Francisco busca ampliar a segurança hídrica em áreas do semiárido, mas não elimina integralmente os efeitos das secas nem substitui a gestão dos recursos hídricos."
+    },
+    {
+      "id": "pmba-aut-036",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Geografia",
+      "p": "A urbanização brasileira, intensificada sobretudo a partir da segunda metade do século XX, esteve relacionada, entre outros fatores,",
+      "alternativas": {
+        "A": "à redução da industrialização e ao retorno generalizado da população ao campo.",
+        "B": "à industrialização, à concentração de serviços nas cidades e ao êxodo rural.",
+        "C": "à proibição legal da migração interna.",
+        "D": "à distribuição homogênea de empregos por todo o território.",
+        "E": "à extinção das atividades agropecuárias."
+      },
+      "gabarito": "B",
+      "r": "A industrialização e a concentração de oportunidades nas cidades, combinadas a mudanças no campo, impulsionaram o êxodo rural e a urbanização acelerada."
+    },
+    {
+      "id": "pmba-aut-037",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Legislação PM-BA",
+      "p": "No âmbito da Constituição Federal, as polícias militares e os corpos de bombeiros militares são instituições organizadas com base na",
+      "alternativas": {
+        "A": "hierarquia e disciplina.",
+        "B": "autonomia sindical e mandato eletivo.",
+        "C": "subordinação ao Poder Judiciário.",
+        "D": "independência em relação aos governadores.",
+        "E": "livre associação partidária."
+      },
+      "gabarito": "A",
+      "r": "O art. 42 da Constituição Federal define os membros das Polícias Militares e dos Corpos de Bombeiros Militares como militares dos Estados, organizados com base na hierarquia e disciplina."
+    },
+    {
+      "id": "pmba-aut-038",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Legislação PM-BA",
+      "p": "A Lei estadual baiana nº 7.990/2001 institui",
+      "alternativas": {
+        "A": "o Código de Trânsito Brasileiro.",
+        "B": "o Estatuto dos Policiais Militares do Estado da Bahia.",
+        "C": "a Lei Orgânica da Polícia Federal.",
+        "D": "o Estatuto dos Servidores Civis da União.",
+        "E": "o Código Penal Militar."
+      },
+      "gabarito": "B",
+      "r": "A Lei estadual nº 7.990/2001 dispõe sobre o Estatuto dos Policiais Militares do Estado da Bahia. Para questões sobre artigos específicos, consulte sempre a redação atualizada da lei."
+    },
+    {
+      "id": "pmba-aut-039",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Legislação PM-BA",
+      "p": "A hierarquia militar, em termos gerais, corresponde",
+      "alternativas": {
+        "A": "à ausência de níveis de autoridade entre os integrantes da corporação.",
+        "B": "à ordenação da autoridade em níveis diferentes, segundo postos e graduações, nos termos legais.",
+        "C": "à liberdade de cada militar para escolher seu superior imediato.",
+        "D": "à substituição da disciplina por decisões individuais.",
+        "E": "à igualdade de atribuições entre todos os graus hierárquicos."
+      },
+      "gabarito": "B",
+      "r": "Hierarquia é a ordenação da autoridade em níveis distintos, observadas as normas legais e regulamentares. Não se confunde com disciplina, embora ambos sejam pilares da organização militar."
+    },
+    {
+      "id": "pmba-aut-040",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Legislação PM-BA",
+      "p": "No contexto da ética e dos deveres funcionais do policial militar, a atuação profissional deve observar, entre outros parâmetros,",
+      "alternativas": {
+        "A": "a prevalência de interesses particulares sobre o interesse público.",
+        "B": "o cumprimento de ordens manifestamente ilegais, sem possibilidade de questionamento.",
+        "C": "a legalidade, a responsabilidade funcional e o respeito aos direitos fundamentais.",
+        "D": "a utilização da força como primeira resposta em qualquer ocorrência.",
+        "E": "a divulgação irrestrita de informações sigilosas."
+      },
+      "gabarito": "C",
+      "r": "A atuação policial deve respeitar a Constituição, as leis, os direitos fundamentais e os deveres funcionais. A obediência hierárquica não legitima ordem manifestamente ilegal."
     }
   ]
 }
