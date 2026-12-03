@@ -386,6 +386,34 @@ input:focus,select:focus{
   opacity:.95;
 }
 
+/* Explicação detalhada e botão de IA */
+.detalhe{margin-top:14px}
+.detalhe details{
+  background:var(--surface-2);
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:4px 16px;
+}
+.detalhe summary{
+  cursor:pointer;
+  font-weight:700;
+  font-size:14.5px;
+  color:var(--navy-900);
+  padding:10px 0;
+}
+.detalhe-corpo{padding:2px 0 12px;font-size:14.5px}
+.detalhe-titulo{margin:4px 0 6px;font-weight:700;color:var(--navy-800)}
+.detalhe-corpo ul{margin:0 0 10px;padding-left:20px}
+.detalhe-corpo li{margin-bottom:6px}
+.detalhe-macete{
+  margin:10px 0 0;
+  padding:10px 12px;
+  background:var(--gold-soft);
+  border-left:4px solid var(--gold);
+  border-radius:8px;
+}
+.detalhe-ia{margin-top:10px}
+
 .aviso-salvo{
   font-size:12.5px;
   font-weight:600;
@@ -457,6 +485,19 @@ input:focus,select:focus{
   transition:width .35s ease;
 }
 
+/* Aviso de status do banco online */
+.aviso-banco{
+  border-radius:12px;
+  padding:14px 18px;
+  margin-bottom:18px;
+  font-size:14px;
+  border:1px solid transparent;
+  border-left-width:6px;
+}
+.aviso-banco.erro{background:var(--err-bg);border-color:var(--err-border);border-left-color:var(--err);color:#7f1d1d}
+.aviso-banco.aviso{background:#fffbeb;border-color:#fde68a;border-left-color:var(--gold);color:#78350f}
+.aviso-banco ul{margin:8px 0 0;padding-left:20px}
+
 @media (max-width:600px){
   .cartao{font-size:18px;padding:20px 16px;min-height:150px}
   .caixa{padding:18px}
@@ -490,6 +531,8 @@ input:focus,select:focus{
 </header>
 
 <main>
+  <div id="status-banco" class="aviso-banco oculto" role="status" aria-live="polite"></div>
+
   <section id="tela-login" class="caixa">
     <h2>Acesso do Candidato</h2>
     <p class="subtexto">Digite seu nome de usuário ou matrícula. Se for o primeiro acesso, o perfil é criado automaticamente e fica salvo neste navegador.</p>
@@ -513,28 +556,59 @@ input:focus,select:focus{
   const URL_BANCO_ONLINE =
   "https://raw.githubusercontent.com/amandalett883-blip/pmba/main/questoes-policiais.json";
 
+const CACHE_BANCO = "pmba_banco_cache";
 let BANCO_ONLINE = [];
+
+function extrairLista(texto){
+  let obj;
+  try {
+    obj = JSON.parse(texto);
+  } catch(e){
+    throw new Error("o arquivo não é um JSON válido (" + e.message + "). Procure vírgula sobrando no fim de listas, aspas faltando ou comentários.");
+  }
+  const lista = Array.isArray(obj) ? obj : obj && obj.questoes;
+  if(!Array.isArray(lista)){
+    throw new Error('o JSON precisa ser uma lista [ ... ] ou um objeto com a chave "questoes".');
+  }
+  return lista;
+}
 
 async function carregarBancoOnline(){
   try {
-    const resposta = await fetch(URL_BANCO_ONLINE + "?t=" + Date.now());
+    const resposta = await fetch(URL_BANCO_ONLINE + "?t=" + Date.now(), {cache:"no-store"});
 
     if(!resposta.ok){
-      throw new Error("Erro ao acessar o banco online.");
+      if(resposta.status === 404){
+        throw new Error("arquivo não encontrado (erro 404). Confira se questoes-policiais.json está na raiz do repositório, na branch main, e se o repositório é público.");
+      }
+      throw new Error("o GitHub respondeu com o erro " + resposta.status + ".");
     }
 
-    const dadosOnline = await resposta.json();
+    const texto = await resposta.text();
+    const lista = extrairLista(texto);
 
-    BANCO_ONLINE = Array.isArray(dadosOnline)
-      ? dadosOnline
-      : (dadosOnline.questoes || []);
+    try { localStorage.setItem(CACHE_BANCO, texto); } catch(_){}
 
-    console.log("Banco online carregado:", BANCO_ONLINE.length);
-
-    return BANCO_ONLINE;
+    BANCO_ONLINE = lista;
+    console.log("Banco online carregado:", lista.length);
+    return {questoes: lista, origem: "online", erro: null};
   } catch(erro) {
     console.error("Falha ao carregar banco online:", erro);
-    return [];
+    const motivo = (erro && erro.message) ? erro.message : String(erro);
+    const msg = (erro instanceof TypeError)
+      ? "não foi possível conectar ao GitHub (sem internet, bloqueio de rede ou extensão/antivírus)."
+      : motivo;
+
+    try {
+      const cache = localStorage.getItem(CACHE_BANCO);
+      if(cache){
+        const lista = extrairLista(cache);
+        BANCO_ONLINE = lista;
+        return {questoes: lista, origem: "cache", erro: msg};
+      }
+    } catch(_){}
+
+    return {questoes: [], origem: "nenhuma", erro: msg};
   }
 }
 const BANCO = [
@@ -625,7 +699,7 @@ const BANCO = [
 // IGUALDADE RACIAL E DE GÊNERO
 {m:"Igualdade Racial e de Gênero",p:"A Lei nº 12.288/2010 instituiu o Estatuto da Igualdade Racial.",c:true,r:"Certo. A Lei nº 12.288, de 20 de julho de 2010, é o Estatuto da Igualdade Racial."},
 {m:"Igualdade Racial e de Gênero",p:"A Lei Maria da Penha (Lei nº 11.340/2006) cria mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher.",c:true,r:"Certo. É o objetivo central da Lei nº 11.340/2006."},
-{m:"Igualdade Racial e de Gênero",p:"Segundo a Constituição Federal, a prática do racismo é crime afiançável e prescritível.",c:false,r:"Errado. O racismo é crime INAFIAÇÁVEL e IMPRESCRITÍVEL, sujeito à pena de reclusão (art. 5º, XLII, da CF)."},
+{m:"Igualdade Racial e de Gênero",p:"Segundo a Constituição Federal, a prática do racismo é crime afiançável e prescritível.",c:false,r:"Errado. O racismo é crime INAFIANÇÁVEL e IMPRESCRITÍVEL, sujeito à pena de reclusão (art. 5º, XLII, da CF)."},
 {m:"Igualdade Racial e de Gênero",p:"A Lei nº 7.716/1989 define os crimes resultantes de preconceito de raça ou de cor.",c:true,r:"Certo. É a chamada Lei do Racismo/Preconceito."},
 
 // HISTÓRIA
@@ -650,77 +724,112 @@ BANCO.forEach((q, i) => q.id = i);
 const NOMES_MAT = [...new Set(BANCO.map(q => q.m))];
 let usuario = null, dados = null, fila = [], pos = 0, respondido = false, acertouAtual = false, escolhaAtual = null;
 let sessaoFeitas = 0, sessaoAcertos = 0;
-  async function integrarBancoOnline(){
-  const questoesOnline = await carregarBancoOnline();
-  let adicionadas = 0;
-
-  questoesOnline.forEach(oq => {
-    if(!oq.id || !oq.m || !oq.p) return;
-
-    if(BANCO.some(q => q._onlineId === oq.id)) return;
-
-    const nova = {
-      ...oq,
-      id: BANCO.length,
-      _onlineId: oq.id
-    };
-
-    if(nova.tipo === "multipla"){
-      if(!nova.alternativas || !nova.gabarito) return;
-    } else {
-      nova.c = oq.c;
-      if(typeof nova.c !== "boolean") return;
-    }
-
-    BANCO.push(nova);
-
-    if(!NOMES_MAT.includes(nova.m)){
-      NOMES_MAT.push(nova.m);
-    }
-
-    adicionadas++;
-  });
-
-  console.log("Novas questões adicionadas:", adicionadas);
-  return adicionadas;
+function hashTexto(t){
+  let h = 0;
+  for(let i = 0; i < t.length; i++){ h = ((h << 5) - h + t.charCodeAt(i)) | 0; }
+  return "auto_" + (h >>> 0).toString(36);
 }
-  
-async function integrarBancoOnline(){
-  const questoesOnline = await carregarBancoOnline();
-  let adicionadas = 0;
 
-  questoesOnline.forEach(oq => {
-    if(!oq.id || !oq.m || !oq.p) return;
+function lerCertoErrado(v){
+  if(typeof v === "boolean") return v;
+  if(typeof v === "string"){
+    const s = v.trim().toLowerCase();
+    if(s === "true" || s === "certo" || s === "c") return true;
+    if(s === "false" || s === "errado" || s === "e") return false;
+  }
+  return null;
+}
+
+function mostrarStatusBanco(info){
+  const el = document.getElementById("status-banco");
+  if(!el) return;
+  let cls, html;
+
+  if(info.origem === "online" && info.problemas.length === 0){
+    el.className = "aviso-banco ok oculto";
+    el.innerHTML = "";
+    return;
+  }
+
+  if(info.origem === "online"){
+    cls = "aviso";
+    html = "<b>Banco online carregado com ressalvas.</b> " + info.adicionadas + " questão(ões) nova(s) adicionada(s); " + info.ignoradas + " ignorada(s).";
+  } else if(info.origem === "cache"){
+    cls = "aviso";
+    html = "<b>Usando a última cópia salva do banco online.</b> Não foi possível atualizar: " + esc(info.erro) + " (" + info.adicionadas + " questão(ões) vindas da cópia salva).";
+  } else {
+    cls = "erro";
+    html = "<b>Não foi possível carregar o banco online.</b> Motivo: " + esc(info.erro) + " Você está estudando só com as " + BANCO.length + " questões que já vêm no site.";
+  }
+
+  if(info.problemas.length){
+    html += "<ul>" + info.problemas.slice(0, 5).map(p => "<li>" + esc(p) + "</li>").join("") + "</ul>";
+  }
+
+  el.className = "aviso-banco " + cls;
+  el.innerHTML = html;
+}
+
+async function integrarBancoOnline(){
+  const res = await carregarBancoOnline();
+  const jaTem = new Set(BANCO.filter(q => q._onlineId !== undefined).map(q => q._onlineId));
+  let adicionadas = 0, ignoradas = 0, repetidas = 0;
+  const problemas = [];
+
+  res.questoes.forEach((oq, idx) => {
+    const ref = "Questão " + (idx + 1) + " do JSON";
+
+    if(!oq || typeof oq !== "object"){ ignoradas++; problemas.push(ref + ": não é um objeto."); return; }
+    if(!oq.m || !oq.p){ ignoradas++; problemas.push(ref + ': faltam os campos "m" (matéria) e/ou "p" (enunciado).'); return; }
+
+    const idOnline = (oq.id !== undefined && oq.id !== null && oq.id !== "") ? oq.id : hashTexto(String(oq.p));
 
     // Evita adicionar a mesma questão duas vezes
-    if(BANCO.some(q => q._onlineId === oq.id)) return;
+    if(jaTem.has(idOnline)){ repetidas++; return; }
 
-    const nova = {
-      ...oq,
-      id: BANCO.length,
-      _onlineId: oq.id
-    };
+    const nova = { ...oq, id: BANCO.length, _onlineId: idOnline };
 
     if(nova.tipo === "multipla"){
-      if(!nova.alternativas || !nova.gabarito) return;
+      if(!nova.alternativas || typeof nova.alternativas !== "object" || !nova.gabarito){
+        ignoradas++; problemas.push(ref + ': múltipla escolha precisa de "alternativas" e "gabarito".'); return;
+      }
+      nova.gabarito = String(nova.gabarito).toUpperCase();
     } else {
-      nova.c = oq.c;
-      if(typeof nova.c !== "boolean") return;
+      const c = lerCertoErrado(oq.c);
+      if(c === null){
+        ignoradas++; problemas.push(ref + ': o campo "c" precisa ser true ou false.'); return;
+      }
+      nova.c = c;
+      if(nova.r === undefined) nova.r = "";
     }
 
     BANCO.push(nova);
-
-    if(!NOMES_MAT.includes(nova.m)){
-      NOMES_MAT.push(nova.m);
-    }
-
+    jaTem.add(idOnline);
+    if(!NOMES_MAT.includes(nova.m)) NOMES_MAT.push(nova.m);
     adicionadas++;
   });
 
-  console.log("Novas questões adicionadas:", adicionadas);
-  return adicionadas;
+  console.log("Novas questões adicionadas:", adicionadas, "| ignoradas:", ignoradas, "| já existentes:", repetidas);
+  const info = { origem: res.origem, erro: res.erro, adicionadas, ignoradas, repetidas, problemas };
+  mostrarStatusBanco(info);
+  return info;
 }
 
+
+function esc(t){
+  return String(t == null ? "" : t)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+}
+
+const TELAS = ["hoje","pmba","ampliado","simulado","materia","revisao","painel"];
+const TELAS_QUESTAO = ["hoje","pmba","ampliado","simulado","materia","revisao"];
+
+function telaQuestaoAtiva(){
+  return TELAS_QUESTAO
+    .map(t => document.getElementById("tela-" + t))
+    .find(el => el && !el.classList.contains("oculto")) || null;
+}
 
 function chave(){ return "pmba_" + usuario; }
 function salvar(){ localStorage.setItem(chave(), JSON.stringify(dados)); }
@@ -765,7 +874,7 @@ function sair(){
   usuario = null;
   localStorage.removeItem("pmba_ultimo");
   document.getElementById("menu").classList.add("oculto");
-  ["hoje","materia","revisao","painel"].forEach(t => document.getElementById("tela-"+t).classList.add("oculto"));
+  TELAS.forEach(t => document.getElementById("tela-"+t).classList.add("oculto"));
   document.getElementById("usuario").value = "";
   document.getElementById("tela-login").classList.remove("oculto");
 }
@@ -827,7 +936,7 @@ function iniciar(lista){
 function telaHoje(){
   sortearDia();
   const el = document.getElementById("tela-hoje");
-  el.innerHTML = '<div class="caixa"><h2>Questões do dia</h2><p class="subtexto">Olá, <b>' + usuario + '</b>! Julgue cada afirmação como <b>Certo</b> ou <b>Errado</b> (' + dados.sorteio.length + ' questões embaralhadas).</p><button class="btn" onclick="iniciar(dados.sorteio)">Começar bateria</button></div><div id="area-cartao"></div>';
+  el.innerHTML = '<div class="caixa"><h2>Questões do dia</h2><p class="subtexto">Olá, <b>' + esc(usuario) + '</b>! Julgue cada afirmação como <b>Certo</b> ou <b>Errado</b> (' + dados.sorteio.length + ' questões embaralhadas).</p><button class="btn" onclick="iniciar(dados.sorteio)">Começar bateria</button></div><div id="area-cartao"></div>';
 }
 
 function telaTreinoPMBA(){
@@ -879,17 +988,12 @@ function telaSimulado(){
       '<p><b>' + disponiveis + '</b> questão(ões) disponíveis no banco.</p>' +
       (disponiveis >= 80
         ? '<button class="btn" onclick="iniciarSimulado80()">Iniciar simulado</button>'
-        : '<p class="subtexto">Você precisa cadastrar pelo menos 80 questões para iniciar o simulado. Atualmente existem ' + disponiveis + '.</p>') +
+        : '<p class="subtexto">O banco tem menos de 80 questões; o simulado usará as ' + disponiveis + ' disponíveis.</p><button class="btn" onclick="iniciarSimulado80()">Iniciar simulado</button>') +
     '</div>' +
     '<div id="area-cartao"></div>';
 }
 
 function iniciarSimulado80(){
-  if(BANCO.length < 80){
-    alert("São necessárias pelo menos 80 questões cadastradas.");
-    return;
-  }
-
   const ids = BANCO.map(q => q.id);
   const selecionadas = embaralhar(ids).slice(0, 80);
 
@@ -899,7 +1003,7 @@ function iniciarSimulado80(){
 function telaMaterias(){
   const el = document.getElementById("tela-materia");
   let h = '<div class="caixa"><h2>Treino por matéria</h2><p class="subtexto">Selecione uma disciplina do edital para iniciar uma bateria embaralhada.</p><select id="sel-mat">';
-  NOMES_MAT.forEach(m => h += '<option>' + m + '</option>');
+  NOMES_MAT.forEach(m => h += '<option>' + esc(m) + '</option>');
   h += '</select><button class="btn" onclick="estudarMateria()">Estudar matéria</button></div><div id="area-cartao"></div>';
   el.innerHTML = h;
 }
@@ -917,22 +1021,8 @@ function telaRevisao(){
 
 
 function desenharCartao(){
-  const telas = [
-  "tela-hoje",
-  "tela-pmba",
-  "tela-ampliado",
-  "tela-simulado",
-  "tela-materia",
-  "tela-revisao"
-];
-
-const telaAtiva = telas
-  .map(id => document.getElementById(id))
-  .find(el => el && !el.classList.contains("oculto"));
-
-const area = telaAtiva
-  ? telaAtiva.querySelector("#area-cartao")
-  : null;
+  const telaAtiva = telaQuestaoAtiva();
+  const area = telaAtiva ? telaAtiva.querySelector("#area-cartao") : null;
   if(!area) return;
 
   if(pos >= fila.length){
@@ -953,16 +1043,16 @@ const area = telaAtiva
   const resumoBateria = sessaoFeitas ? ' • Bateria: ' + sessaoAcertos + '/' + sessaoFeitas : '';
 
   let h = '<div class="caixa">';
-  h += '<div class="meta-topo"><span class="tag">' + q.m + '</span><span class="contador">Questão ' + (pos+1) + ' de ' + fila.length + resumoBateria + '</span></div>';
+  h += '<div class="meta-topo"><span class="tag">' + esc(q.m) + '</span><span class="contador">Questão ' + (pos+1) + ' de ' + fila.length + resumoBateria + '</span></div>';
   h += '<div class="trilha-progresso"><div style="width:' + pctTrilha + '%"></div></div>';
-  h += '<div class="cartao">' + q.p + '</div>';
+  h += '<div class="cartao">' + esc(q.p) + '</div>';
 
   if(multipla){
     h += '<div class="alternativas">';
     Object.entries(q.alternativas).forEach(([letra, texto]) => {
       h += '<button class="btn claro" style="display:block;width:100%;text-align:left;margin:8px 0" ' +
         (respondido ? 'disabled' : '') +
-        ' onclick="julgar(\'' + letra + '\')"><b>' + letra + ')</b> ' + texto + '</button>';
+        ' onclick="julgar(\'' + letra + '\')"><b>' + esc(letra) + ')</b> ' + esc(texto) + '</button>';
     });
     h += '</div>';
   } else if(!respondido){
@@ -979,8 +1069,9 @@ const area = telaAtiva
     } else {
       h += '<div class="feedback err"><b>Você errou! Você marcou ' + escolhaTexto + ', mas o gabarito é ' + gabaritoTexto + '.</b>';
     }
-    h += '<div class="explicacao">' + q.r + '</div>';
-    h += '<div class="aviso-salvo">✓ Salvo no perfil de ' + usuario + '</div></div>';
+    h += '<div class="explicacao">' + esc(q.r) + '</div>';
+    h += '<div class="aviso-salvo">✓ Salvo no perfil de ' + esc(usuario) + '</div></div>';
+    h += blocoDetalhe(q);
     h += '<p style="margin:14px 0 0"><button class="btn" onclick="proxima()">Próxima questão</button> <span class="atalho-dica" style="margin-left:6px">ou pressione <b>Enter</b> / <b>Espaço</b></span></p>';
   }
 
@@ -996,7 +1087,7 @@ function julgar(marcouCerto){
   escolhaAtual = marcouCerto;
 
   if(q.tipo === "multipla"){
-    acertouAtual = (marcouCerto === q.gabarito);
+    acertouAtual = (String(marcouCerto).toUpperCase() === String(q.gabarito).toUpperCase());
   } else {
     acertouAtual = (marcouCerto === q.c);
   }
@@ -1022,6 +1113,78 @@ function julgar(marcouCerto){
 }
 
 
+function blocoDetalhe(q){
+  let h = '<div class="detalhe">';
+
+  if(q.ex){
+    h += '<details' + (acertouAtual ? '' : ' open') + '><summary>Ver explicação detalhada</summary><div class="detalhe-corpo">';
+
+    if(q.alternativas && q.ex.erradas){
+      h += '<p class="detalhe-titulo">Por que as outras alternativas estão erradas</p><ul>';
+      Object.keys(q.alternativas).forEach(letra => {
+        if(q.ex.erradas[letra]){
+          h += '<li><b>' + esc(letra) + ')</b> ' + esc(q.ex.erradas[letra]) + '</li>';
+        }
+      });
+      h += '</ul>';
+    }
+
+    if(q.ex.macete){
+      h += '<p class="detalhe-macete"><b>Macete:</b> ' + esc(q.ex.macete) + '</p>';
+    }
+
+    h += '</div></details>';
+  }
+
+  h += '<div class="detalhe-ia"><button class="btn claro" onclick="perguntarIA()">Perguntar à IA sobre esta questão</button>';
+  h += '<span id="aviso-ia" class="atalho-dica"></span></div>';
+  h += '</div>';
+  return h;
+}
+
+function montarPromptIA(q){
+  const multipla = q.tipo === "multipla";
+  let t = "Estou estudando para o concurso da Polícia Militar da Bahia (PMBA) e quero entender esta questão de " + q.m + ".\n\n";
+  t += "Questão: " + q.p + "\n";
+
+  if(multipla){
+    Object.entries(q.alternativas).forEach(([letra, texto]) => { t += letra + ") " + texto + "\n"; });
+    t += "\nGabarito: " + q.gabarito + "\n";
+    if(escolhaAtual) t += "Eu marquei: " + escolhaAtual + "\n";
+  } else {
+    t += "\nGabarito: " + (q.c ? "CERTO" : "ERRADO") + "\n";
+    if(escolhaAtual === true || escolhaAtual === false){
+      t += "Eu marquei: " + (escolhaAtual ? "CERTO" : "ERRADO") + "\n";
+    }
+  }
+
+  t += "\nExplique de forma simples por que esse é o gabarito, por que as outras opções estão erradas (se houver), " +
+       "e me dê um macete e um exemplo para eu não errar de novo.";
+  return t;
+}
+
+async function perguntarIA(){
+  const q = BANCO[fila[pos]];
+  if(!q) return;
+
+  const prompt = montarPromptIA(q);
+  let copiou = false;
+
+  try {
+    await navigator.clipboard.writeText(prompt);
+    copiou = true;
+  } catch(_){}
+
+  window.open("https://claude.ai/new?q=" + encodeURIComponent(prompt), "_blank", "noopener");
+
+  const aviso = document.getElementById("aviso-ia");
+  if(aviso){
+    aviso.textContent = copiou
+      ? "Pergunta copiada. Se a conversa abrir vazia, cole com Ctrl+V."
+      : "Se a conversa abrir vazia, copie a questão e cole na IA.";
+  }
+}
+
 function proxima(){
   if(!respondido) return;
   pos++;
@@ -1037,7 +1200,7 @@ function telaPainel(){
   const total = ac + er;
   const pct = total ? Math.round(ac*100/total) : 0;
 
-  let h = '<div class="caixa"><h2>Desempenho de ' + usuario + '</h2><p class="subtexto">Estatísticas acumuladas salvas localmente neste navegador.</p>';
+  let h = '<div class="caixa"><h2>Desempenho de ' + esc(usuario) + '</h2><p class="subtexto">Estatísticas acumuladas salvas localmente neste navegador.</p>';
   h += '<div class="grade">';
   h += '<div class="stat-card"><b>' + total + '</b><span>Respondidas</span></div>';
   h += '<div class="stat-card ok-card"><b>' + ac + '</b><span>Acertos</span></div>';
@@ -1050,7 +1213,7 @@ function telaPainel(){
     let a = 0, e = 0;
     BANCO.filter(q => q.m === m).forEach(q => { const r = dados.hist[q.id]; if(r){ a += r.acertos; e += r.erros; } });
     const t = a + e, p = t ? Math.round(a*100/t) : 0;
-    h += '<div class="linha"><span>' + m + '</span><small>' + a + ' acertos • ' + e + ' erros (' + p + '%)</small></div>';
+    h += '<div class="linha"><span>' + esc(m) + '</span><small>' + a + ' acertos • ' + e + ' erros (' + p + '%)</small></div>';
     h += '<div class="barra"><div style="width:' + p + '%"></div></div>';
   });
   h += '</div>';
@@ -1106,18 +1269,24 @@ document.addEventListener("keydown", (e) => {
   if(!usuario) return;
   const tag = document.activeElement && document.activeElement.tagName;
   if(tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
-  if(!document.getElementById("area-cartao") || document.getElementById("tela-hoje").classList.contains("oculto") && document.getElementById("tela-materia").classList.contains("oculto") && document.getElementById("tela-revisao").classList.contains("oculto")) return;
-  if(pos >= fila.length) return;
+  if(!telaQuestaoAtiva() || !document.getElementById("area-cartao")) return;
+  if(!fila.length || pos >= fila.length) return;
 
+  const q = BANCO[fila[pos]];
+  const multipla = q && q.tipo === "multipla";
   const k = e.key.toLowerCase();
+
   if(!respondido){
-    if(k === "1" || k === "c") julgar(true);
-    if(k === "2" || k === "e") julgar(false);
-  } else {
-    if(e.key === "Enter" || e.key === " "){
-      e.preventDefault();
-      proxima();
+    if(multipla){
+      const letra = e.key.toUpperCase();
+      if(q.alternativas && Object.prototype.hasOwnProperty.call(q.alternativas, letra)) julgar(letra);
+    } else {
+      if(k === "1" || k === "c") julgar(true);
+      if(k === "2" || k === "e") julgar(false);
     }
+  } else if(e.key === "Enter" || e.key === " "){
+    e.preventDefault();
+    proxima();
   }
 });
 
@@ -1128,5 +1297,4 @@ window.onload = () => {
 </script>
 </body>
 </html>
-
 
