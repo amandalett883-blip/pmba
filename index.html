@@ -829,6 +829,25 @@ function telaHoje(){
   el.innerHTML = '<div class="caixa"><h2>Questões do dia</h2><p class="subtexto">Olá, <b>' + usuario + '</b>! Julgue cada afirmação como <b>Certo</b> ou <b>Errado</b> (' + dados.sorteio.length + ' questões embaralhadas).</p><button class="btn" onclick="iniciar(dados.sorteio)">Começar bateria</button></div><div id="area-cartao"></div>';
 }
 
+function telaTreinoPMBA(){
+  const el = document.getElementById("tela-pmba");
+
+  const ids = BANCO
+    .filter(q => q.prova && q.prova.toUpperCase().includes("PMBA"))
+    .map(q => q.id);
+
+  el.innerHTML =
+    '<div class="caixa">' +
+      '<h2>Treino PMBA</h2>' +
+      '<p class="subtexto">Questões identificadas como pertencentes à prova da Polícia Militar da Bahia.</p>' +
+      '<p><b>' + ids.length + '</b> questão(ões) disponíveis.</p>' +
+      (ids.length
+        ? '<button class="btn" onclick="iniciar([' + ids.join(",") + '])">Começar treino PMBA</button>'
+        : '<p class="subtexto">Ainda não há questões cadastradas com a identificação PMBA. Adicione questões ao banco online para utilizar este modo.</p>') +
+    '</div>' +
+    '<div id="area-cartao"></div>';
+}
+
 function telaMaterias(){
   const el = document.getElementById("tela-materia");
   let h = '<div class="caixa"><h2>Treino por matéria</h2><p class="subtexto">Selecione uma disciplina do edital para iniciar uma bateria embaralhada.</p><select id="sel-mat">';
