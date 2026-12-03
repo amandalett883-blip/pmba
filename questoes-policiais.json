@@ -1,5 +1,5 @@
 {
-  "versao": 3,
+  "versao": 4,
   "atualizado_em": "2026-12-02",
   "observacao": "Questões autorais para estudo, elaboradas em estilo semelhante ao de provas objetivas da FCC. Não são questões oficiais nem foram extraídas de provas anteriores. | Segundo lote de questões autorais para estudo, em estilo semelhante ao de provas objetivas da FCC. Não são questões oficiais nem foram extraídas de provas anteriores. IDs pmba-aut-041 a pmba-aut-080.",
   "questoes": [
@@ -19,7 +19,16 @@
         "E": "finalidade."
       },
       "gabarito": "B",
-      "r": "“Embora” é conjunção subordinativa concessiva: apresenta um fato que poderia contrariar a oração principal, mas não impede que ela se realize."
+      "r": "“Embora” é conjunção subordinativa concessiva: apresenta um fato que poderia contrariar a oração principal, mas não impede que ela se realize.",
+      "ex": {
+        "erradas": {
+          "A": "Causa usaria “porque” ou “já que”; aqui há contraste, não motivo.",
+          "C": "Consequência usaria “tão... que”; “embora” não indica resultado.",
+          "D": "Condição usaria “se”, “caso” ou “desde que”.",
+          "E": "Finalidade usaria “para que” ou “a fim de que”."
+        },
+        "macete": "Embora, conquanto, ainda que e mesmo que = concessão (equivale a “apesar de”)."
+      }
     },
     {
       "id": "pmba-aut-002",
@@ -37,7 +46,16 @@
         "E": "Os agentes começaram à investigar o caso."
       },
       "gabarito": "C",
-      "r": "O verbo “comunicar”, nesse contexto, rege a preposição “a”, e “autoridade” admite artigo feminino “a”: a + a = à. Não há crase antes de “uma”, pronome pessoal ou verbo."
+      "r": "O verbo “comunicar”, nesse contexto, rege a preposição “a”, e “autoridade” admite artigo feminino “a”: a + a = à. Não há crase antes de “uma”, pronome pessoal ou verbo.",
+      "ex": {
+        "erradas": {
+          "A": "Não há crase antes de “uma” (artigo indefinido).",
+          "B": "Em expressões com palavra repetida (“frente a frente”) não há crase.",
+          "D": "Não há crase antes de pronome pessoal (“a ele”).",
+          "E": "Não há crase antes de verbo (“a investigar”)."
+        },
+        "macete": "Não há crase antes de verbo, pronome pessoal, artigo indefinido ou palavras repetidas."
+      }
     },
     {
       "id": "pmba-aut-003",
@@ -55,7 +73,16 @@
         "E": "partícula expletiva."
       },
       "gabarito": "B",
-      "r": "“Que” retoma “documentos” e introduz oração adjetiva. Na oração “que foram recolhidos”, o pronome relativo funciona como sujeito da locução verbal “foram recolhidos”."
+      "r": "“Que” retoma “documentos” e introduz oração adjetiva. Na oração “que foram recolhidos”, o pronome relativo funciona como sujeito da locução verbal “foram recolhidos”.",
+      "ex": {
+        "erradas": {
+          "A": "O “que” retoma “documentos” (= “os quais”); portanto é pronome relativo, não conjunção.",
+          "C": "“Foram recolhidos” está na voz passiva: os documentos são recolhidos. O “que” é sujeito, não objeto.",
+          "D": "Não há ideia de causa; a oração apenas especifica quais documentos.",
+          "E": "Partícula expletiva é de realce e pode ser retirada; aqui o “que” não pode."
+        },
+        "macete": "Teste: troque “que” por “o qual/os quais”. Se couber, é pronome relativo."
+      }
     },
     {
       "id": "pmba-aut-004",
@@ -73,7 +100,16 @@
         "E": "Tratam-se de procedimentos administrativos."
       },
       "gabarito": "D",
-      "r": "“Existir” é verbo pessoal e concorda com o sujeito “medidas preventivas eficazes”; por isso, “devem existir”. “Fazer” indicando tempo e “haver” no sentido de existir são impessoais."
+      "r": "“Existir” é verbo pessoal e concorda com o sujeito “medidas preventivas eficazes”; por isso, “devem existir”. “Fazer” indicando tempo e “haver” no sentido de existir são impessoais.",
+      "ex": {
+        "erradas": {
+          "A": "“Fazer” indicando tempo é impessoal: “Faz três meses”.",
+          "B": "“Haver” no sentido de existir é impessoal: “Houve diversas ocorrências”.",
+          "C": "“Existir” é pessoal e concorda com “registros”: “Existem registros”.",
+          "E": "“Tratar-se de” é impessoal (sujeito indeterminado): “Trata-se de procedimentos”."
+        },
+        "macete": "Haver (= existir), fazer (tempo) e “tratar-se de” ficam no singular. Existir e ocorrer concordam."
+      }
     },
     {
       "id": "pmba-aut-005",
@@ -91,7 +127,16 @@
         "E": "24 agentes."
       },
       "gabarito": "C",
-      "r": "O trabalho total é constante: 12 × 5 = 60 agente-horas. Em 3 horas, são necessários 60 ÷ 3 = 20 agentes."
+      "r": "O trabalho total é constante: 12 × 5 = 60 agente-horas. Em 3 horas, são necessários 60 ÷ 3 = 20 agentes.",
+      "ex": {
+        "erradas": {
+          "A": "15 agentes levariam 60 ÷ 15 = 4 horas, não 3.",
+          "B": "18 agentes levariam 60 ÷ 18 ≈ 3,3 horas.",
+          "D": "22 agentes levariam 60 ÷ 22 ≈ 2,7 horas.",
+          "E": "24 agentes levariam 60 ÷ 24 = 2,5 horas."
+        },
+        "macete": "Pessoas × tempo = constante (grandezas inversamente proporcionais)."
+      }
     },
     {
       "id": "pmba-aut-006",
@@ -109,7 +154,16 @@
         "E": "48."
       },
       "gabarito": "D",
-      "r": "Se 18 correspondem a 40%, então o total é 18 ÷ 0,40 = 45 participantes."
+      "r": "Se 18 correspondem a 40%, então o total é 18 ÷ 0,40 = 45 participantes.",
+      "ex": {
+        "erradas": {
+          "A": "40% de 36 é 14,4, e não 18.",
+          "B": "40% de 40 é 16, e não 18.",
+          "C": "40% de 42 é 16,8, e não 18.",
+          "E": "40% de 48 é 19,2, e não 18."
+        },
+        "macete": "Parte ÷ porcentagem = todo. Aqui: 18 ÷ 0,40 = 45."
+      }
     },
     {
       "id": "pmba-aut-007",
@@ -127,7 +181,16 @@
         "E": "24 litros."
       },
       "gabarito": "C",
-      "r": "O consumo é 12/150 = 0,08 litro por quilômetro. Para 275 km: 275 × 0,08 = 22 litros."
+      "r": "O consumo é 12/150 = 0,08 litro por quilômetro. Para 275 km: 275 × 0,08 = 22 litros.",
+      "ex": {
+        "erradas": {
+          "A": "20 litros rendem 20 × 12,5 = 250 km, e não 275.",
+          "B": "21 litros rendem 262,5 km.",
+          "D": "23 litros rendem 287,5 km.",
+          "E": "24 litros rendem 300 km."
+        },
+        "macete": "Regra de três direta: mais quilômetros, mais litros. Consumo: 12,5 km por litro."
+      }
     },
     {
       "id": "pmba-aut-008",
@@ -145,7 +208,16 @@
         "E": "7,8."
       },
       "gabarito": "D",
-      "r": "A soma das cinco notas é 5 × 7,2 = 36. As quatro conhecidas somam 28,5. Logo, a quinta nota é 36 − 28,5 = 7,5."
+      "r": "A soma das cinco notas é 5 × 7,2 = 36. As quatro conhecidas somam 28,5. Logo, a quinta nota é 36 − 28,5 = 7,5.",
+      "ex": {
+        "erradas": {
+          "A": "Com 7,0 a soma seria 35,5 e a média 7,1.",
+          "B": "Com 7,2 a soma seria 35,7 e a média 7,14.",
+          "C": "Com 7,3 a soma seria 35,8 e a média 7,16.",
+          "E": "Com 7,8 a soma seria 36,3 e a média 7,26."
+        },
+        "macete": "Média × quantidade = soma total. Descubra o que falta para fechar a soma."
+      }
     },
     {
       "id": "pmba-aut-009",
@@ -163,7 +235,16 @@
         "E": "confirmar que a mensagem foi lida."
       },
       "gabarito": "C",
-      "r": "O campo Cco oculta dos demais destinatários os endereços nele inseridos. Ele não criptografa a mensagem nem garante confirmação de leitura."
+      "r": "O campo Cco oculta dos demais destinatários os endereços nele inseridos. Ele não criptografa a mensagem nem garante confirmação de leitura.",
+      "ex": {
+        "erradas": {
+          "A": "Impedir resposta não é função do Cco.",
+          "B": "O Cco não criptografa; esconde endereços.",
+          "D": "O Cco não tem relação com anexos.",
+          "E": "Confirmação de leitura é um recurso diferente e nem sempre é garantida."
+        },
+        "macete": "Cco = Cópia Oculta: ninguém vê quem mais recebeu a mensagem."
+      }
     },
     {
       "id": "pmba-aut-010",
@@ -181,7 +262,16 @@
         "E": "keylogger."
       },
       "gabarito": "B",
-      "r": "Ransomware é um tipo de malware que sequestra dados ou sistemas, frequentemente criptografando arquivos e exigindo resgate. O pagamento não garante a recuperação."
+      "r": "Ransomware é um tipo de malware que sequestra dados ou sistemas, frequentemente criptografando arquivos e exigindo resgate. O pagamento não garante a recuperação.",
+      "ex": {
+        "erradas": {
+          "A": "Spyware espiona atividades, mas não sequestra arquivos.",
+          "C": "Adware exibe propagandas indesejadas.",
+          "D": "Firewall é ferramenta de defesa, não malware.",
+          "E": "Keylogger captura o que é digitado."
+        },
+        "macete": "Ransom = resgate. Sequestro de dados + pedido de pagamento = ransomware."
+      }
     },
     {
       "id": "pmba-aut-011",
@@ -199,7 +289,16 @@
         "E": "=$A2+B$1"
       },
       "gabarito": "C",
-      "r": "A referência $A$1 é absoluta e não se altera. A referência B1 é relativa; ao copiar uma linha para baixo, passa a ser B2."
+      "r": "A referência $A$1 é absoluta e não se altera. A referência B1 é relativa; ao copiar uma linha para baixo, passa a ser B2.",
+      "ex": {
+        "erradas": {
+          "A": "$A$1 é absoluta e não vira $A$2.",
+          "B": "=A1+B1 deixaria o primeiro termo sem o travamento ($A$1) da fórmula original.",
+          "D": "B1 é relativa: copiada uma linha para baixo, vira B2.",
+          "E": "Troca os travamentos; a fórmula original não tinha $A2 nem B$1."
+        },
+        "macete": "O cifrão trava: $A$1 não se move. Sem cifrão, a referência acompanha a cópia."
+      }
     },
     {
       "id": "pmba-aut-012",
@@ -217,7 +316,16 @@
         "E": "dispensa atualizações do sistema."
       },
       "gabarito": "C",
-      "r": "A autenticação multifator combina categorias distintas, como algo que a pessoa sabe (senha) e algo que possui (token ou celular). Ela reduz riscos, mas não elimina todos os ataques."
+      "r": "A autenticação multifator combina categorias distintas, como algo que a pessoa sabe (senha) e algo que possui (token ou celular). Ela reduz riscos, mas não elimina todos os ataques.",
+      "ex": {
+        "erradas": {
+          "A": "Não troca a senha por pergunta pública; soma outro fator.",
+          "B": "Duas senhas iguais seriam o mesmo fator, sem ganho real.",
+          "D": "Reduz o risco, mas não impede todo phishing.",
+          "E": "Não dispensa atualizações do sistema."
+        },
+        "macete": "Saber (senha) + ter (celular/token) + ser (biometria): fatores diferentes."
+      }
     },
     {
       "id": "pmba-aut-013",
@@ -235,7 +343,16 @@
         "E": "pratica ato absolutamente incapaz de produzir o resultado, em qualquer hipótese."
       },
       "gabarito": "B",
-      "r": "O art. 14, II, do Código Penal define o crime tentado como aquele cuja execução foi iniciada, mas não se consuma por circunstâncias alheias à vontade do agente."
+      "r": "O art. 14, II, do Código Penal define o crime tentado como aquele cuja execução foi iniciada, mas não se consuma por circunstâncias alheias à vontade do agente.",
+      "ex": {
+        "erradas": {
+          "A": "Só preparação, sem ato executório, não é tentativa.",
+          "C": "Crime consumado seguido de arrependimento é outro instituto (art. 16).",
+          "D": "Omissão sem dever jurídico de agir não é tentativa.",
+          "E": "Ato absolutamente incapaz de produzir o resultado é crime impossível (art. 17)."
+        },
+        "macete": "Tentativa = começou a executar + não consumou por causa externa. Desistiu por vontade própria: desistência voluntária."
+      }
     },
     {
       "id": "pmba-aut-014",
@@ -253,7 +370,16 @@
         "E": "pratica o fato por medo de sofrer crítica social."
       },
       "gabarito": "A",
-      "r": "O art. 25 do Código Penal exige injusta agressão atual ou iminente, a direito próprio ou alheio, e uso moderado dos meios necessários."
+      "r": "O art. 25 do Código Penal exige injusta agressão atual ou iminente, a direito próprio ou alheio, e uso moderado dos meios necessários.",
+      "ex": {
+        "erradas": {
+          "B": "Agressão passada é vingança, não defesa.",
+          "C": "Legítima defesa exige injusta agressão, não perigo criado pelo próprio agente.",
+          "D": "Meio excessivo e ameaça futura e incerta não preenchem os requisitos.",
+          "E": "Medo de crítica social não é agressão injusta."
+        },
+        "macete": "Injusta agressão + atual ou iminente + meios necessários usados com moderação."
+      }
     },
     {
       "id": "pmba-aut-015",
@@ -271,7 +397,16 @@
         "E": "apenas se houver ajuste escrito entre os envolvidos."
       },
       "gabarito": "C",
-      "r": "O art. 29 do Código Penal estabelece que quem concorre para o crime incide nas penas a ele cominadas, na medida de sua culpabilidade."
+      "r": "O art. 29 do Código Penal estabelece que quem concorre para o crime incide nas penas a ele cominadas, na medida de sua culpabilidade.",
+      "ex": {
+        "erradas": {
+          "A": "A pena é individualizada; não é sempre igual.",
+          "B": "A culpabilidade é justamente o parâmetro.",
+          "D": "Quem concorre “de qualquer modo” responde, mesmo sem executar o núcleo do tipo.",
+          "E": "Não se exige ajuste escrito."
+        },
+        "macete": "Art. 29: cada um responde na medida da sua culpabilidade."
+      }
     },
     {
       "id": "pmba-aut-016",
@@ -289,7 +424,16 @@
         "E": "excesso de exação."
       },
       "gabarito": "D",
-      "r": "O peculato-apropriação está previsto no art. 312 do Código Penal: o funcionário público apropria-se de dinheiro, valor ou outro bem móvel, público ou particular, de que tem posse em razão do cargo."
+      "r": "O peculato-apropriação está previsto no art. 312 do Código Penal: o funcionário público apropria-se de dinheiro, valor ou outro bem móvel, público ou particular, de que tem posse em razão do cargo.",
+      "ex": {
+        "erradas": {
+          "A": "Concussão é exigir vantagem indevida, não apropriar-se.",
+          "B": "Corrupção passiva é solicitar, receber ou aceitar promessa de vantagem.",
+          "C": "Prevaricação é retardar ou omitir ato de ofício para satisfazer interesse pessoal.",
+          "E": "Excesso de exação é cobrar tributo que sabe indevido."
+        },
+        "macete": "Peculato = servidor se apropria do que tem posse em razão do cargo."
+      }
     },
     {
       "id": "pmba-aut-017",
@@ -307,7 +451,16 @@
         "E": "competência privativa do Poder Judiciário."
       },
       "gabarito": "B",
-      "r": "O caput do art. 144 da Constituição Federal dispõe que a segurança pública é dever do Estado, direito e responsabilidade de todos."
+      "r": "O caput do art. 144 da Constituição Federal dispõe que a segurança pública é dever do Estado, direito e responsabilidade de todos.",
+      "ex": {
+        "erradas": {
+          "A": "Não é exclusiva das Forças Armadas.",
+          "C": "Não é responsabilidade exclusiva dos municípios.",
+          "D": "É dever, não atividade facultativa.",
+          "E": "Não é competência privativa do Judiciário."
+        },
+        "macete": "Art. 144: dever do Estado, direito e responsabilidade de todos."
+      }
     },
     {
       "id": "pmba-aut-018",
@@ -325,7 +478,16 @@
         "E": "que envolva investigação criminal."
       },
       "gabarito": "A",
-      "r": "O art. 5º, III, da Constituição Federal estabelece que ninguém será submetido a tortura nem a tratamento desumano ou degradante."
+      "r": "O art. 5º, III, da Constituição Federal estabelece que ninguém será submetido a tortura nem a tratamento desumano ou degradante.",
+      "ex": {
+        "erradas": {
+          "B": "O inciso não fala em tratamento administrativo ou disciplinar.",
+          "C": "A liberdade pode ser restringida nos casos legais.",
+          "D": "Atividade econômica não é objeto desse inciso.",
+          "E": "Investigação criminal é permitida, respeitados os direitos."
+        },
+        "macete": "Tortura, tratamento desumano ou degradante: proibidos (art. 5º, III)."
+      }
     },
     {
       "id": "pmba-aut-019",
@@ -343,7 +505,16 @@
         "E": "em qualquer investigação administrativa."
       },
       "gabarito": "C",
-      "r": "O art. 5º, XI, prevê as exceções: flagrante delito, desastre, prestação de socorro, ou, durante o dia, por determinação judicial."
+      "r": "O art. 5º, XI, prevê as exceções: flagrante delito, desastre, prestação de socorro, ou, durante o dia, por determinação judicial.",
+      "ex": {
+        "erradas": {
+          "A": "A ordem judicial só vale durante o dia.",
+          "B": "À noite, mandado judicial não autoriza entrada.",
+          "D": "O Ministério Público não pode autorizar entrada.",
+          "E": "Investigação administrativa não autoriza."
+        },
+        "macete": "À noite: só FDS (Flagrante, Desastre, Socorro). De dia: também ordem judicial."
+      }
     },
     {
       "id": "pmba-aut-020",
@@ -361,7 +532,16 @@
         "E": "a fiscalização das fronteiras marítimas."
       },
       "gabarito": "B",
-      "r": "O art. 144, § 5º, da Constituição Federal atribui às polícias militares a polícia ostensiva e a preservação da ordem pública."
+      "r": "O art. 144, § 5º, da Constituição Federal atribui às polícias militares a polícia ostensiva e a preservação da ordem pública.",
+      "ex": {
+        "erradas": {
+          "A": "Polícia judiciária da União cabe à Polícia Federal.",
+          "C": "Investigação de crimes é, em regra, da polícia civil.",
+          "D": "Defesa externa é das Forças Armadas.",
+          "E": "A fiscalização de fronteiras não é função da PM."
+        },
+        "macete": "PM = ostensiva + ordem pública. Polícia civil = judiciária + apuração de infrações."
+      }
     },
     {
       "id": "pmba-aut-021",
@@ -379,7 +559,16 @@
         "E": "delegar irrestritamente toda atividade estatal a particulares."
       },
       "gabarito": "B",
-      "r": "O poder de polícia limita ou disciplina direitos, interesses ou liberdades em razão do interesse público, observados a lei e os direitos fundamentais."
+      "r": "O poder de polícia limita ou disciplina direitos, interesses ou liberdades em razão do interesse público, observados a lei e os direitos fundamentais.",
+      "ex": {
+        "erradas": {
+          "A": "Criar crimes e penas cabe à lei, ou seja, ao Legislativo.",
+          "C": "A Administração deve obedecer à lei (legalidade).",
+          "D": "Julgar conflitos com definitividade é do Judiciário.",
+          "E": "A delegação tem limites legais; não é irrestrita."
+        },
+        "macete": "Poder de polícia = limita direitos individuais em favor da coletividade, dentro da lei."
+      }
     },
     {
       "id": "pmba-aut-022",
@@ -397,7 +586,16 @@
         "E": "delegação de competência."
       },
       "gabarito": "B",
-      "r": "O desvio de finalidade, também chamado desvio de poder, ocorre quando a competência é exercida para alcançar finalidade distinta da prevista no ordenamento."
+      "r": "O desvio de finalidade, também chamado desvio de poder, ocorre quando a competência é exercida para alcançar finalidade distinta da prevista no ordenamento.",
+      "ex": {
+        "erradas": {
+          "A": "Excesso de poder é agir além da competência.",
+          "C": "Convalidação corrige vícios sanáveis; não é o caso descrito.",
+          "D": "Poder hierárquico regular não é abuso.",
+          "E": "Delegação é transferência legítima de atribuição."
+        },
+        "macete": "Excesso = passou do limite da competência. Desvio = usou a competência para fim diferente."
+      }
     },
     {
       "id": "pmba-aut-023",
@@ -415,7 +613,16 @@
         "E": "o ato for discricionário, independentemente de vício."
       },
       "gabarito": "B",
-      "r": "A autotutela permite à Administração anular atos ilegais e revogar atos válidos por conveniência e oportunidade, respeitados os direitos e limites legais."
+      "r": "A autotutela permite à Administração anular atos ilegais e revogar atos válidos por conveniência e oportunidade, respeitados os direitos e limites legais.",
+      "ex": {
+        "erradas": {
+          "A": "Inconveniência gera revogação, não anulação.",
+          "C": "Perda de interesse político não é fundamento de anulação.",
+          "D": "A discordância do particular não anula o ato.",
+          "E": "Ato discricionário sem vício não é anulado."
+        },
+        "macete": "Ilegal: anula. Inconveniente (mas legal): revoga."
+      }
     },
     {
       "id": "pmba-aut-024",
@@ -433,7 +640,16 @@
         "E": "existência de contrato entre a vítima e o Estado."
       },
       "gabarito": "B",
-      "r": "A responsabilidade objetiva estatal, em regra, baseia-se na teoria do risco administrativo e exige conduta estatal, dano e nexo causal, sem necessidade de provar culpa do agente."
+      "r": "A responsabilidade objetiva estatal, em regra, baseia-se na teoria do risco administrativo e exige conduta estatal, dano e nexo causal, sem necessidade de provar culpa do agente.",
+      "ex": {
+        "erradas": {
+          "A": "Dolo ou culpa do agente só é discutido na ação de regresso.",
+          "C": "Não exige condenação criminal.",
+          "D": "Culpa exclusiva da vítima afasta a responsabilidade; não é requisito dela.",
+          "E": "Não depende de contrato."
+        },
+        "macete": "Responsabilidade objetiva: conduta + dano + nexo causal. Não precisa provar culpa."
+      }
     },
     {
       "id": "pmba-aut-025",
@@ -451,7 +667,16 @@
         "E": "a Administração pode discriminar livremente grupos sociais."
       },
       "gabarito": "C",
-      "r": "A igualdade material busca reduzir desigualdades reais e admite medidas diferenciadas justificadas para alcançar igualdade efetiva, respeitando a Constituição."
+      "r": "A igualdade material busca reduzir desigualdades reais e admite medidas diferenciadas justificadas para alcançar igualdade efetiva, respeitando a Constituição.",
+      "ex": {
+        "erradas": {
+          "A": "Tratamento idêntico a quem está em situação desigual é igualdade formal.",
+          "B": "Privilégio sem justificativa fere a Constituição.",
+          "D": "Aplica-se a todos os direitos, não só aos políticos.",
+          "E": "Discriminar livremente é vedado."
+        },
+        "macete": "Igualdade material: tratar desiguais na medida de suas desigualdades."
+      }
     },
     {
       "id": "pmba-aut-026",
@@ -469,7 +694,16 @@
         "E": "atos de improbidade administrativa."
       },
       "gabarito": "B",
-      "r": "A Lei nº 7.716/1989 define crimes resultantes de preconceito de raça ou de cor e teve seu alcance ampliado por alterações legislativas, inclusive quanto a outras formas de discriminação."
+      "r": "A Lei nº 7.716/1989 define crimes resultantes de preconceito de raça ou de cor e teve seu alcance ampliado por alterações legislativas, inclusive quanto a outras formas de discriminação.",
+      "ex": {
+        "erradas": {
+          "A": "Abuso de autoridade tem lei própria (Lei 13.869/2019).",
+          "C": "Não trata de infrações disciplinares militares.",
+          "D": "Crimes eleitorais estão no Código Eleitoral.",
+          "E": "Improbidade é regulada pela Lei 8.429/1992."
+        },
+        "macete": "Lei 7.716/1989 = crimes de preconceito de raça ou de cor."
+      }
     },
     {
       "id": "pmba-aut-027",
@@ -487,7 +721,16 @@
         "E": "estabelecer direitos políticos apenas para mulheres."
       },
       "gabarito": "B",
-      "r": "A CEDAW é tratado internacional voltado à eliminação da discriminação contra a mulher e à promoção da igualdade substantiva."
+      "r": "A CEDAW é tratado internacional voltado à eliminação da discriminação contra a mulher e à promoção da igualdade substantiva.",
+      "ex": {
+        "erradas": {
+          "A": "Seria o oposto do objetivo da convenção.",
+          "C": "Tratado internacional não substitui constituições.",
+          "D": "Seu alcance vai além das relações de trabalho.",
+          "E": "Abrange direitos em geral, não só políticos."
+        },
+        "macete": "CEDAW = eliminação da discriminação contra a mulher."
+      }
     },
     {
       "id": "pmba-aut-028",
@@ -505,7 +748,16 @@
         "E": "poder disciplinar."
       },
       "gabarito": "A",
-      "r": "Ações afirmativas são medidas específicas destinadas a enfrentar desigualdades históricas e ampliar oportunidades de grupos sub-representados, observados os parâmetros constitucionais."
+      "r": "Ações afirmativas são medidas específicas destinadas a enfrentar desigualdades históricas e ampliar oportunidades de grupos sub-representados, observados os parâmetros constitucionais.",
+      "ex": {
+        "erradas": {
+          "B": "Censura prévia é impedir manifestação antes de ela ocorrer.",
+          "C": "Ações afirmativas, com critérios legais, são compatíveis com a igualdade.",
+          "D": "Responsabilidade penal objetiva (sem culpa) não tem relação.",
+          "E": "Poder disciplinar é aplicar sanções a quem tem vínculo com a Administração."
+        },
+        "macete": "Ação afirmativa = medida legal para corrigir desigualdade histórica."
+      }
     },
     {
       "id": "pmba-aut-029",
@@ -523,7 +775,16 @@
         "E": "a independência política automática do Brasil."
       },
       "gabarito": "B",
-      "r": "A chegada da Corte em 1808 levou à abertura dos portos às nações amigas e à criação ou transferência de órgãos e instituições, alterando a condição política e econômica do Brasil."
+      "r": "A chegada da Corte em 1808 levou à abertura dos portos às nações amigas e à criação ou transferência de órgãos e instituições, alterando a condição política e econômica do Brasil.",
+      "ex": {
+        "erradas": {
+          "A": "Ocorreu o contrário: os portos foram abertos.",
+          "C": "A República só veio em 1889.",
+          "D": "A escravidão só terminou em 1888.",
+          "E": "A independência foi em 1822, e não automática."
+        },
+        "macete": "1808: portos abertos às nações amigas e novas instituições (ex.: Banco do Brasil, Imprensa Régia)."
+      }
     },
     {
       "id": "pmba-aut-030",
@@ -541,7 +802,16 @@
         "E": "adoção do voto universal para toda a população."
       },
       "gabarito": "B",
-      "r": "A independência manteve a monarquia e não promoveu ruptura imediata com estruturas sociais, econômicas e escravistas existentes."
+      "r": "A independência manteve a monarquia e não promoveu ruptura imediata com estruturas sociais, econômicas e escravistas existentes.",
+      "ex": {
+        "erradas": {
+          "A": "O Brasil independente foi uma monarquia.",
+          "C": "A escravidão durou até 1888.",
+          "D": "Houve guerras e disputas, como na Bahia.",
+          "E": "O voto era restrito (censitário)."
+        },
+        "macete": "Independência: ruptura política com Portugal, sem ruptura social."
+      }
     },
     {
       "id": "pmba-aut-031",
@@ -559,7 +829,16 @@
         "E": "ser movimento organizado pela Corte portuguesa após 1808."
       },
       "gabarito": "C",
-      "r": "A Conjuração Baiana, também chamada Revolta dos Alfaiates, teve caráter popular e ideias republicanas, igualitárias e anticoloniais, incluindo reivindicações abolicionistas."
+      "r": "A Conjuração Baiana, também chamada Revolta dos Alfaiates, teve caráter popular e ideias republicanas, igualitárias e anticoloniais, incluindo reivindicações abolicionistas.",
+      "ex": {
+        "erradas": {
+          "A": "O domínio holandês foi no século XVII.",
+          "B": "Teve forte participação popular, não só grandes proprietários.",
+          "D": "A capital foi para o Rio de Janeiro em 1763.",
+          "E": "Ocorreu em 1798, antes de 1808."
+        },
+        "macete": "Alfaiates, Salvador, 1798: república, igualdade e fim da escravidão."
+      }
     },
     {
       "id": "pmba-aut-032",
@@ -577,7 +856,16 @@
         "E": "1889."
       },
       "gabarito": "D",
-      "r": "A Lei nº 3.353, de 13 de maio de 1888, declarou extinta a escravidão no Brasil. A abolição não foi acompanhada de políticas amplas de integração social e econômica dos libertos."
+      "r": "A Lei nº 3.353, de 13 de maio de 1888, declarou extinta a escravidão no Brasil. A abolição não foi acompanhada de políticas amplas de integração social e econômica dos libertos.",
+      "ex": {
+        "erradas": {
+          "A": "1822 é a Independência.",
+          "B": "1850 é a Lei Eusébio de Queirós (fim do tráfico).",
+          "C": "1871 é a Lei do Ventre Livre.",
+          "E": "1889 é a Proclamação da República."
+        },
+        "macete": "Cronologia: 1850 (fim do tráfico), 1871 (Ventre Livre), 1885 (Sexagenários), 1888 (Lei Áurea)."
+      }
     },
     {
       "id": "pmba-aut-033",
@@ -595,7 +883,16 @@
         "E": "ausência completa de vegetação natural."
       },
       "gabarito": "C",
-      "r": "O semiárido apresenta chuvas escassas e irregulares, elevada evapotranspiração e estiagens recorrentes. A Caatinga é a vegetação característica de grande parte dessa região."
+      "r": "O semiárido apresenta chuvas escassas e irregulares, elevada evapotranspiração e estiagens recorrentes. A Caatinga é a vegetação característica de grande parte dessa região.",
+      "ex": {
+        "erradas": {
+          "A": "Chuvas abundantes são do clima equatorial.",
+          "B": "No semiárido a irregularidade é alta e as temperaturas são elevadas.",
+          "D": "Não há neve frequente na região.",
+          "E": "A Caatinga é a vegetação característica."
+        },
+        "macete": "Semiárido: pouca chuva, irregular, evaporação alta, seca."
+      }
     },
     {
       "id": "pmba-aut-034",
@@ -613,7 +910,16 @@
         "E": "não possuir ocupação urbana em suas margens."
       },
       "gabarito": "B",
-      "r": "A Baía de Todos-os-Santos é uma grande reentrância costeira no litoral baiano, com ilhas, municípios costeiros e atividades portuárias, pesqueiras e turísticas."
+      "r": "A Baía de Todos-os-Santos é uma grande reentrância costeira no litoral baiano, com ilhas, municípios costeiros e atividades portuárias, pesqueiras e turísticas.",
+      "ex": {
+        "erradas": {
+          "A": "É uma baía de água salgada, ligada ao oceano.",
+          "C": "Fica no litoral, e não no extremo oeste.",
+          "D": "Não é formada por rios temporários do semiárido.",
+          "E": "Há ocupação urbana, inclusive Salvador."
+        },
+        "macete": "A Baía de Todos-os-Santos banha Salvador e o Recôncavo."
+      }
     },
     {
       "id": "pmba-aut-035",
@@ -631,7 +937,16 @@
         "E": "à eliminação de todos os efeitos das secas na região."
       },
       "gabarito": "A",
-      "r": "O Projeto de Integração do Rio São Francisco busca ampliar a segurança hídrica em áreas do semiárido, mas não elimina integralmente os efeitos das secas nem substitui a gestão dos recursos hídricos."
+      "r": "O Projeto de Integração do Rio São Francisco busca ampliar a segurança hídrica em áreas do semiárido, mas não elimina integralmente os efeitos das secas nem substitui a gestão dos recursos hídricos.",
+      "ex": {
+        "erradas": {
+          "B": "Não tem relação com a Amazônia.",
+          "C": "Não é uma hidrovia entre Sul e Sudeste.",
+          "D": "A água não vem do Paraná.",
+          "E": "Não elimina todos os efeitos das secas."
+        },
+        "macete": "Transposição = levar água do São Francisco ao semiárido."
+      }
     },
     {
       "id": "pmba-aut-036",
@@ -649,7 +964,16 @@
         "E": "à extinção das atividades agropecuárias."
       },
       "gabarito": "B",
-      "r": "A industrialização e a concentração de oportunidades nas cidades, combinadas a mudanças no campo, impulsionaram o êxodo rural e a urbanização acelerada."
+      "r": "A industrialização e a concentração de oportunidades nas cidades, combinadas a mudanças no campo, impulsionaram o êxodo rural e a urbanização acelerada.",
+      "ex": {
+        "erradas": {
+          "A": "Foi o inverso: industrialização crescente e saída do campo.",
+          "C": "A migração interna não foi proibida.",
+          "D": "Os empregos se concentraram em certas regiões.",
+          "E": "A agropecuária continuou, com modernização."
+        },
+        "macete": "Urbanização brasileira = indústria nas cidades + êxodo rural."
+      }
     },
     {
       "id": "pmba-aut-037",
@@ -667,7 +991,16 @@
         "E": "livre associação partidária."
       },
       "gabarito": "A",
-      "r": "O art. 42 da Constituição Federal define os membros das Polícias Militares e dos Corpos de Bombeiros Militares como militares dos Estados, organizados com base na hierarquia e disciplina."
+      "r": "O art. 42 da Constituição Federal define os membros das Polícias Militares e dos Corpos de Bombeiros Militares como militares dos Estados, organizados com base na hierarquia e disciplina.",
+      "ex": {
+        "erradas": {
+          "B": "Militares não têm sindicalização nem greve.",
+          "C": "Subordinam-se ao governador, não ao Judiciário.",
+          "D": "São subordinados aos governadores.",
+          "E": "Militar da ativa não pode filiar-se a partido político."
+        },
+        "macete": "Militares estaduais: hierarquia e disciplina (art. 42)."
+      }
     },
     {
       "id": "pmba-aut-038",
@@ -685,7 +1018,16 @@
         "E": "o Código Penal Militar."
       },
       "gabarito": "B",
-      "r": "A Lei estadual nº 7.990/2001 dispõe sobre o Estatuto dos Policiais Militares do Estado da Bahia. Para questões sobre artigos específicos, consulte sempre a redação atualizada da lei."
+      "r": "A Lei estadual nº 7.990/2001 dispõe sobre o Estatuto dos Policiais Militares do Estado da Bahia. Para questões sobre artigos específicos, consulte sempre a redação atualizada da lei.",
+      "ex": {
+        "erradas": {
+          "A": "O Código de Trânsito é a Lei federal 9.503/1997.",
+          "C": "Lei estadual baiana não trata da Polícia Federal.",
+          "D": "O estatuto dos servidores civis da União é a Lei 8.112/1990.",
+          "E": "O Código Penal Militar é o Decreto-Lei 1.001/1969."
+        },
+        "macete": "Lei 7.990/2001 = Estatuto dos Policiais Militares da Bahia."
+      }
     },
     {
       "id": "pmba-aut-039",
@@ -703,7 +1045,16 @@
         "E": "à igualdade de atribuições entre todos os graus hierárquicos."
       },
       "gabarito": "B",
-      "r": "Hierarquia é a ordenação da autoridade em níveis distintos, observadas as normas legais e regulamentares. Não se confunde com disciplina, embora ambos sejam pilares da organização militar."
+      "r": "Hierarquia é a ordenação da autoridade em níveis distintos, observadas as normas legais e regulamentares. Não se confunde com disciplina, embora ambos sejam pilares da organização militar.",
+      "ex": {
+        "erradas": {
+          "A": "Hierarquia existe justamente para estabelecer níveis de autoridade.",
+          "C": "O superior é definido pela estrutura, não pela escolha individual.",
+          "D": "Hierarquia e disciplina convivem; uma não substitui a outra.",
+          "E": "As atribuições variam conforme posto e graduação."
+        },
+        "macete": "Hierarquia = escada de autoridade. Disciplina = respeito às normas."
+      }
     },
     {
       "id": "pmba-aut-040",
@@ -721,7 +1072,16 @@
         "E": "a divulgação irrestrita de informações sigilosas."
       },
       "gabarito": "C",
-      "r": "A atuação policial deve respeitar a Constituição, as leis, os direitos fundamentais e os deveres funcionais. A obediência hierárquica não legitima ordem manifestamente ilegal."
+      "r": "A atuação policial deve respeitar a Constituição, as leis, os direitos fundamentais e os deveres funcionais. A obediência hierárquica não legitima ordem manifestamente ilegal.",
+      "ex": {
+        "erradas": {
+          "A": "O interesse público prevalece sobre o particular.",
+          "B": "Ordem manifestamente ilegal não deve ser cumprida.",
+          "D": "O uso da força é progressivo, não é a primeira resposta.",
+          "E": "Informações sigilosas devem ser protegidas."
+        },
+        "macete": "Legalidade + responsabilidade funcional + direitos fundamentais."
+      }
     },
     {
       "id": "pmba-aut-041",
@@ -739,7 +1099,16 @@
         "E": "por causa de"
       },
       "gabarito": "B",
-      "r": "“A fim de” indica finalidade e pode ser substituído por “com o propósito de”, sem alteração essencial do sentido."
+      "r": "“A fim de” indica finalidade e pode ser substituído por “com o propósito de”, sem alteração essencial do sentido.",
+      "ex": {
+        "erradas": {
+          "A": "“Apesar de” indica concessão.",
+          "C": "“Em consequência de” indica causa.",
+          "D": "“Desde que” indica condição.",
+          "E": "“Por causa de” indica causa."
+        },
+        "macete": "“A fim de” = para = “com o propósito de” (finalidade)."
+      }
     },
     {
       "id": "pmba-aut-042",
@@ -751,13 +1120,22 @@
       "p": "A frase redigida de acordo com a norma-padrão de regência verbal é:",
       "alternativas": {
         "A": "Os candidatos aspiravam o cargo público.",
-        "B": "O comandante informou os agentes de que a escala mudou.",
+        "B": "Os agentes custaram em acreditar na versão do suspeito.",
         "C": "A equipe obedeceu às orientações do supervisor.",
         "D": "O servidor preferia mais o plantão noturno do que o diurno.",
         "E": "O policial visou ao documento para comprovar a identidade."
       },
       "gabarito": "C",
-      "r": "No sentido de acatar, “obedecer” é transitivo indireto e rege a preposição “a”: obedecer às orientações. “Aspirar”, no sentido de desejar, também rege “a”; “preferir” não admite “mais... do que”."
+      "r": "No sentido de acatar, “obedecer” é transitivo indireto e rege a preposição “a”: obedecer às orientações. “Aspirar”, no sentido de desejar, também rege “a”; “preferir” não admite “mais... do que”.",
+      "ex": {
+        "erradas": {
+          "A": "“Aspirar” no sentido de desejar exige “a”: aspiravam ao cargo.",
+          "B": "“Custar” rege “a”: “custaram a acreditar”.",
+          "D": "“Preferir” rege “a” e não admite “mais... do que”.",
+          "E": "No sentido de pôr visto, “visar” é transitivo direto: visou o documento."
+        },
+        "macete": "“Obedecer a”, “aspirar a”, “preferir a”, “custar a” e “visar” (= pôr visto) sem preposição."
+      }
     },
     {
       "id": "pmba-aut-043",
@@ -775,7 +1153,16 @@
         "E": "concessão."
       },
       "gabarito": "C",
-      "r": "“Portanto” é conjunção coordenativa conclusiva: introduz uma conclusão ou consequência lógica em relação ao que foi afirmado anteriormente."
+      "r": "“Portanto” é conjunção coordenativa conclusiva: introduz uma conclusão ou consequência lógica em relação ao que foi afirmado anteriormente.",
+      "ex": {
+        "erradas": {
+          "A": "Oposição usaria “mas”, “porém”.",
+          "B": "Explicação usaria “pois”, “porque”.",
+          "D": "Condição usaria “se”, “caso”.",
+          "E": "Concessão usaria “embora”, “ainda que”."
+        },
+        "macete": "Portanto, logo, por isso e pois (depois do verbo) = conclusão."
+      }
     },
     {
       "id": "pmba-aut-044",
@@ -793,7 +1180,16 @@
         "E": "Os agentes após a reunião iniciaram, a fiscalização."
       },
       "gabarito": "C",
-      "r": "A expressão adverbial intercalada “após a reunião” está corretamente isolada por vírgulas. A pontuação evidencia seu deslocamento na oração."
+      "r": "A expressão adverbial intercalada “após a reunião” está corretamente isolada por vírgulas. A pontuação evidencia seu deslocamento na oração.",
+      "ex": {
+        "erradas": {
+          "A": "Falta a vírgula depois de “reunião”.",
+          "B": "Falta a vírgula antes de “após”; sobra uma depois.",
+          "D": "A vírgula separa “após” do seu complemento.",
+          "E": "Vírgula entre verbo e objeto é incorreta."
+        },
+        "macete": "Termo intercalado: vírgula dos dois lados, ou nenhuma."
+      }
     },
     {
       "id": "pmba-aut-045",
@@ -811,7 +1207,16 @@
         "E": "R$ 230,40."
       },
       "gabarito": "B",
-      "r": "Desconto: 240 × 0,85 = 204. Aumento de 10% sobre 204: 204 × 1,10 = R$ 224,40."
+      "r": "Desconto: 240 × 0,85 = 204. Aumento de 10% sobre 204: 204 × 1,10 = R$ 224,40.",
+      "ex": {
+        "erradas": {
+          "A": "Não corresponde a 240 × 0,85 × 1,10.",
+          "C": "Não corresponde a 240 × 0,85 × 1,10.",
+          "D": "R$ 228,00 resulta de somar −15% e +10% sobre o valor original (240 × 0,95).",
+          "E": "Não corresponde a 240 × 0,85 × 1,10."
+        },
+        "macete": "Descontos e aumentos sucessivos se multiplicam (0,85 × 1,10), não se somam."
+      }
     },
     {
       "id": "pmba-aut-046",
@@ -829,7 +1234,16 @@
         "E": "40"
       },
       "gabarito": "C",
-      "r": "A razão totaliza 5 + 3 = 8 partes. Cada parte vale 64 ÷ 8 = 8. O turno noturno corresponde a 3 partes: 3 × 8 = 24 agentes."
+      "r": "A razão totaliza 5 + 3 = 8 partes. Cada parte vale 64 ÷ 8 = 8. O turno noturno corresponde a 3 partes: 3 × 8 = 24 agentes.",
+      "ex": {
+        "erradas": {
+          "A": "Não equivale a 3 partes de 8.",
+          "B": "Não equivale a 3 partes de 8.",
+          "D": "Não equivale a 3 partes de 8.",
+          "E": "40 é o diurno (5 × 8), e não o noturno."
+        },
+        "macete": "Some as partes da razão e descubra quanto vale cada parte."
+      }
     },
     {
       "id": "pmba-aut-047",
@@ -847,7 +1261,16 @@
         "E": "90 km/h."
       },
       "gabarito": "C",
-      "r": "2 horas e 15 minutos equivalem a 2,25 horas. Velocidade média = distância ÷ tempo = 180 ÷ 2,25 = 80 km/h."
+      "r": "2 horas e 15 minutos equivalem a 2,25 horas. Velocidade média = distância ÷ tempo = 180 ÷ 2,25 = 80 km/h.",
+      "ex": {
+        "erradas": {
+          "A": "70 km/h em 2,25 h dão 157,5 km.",
+          "B": "75 km/h em 2,25 h dão 168,75 km.",
+          "D": "85 km/h em 2,25 h dão 191,25 km.",
+          "E": "90 km/h em 2,25 h dão 202,5 km."
+        },
+        "macete": "15 minutos = 0,25 hora. Não use 2,15!"
+      }
     },
     {
       "id": "pmba-aut-048",
@@ -865,7 +1288,16 @@
         "E": "169."
       },
       "gabarito": "D",
-      "r": "Cada termo é obtido multiplicando o anterior por 2 e somando 1: 4×2+1=9; 9×2+1=19; ...; 79×2+1=159."
+      "r": "Cada termo é obtido multiplicando o anterior por 2 e somando 1: 4×2+1=9; 9×2+1=19; ...; 79×2+1=159.",
+      "ex": {
+        "erradas": {
+          "A": "119 não segue ×2+1 nem a progressão das diferenças.",
+          "B": "139 não segue o padrão.",
+          "C": "149 não segue o padrão.",
+          "E": "169 não segue o padrão."
+        },
+        "macete": "Outro caminho: as diferenças dobram (+5, +10, +20, +40, +80). 79 + 80 = 159."
+      }
     },
     {
       "id": "pmba-aut-049",
@@ -883,7 +1315,16 @@
         "E": "as senhas sejam compartilhadas entre os integrantes da equipe."
       },
       "gabarito": "C",
-      "r": "A tríade clássica da segurança da informação inclui confidencialidade, integridade e disponibilidade. Disponibilidade significa acesso oportuno por usuários autorizados."
+      "r": "A tríade clássica da segurança da informação inclui confidencialidade, integridade e disponibilidade. Disponibilidade significa acesso oportuno por usuários autorizados.",
+      "ex": {
+        "erradas": {
+          "A": "Isso é confidencialidade.",
+          "B": "Isso é integridade.",
+          "D": "Divulgar tudo publicamente contraria a confidencialidade.",
+          "E": "Compartilhar senhas fere a segurança."
+        },
+        "macete": "CID: Confidencialidade, Integridade e Disponibilidade."
+      }
     },
     {
       "id": "pmba-aut-050",
@@ -901,7 +1342,16 @@
         "E": "eliminar a necessidade de atualização dos programas."
       },
       "gabarito": "B",
-      "r": "Backup é uma cópia dos dados que permite recuperação após exclusão acidental, falha, dano ou ataque. Deve ser planejado e testado periodicamente."
+      "r": "Backup é uma cópia dos dados que permite recuperação após exclusão acidental, falha, dano ou ataque. Deve ser planejado e testado periodicamente.",
+      "ex": {
+        "erradas": {
+          "A": "Backup não tem relação com velocidade da internet.",
+          "C": "Backup não evita o roubo físico do equipamento.",
+          "D": "Não substitui autenticação.",
+          "E": "Não elimina a necessidade de atualizações."
+        },
+        "macete": "Regra 3-2-1: 3 cópias, 2 tipos de mídia, 1 fora do local."
+      }
     },
     {
       "id": "pmba-aut-051",
@@ -919,7 +1369,16 @@
         "E": "a conexão não utiliza certificados digitais."
       },
       "gabarito": "B",
-      "r": "HTTPS utiliza TLS para proteger a comunicação e autenticar o servidor por certificado. O cadeado não garante que o site seja honesto ou que seu conteúdo seja seguro."
+      "r": "HTTPS utiliza TLS para proteger a comunicação e autenticar o servidor por certificado. O cadeado não garante que o site seja honesto ou que seu conteúdo seja seguro.",
+      "ex": {
+        "erradas": {
+          "A": "Sites falsos também podem usar HTTPS.",
+          "C": "HTTPS não protege contra malware.",
+          "D": "O site e o provedor ainda podem registrar dados do acesso.",
+          "E": "HTTPS usa certificados digitais."
+        },
+        "macete": "S de Secure: protege o caminho, mas não garante a honestidade do destino."
+      }
     },
     {
       "id": "pmba-aut-052",
@@ -937,7 +1396,16 @@
         "E": "criptografar obrigatoriamente todos os documentos."
       },
       "gabarito": "B",
-      "r": "Gerenciadores de arquivos permitem operações de organização e manipulação de arquivos e diretórios, como criar pastas, copiar, mover, renomear e excluir."
+      "r": "Gerenciadores de arquivos permitem operações de organização e manipulação de arquivos e diretórios, como criar pastas, copiar, mover, renomear e excluir.",
+      "ex": {
+        "erradas": {
+          "A": "Não controla a temperatura do processador.",
+          "C": "RAM e armazenamento em nuvem são coisas distintas.",
+          "D": "Não impede a instalação de aplicativos.",
+          "E": "Não criptografa obrigatoriamente os documentos."
+        },
+        "macete": "Gerenciador de arquivos (ex.: Explorer): criar, copiar, mover, renomear e excluir."
+      }
     },
     {
       "id": "pmba-aut-053",
@@ -950,12 +1418,21 @@
       "alternativas": {
         "A": "um sexto a um terço.",
         "B": "um a dois terços.",
-        "C": "um terço a dois terços.",
+        "C": "um quarto à metade.",
         "D": "metade fixa.",
         "E": "dois terços a três quartos."
       },
       "gabarito": "B",
-      "r": "O art. 14, parágrafo único, do Código Penal prevê a redução de um a dois terços, salvo disposição em contrário."
+      "r": "O art. 14, parágrafo único, do Código Penal prevê a redução de um a dois terços, salvo disposição em contrário.",
+      "ex": {
+        "erradas": {
+          "A": "Um sexto a um terço não é a faixa do art. 14.",
+          "C": "Um quarto à metade não é a faixa do art. 14.",
+          "D": "Não há redução fixa pela metade.",
+          "E": "Dois terços a três quartos não é a faixa do art. 14."
+        },
+        "macete": "“De um a dois terços” significa de 1/3 a 2/3."
+      }
     },
     {
       "id": "pmba-aut-054",
@@ -973,7 +1450,16 @@
         "E": "exclui a culpabilidade em todos os casos."
       },
       "gabarito": "B",
-      "r": "O art. 20 do Código Penal dispõe que o erro sobre elemento constitutivo do tipo exclui o dolo, mas permite a punição por crime culposo, se previsto em lei."
+      "r": "O art. 20 do Código Penal dispõe que o erro sobre elemento constitutivo do tipo exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.",
+      "ex": {
+        "erradas": {
+          "A": "O erro de tipo exclui o dolo, não a ilicitude.",
+          "C": "Produz consequência: afasta o dolo.",
+          "D": "Não transforma o fato em contravenção.",
+          "E": "Não é causa de exclusão da culpabilidade; atinge o dolo."
+        },
+        "macete": "Erro de tipo: exclui o dolo; se evitável, pode haver punição por culpa."
+      }
     },
     {
       "id": "pmba-aut-055",
@@ -991,7 +1477,16 @@
         "E": "putativo."
       },
       "gabarito": "C",
-      "r": "O art. 18, II, do Código Penal define crime culposo quando o agente dá causa ao resultado por imprudência, negligência ou imperícia. A modalidade culposa depende de previsão legal."
+      "r": "O art. 18, II, do Código Penal define crime culposo quando o agente dá causa ao resultado por imprudência, negligência ou imperícia. A modalidade culposa depende de previsão legal.",
+      "ex": {
+        "erradas": {
+          "A": "Crime doloso exige vontade ou assunção do risco.",
+          "B": "Preterdoloso mistura dolo no antecedente e culpa no resultado.",
+          "D": "Crime impossível é o que não pode se consumar (art. 17).",
+          "E": "Crime putativo é o imaginário."
+        },
+        "macete": "Imprudência, negligência ou imperícia = culpa."
+      }
     },
     {
       "id": "pmba-aut-056",
@@ -1009,7 +1504,16 @@
         "E": "abandono de função."
       },
       "gabarito": "A",
-      "r": "O art. 316 do Código Penal tipifica a concussão: exigir vantagem indevida em razão da função pública. Diferencia-se da corrupção passiva, que envolve solicitar ou receber, ou aceitar promessa."
+      "r": "O art. 316 do Código Penal tipifica a concussão: exigir vantagem indevida em razão da função pública. Diferencia-se da corrupção passiva, que envolve solicitar ou receber, ou aceitar promessa.",
+      "ex": {
+        "erradas": {
+          "B": "Peculato culposo é concorrer culposamente para crime de outro funcionário.",
+          "C": "Prevaricação é retardar ou omitir ato de ofício por interesse pessoal.",
+          "D": "Condescendência criminosa é deixar de responsabilizar subordinado.",
+          "E": "Abandono de função é deixar o cargo sem justa causa."
+        },
+        "macete": "Concussão = EXIGIR. Corrupção passiva = SOLICITAR, RECEBER ou ACEITAR promessa."
+      }
     },
     {
       "id": "pmba-aut-057",
@@ -1027,7 +1531,16 @@
         "E": "a inviolabilidade absoluta da propriedade, sem possibilidade de desapropriação."
       },
       "gabarito": "B",
-      "r": "O art. 5º, IV, assegura a livre manifestação do pensamento, vedado o anonimato. Os demais itens contrariam garantias constitucionais."
+      "r": "O art. 5º, IV, assegura a livre manifestação do pensamento, vedado o anonimato. Os demais itens contrariam garantias constitucionais.",
+      "ex": {
+        "erradas": {
+          "A": "A censura prévia é vedada (art. 5º, IX).",
+          "C": "A prisão civil por dívida só cabe para pensão alimentícia.",
+          "D": "Brasileiro nato não perde a nacionalidade por criticar o governo.",
+          "E": "A propriedade admite desapropriação nos casos legais."
+        },
+        "macete": "Pode pensar e falar livremente, mas sem anonimato."
+      }
     },
     {
       "id": "pmba-aut-058",
@@ -1045,7 +1558,16 @@
         "E": "punível exclusivamente com multa."
       },
       "gabarito": "B",
-      "r": "O art. 5º, XLII, determina que a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei."
+      "r": "O art. 5º, XLII, determina que a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei.",
+      "ex": {
+        "erradas": {
+          "A": "O racismo é inafiançável e imprescritível.",
+          "C": "Não é de menor potencial ofensivo em qualquer hipótese.",
+          "D": "Não depende de representação da vítima.",
+          "E": "A pena é de reclusão, e não apenas multa."
+        },
+        "macete": "Racismo: inafiançável, imprescritível e punido com reclusão."
+      }
     },
     {
       "id": "pmba-aut-059",
@@ -1063,7 +1585,16 @@
         "E": "beneficente."
       },
       "gabarito": "C",
-      "r": "O art. 5º, XVII, assegura a liberdade de associação para fins lícitos, vedada a de caráter paramilitar."
+      "r": "O art. 5º, XVII, assegura a liberdade de associação para fins lícitos, vedada a de caráter paramilitar.",
+      "ex": {
+        "erradas": {
+          "A": "Associação cultural é lícita.",
+          "B": "Associação esportiva é lícita.",
+          "D": "Associação educacional é lícita.",
+          "E": "Associação beneficente é lícita."
+        },
+        "macete": "Associação para fins lícitos é livre; a paramilitar é vedada."
+      }
     },
     {
       "id": "pmba-aut-060",
@@ -1081,7 +1612,16 @@
         "E": "ao Poder Legislativo municipal."
       },
       "gabarito": "B",
-      "r": "O art. 5º, LXII, determina a comunicação imediata da prisão e do local onde a pessoa se encontra ao juiz competente e à família do preso ou à pessoa por ele indicada."
+      "r": "O art. 5º, LXII, determina a comunicação imediata da prisão e do local onde a pessoa se encontra ao juiz competente e à família do preso ou à pessoa por ele indicada.",
+      "ex": {
+        "erradas": {
+          "A": "A comunicação não é só ao Ministério Público.",
+          "C": "A comunicação não é só ao superior do agente.",
+          "D": "A comunicação é imediata, e não após o inquérito.",
+          "E": "O Legislativo municipal não é destinatário."
+        },
+        "macete": "Prisão: comunique ao juiz e à família (ou pessoa indicada)."
+      }
     },
     {
       "id": "pmba-aut-061",
@@ -1099,7 +1639,16 @@
         "E": "a Administração trate situações desiguais de forma arbitrariamente idêntica."
       },
       "gabarito": "B",
-      "r": "A impessoalidade veda favorecimentos e perseguições e exige atuação voltada à finalidade pública. Também impede a promoção pessoal de autoridades por meio de publicidade institucional."
+      "r": "A impessoalidade veda favorecimentos e perseguições e exige atuação voltada à finalidade pública. Também impede a promoção pessoal de autoridades por meio de publicidade institucional.",
+      "ex": {
+        "erradas": {
+          "A": "A promoção pessoal é vedada pelo art. 37, § 1º.",
+          "C": "Urgência não afasta a legalidade.",
+          "D": "Publicidade é outro princípio e não é dispensada.",
+          "E": "Impessoalidade exige isonomia, não igualdade arbitrária."
+        },
+        "macete": "Impessoalidade: sem favorecimento, sem perseguição e sem promoção pessoal."
+      }
     },
     {
       "id": "pmba-aut-062",
@@ -1117,7 +1666,16 @@
         "E": "corrige erro material sem alterar o conteúdo do ato."
       },
       "gabarito": "B",
-      "r": "A revogação incide sobre ato válido, por razões de conveniência e oportunidade, com efeitos em regra prospectivos. A anulação decorre de ilegalidade."
+      "r": "A revogação incide sobre ato válido, por razões de conveniência e oportunidade, com efeitos em regra prospectivos. A anulação decorre de ilegalidade.",
+      "ex": {
+        "erradas": {
+          "A": "Ilegalidade originária leva à anulação.",
+          "C": "Cumprir decisão judicial que anulou o ato não é revogação.",
+          "D": "Incompetência é vício de legalidade: anulação.",
+          "E": "Corrigir erro material não altera o conteúdo; não é revogação."
+        },
+        "macete": "Revogação: ato válido que ficou inconveniente. Anulação: ato ilegal."
+      }
     },
     {
       "id": "pmba-aut-063",
@@ -1135,7 +1693,16 @@
         "E": "o particular deve cumprir até mesmo ordem manifestamente criminosa."
       },
       "gabarito": "B",
-      "r": "A presunção de legitimidade é relativa (juris tantum), podendo ser afastada por prova em contrário e sujeita a controle administrativo e judicial."
+      "r": "A presunção de legitimidade é relativa (juris tantum), podendo ser afastada por prova em contrário e sujeita a controle administrativo e judicial.",
+      "ex": {
+        "erradas": {
+          "A": "Os atos podem ser controlados pelo Judiciário.",
+          "C": "A motivação é, em regra, necessária.",
+          "D": "Ato ilegal não se torna válido por qualquer prazo.",
+          "E": "Ordem manifestamente criminosa não deve ser cumprida."
+        },
+        "macete": "Presunção relativa (juris tantum): vale até prova em contrário."
+      }
     },
     {
       "id": "pmba-aut-064",
@@ -1153,7 +1720,16 @@
         "E": "substituir o controle judicial dos atos administrativos."
       },
       "gabarito": "A",
-      "r": "O poder disciplinar permite apurar infrações e aplicar sanções administrativas a servidores e a particulares sujeitos a vínculo especial com a Administração, respeitando a legalidade, o contraditório e a ampla defesa."
+      "r": "O poder disciplinar permite apurar infrações e aplicar sanções administrativas a servidores e a particulares sujeitos a vínculo especial com a Administração, respeitando a legalidade, o contraditório e a ampla defesa.",
+      "ex": {
+        "erradas": {
+          "B": "Legislar é função do Legislativo.",
+          "C": "Julgar crimes é do Judiciário.",
+          "D": "Restringir direitos exige fundamento legal.",
+          "E": "O controle judicial permanece."
+        },
+        "macete": "Poder disciplinar = punir infrações de quem tem vínculo com a Administração, com defesa."
+      }
     },
     {
       "id": "pmba-aut-065",
@@ -1171,7 +1747,16 @@
         "E": "não existe qualquer impacto diferenciado entre grupos."
       },
       "gabarito": "B",
-      "r": "A discriminação indireta pode resultar de práticas ou critérios aparentemente neutros que geram efeitos desproporcionais sobre grupo protegido, ainda que não haja intenção discriminatória explícita."
+      "r": "A discriminação indireta pode resultar de práticas ou critérios aparentemente neutros que geram efeitos desproporcionais sobre grupo protegido, ainda que não haja intenção discriminatória explícita.",
+      "ex": {
+        "erradas": {
+          "A": "Não se exige intenção declarada.",
+          "C": "Tratamento favorável legítimo se aproxima de ação afirmativa.",
+          "D": "Não depende de decisão judicial.",
+          "E": "Sem efeito diferenciado, não há discriminação indireta."
+        },
+        "macete": "Regra aparentemente neutra + efeito desproporcional = discriminação indireta."
+      }
     },
     {
       "id": "pmba-aut-066",
@@ -1189,7 +1774,16 @@
         "E": "a autorização para divulgação pública irrestrita dos dados da vítima."
       },
       "gabarito": "A",
-      "r": "A Lei nº 11.340/2006 prevê medidas protetivas de urgência, que podem ser aplicadas para proteger a mulher em situação de violência doméstica e familiar."
+      "r": "A Lei nº 11.340/2006 prevê medidas protetivas de urgência, que podem ser aplicadas para proteger a mulher em situação de violência doméstica e familiar.",
+      "ex": {
+        "erradas": {
+          "B": "A lei veda substituir a pena por multa isolada ou cesta básica.",
+          "C": "Não há conciliação obrigatória como condição para a proteção.",
+          "D": "A polícia atua nesses casos.",
+          "E": "A lei protege a intimidade da vítima."
+        },
+        "macete": "Medidas protetivas de urgência: proteção rápida à mulher."
+      }
     },
     {
       "id": "pmba-aut-067",
@@ -1207,7 +1801,16 @@
         "E": "Haia."
       },
       "gabarito": "B",
-      "r": "A Convenção de Belém do Pará, de 1994, é instrumento interamericano voltado à prevenção, punição e erradicação da violência contra a mulher."
+      "r": "A Convenção de Belém do Pará, de 1994, é instrumento interamericano voltado à prevenção, punição e erradicação da violência contra a mulher.",
+      "ex": {
+        "erradas": {
+          "A": "Genebra é associada ao direito humanitário.",
+          "C": "Viena é associada ao direito dos tratados.",
+          "D": "Roma é o Estatuto do Tribunal Penal Internacional.",
+          "E": "Haia é associada a cortes e tratados internacionais diversos."
+        },
+        "macete": "Violência contra a mulher + convenção interamericana = Belém do Pará."
+      }
     },
     {
       "id": "pmba-aut-068",
@@ -1225,7 +1828,16 @@
         "E": "presunção de suspeição baseada exclusivamente na cor da pele."
       },
       "gabarito": "C",
-      "r": "A atuação estatal deve respeitar a dignidade, a igualdade e a não discriminação, vedando abordagens e decisões baseadas em estereótipos raciais."
+      "r": "A atuação estatal deve respeitar a dignidade, a igualdade e a não discriminação, vedando abordagens e decisões baseadas em estereótipos raciais.",
+      "ex": {
+        "erradas": {
+          "A": "Estereótipos geram abordagem discriminatória.",
+          "B": "Critérios discriminatórios sem base legal são vedados.",
+          "D": "Restringir serviços por origem étnica é discriminação.",
+          "E": "Suspeição baseada só na cor da pele é discriminação."
+        },
+        "macete": "Atendimento respeitoso, sem discriminação, com respeito aos direitos fundamentais."
+      }
     },
     {
       "id": "pmba-aut-069",
@@ -1243,7 +1855,16 @@
         "E": "impedir qualquer atividade econômica fora do litoral."
       },
       "gabarito": "A",
-      "r": "As capitanias hereditárias foram grandes parcelas de terra entregues a donatários, com o objetivo de promover ocupação, defesa e exploração econômica, transferindo parte dos custos à iniciativa privada."
+      "r": "As capitanias hereditárias foram grandes parcelas de terra entregues a donatários, com o objetivo de promover ocupação, defesa e exploração econômica, transferindo parte dos custos à iniciativa privada.",
+      "ex": {
+        "erradas": {
+          "B": "As capitanias eram subordinadas à Coroa.",
+          "C": "O trabalho compulsório continuou.",
+          "D": "Não havia federação republicana.",
+          "E": "A atividade econômica não se limitava ao litoral."
+        },
+        "macete": "Donatários recebiam as capitanias para ocupar e explorar, com custos privados."
+      }
     },
     {
       "id": "pmba-aut-070",
@@ -1261,7 +1882,16 @@
         "E": "ausência de participação do capital mercantil europeu."
       },
       "gabarito": "B",
-      "r": "O sistema de plantation articulava grandes propriedades, monocultura, produção para exportação e trabalho escravizado, com forte conexão ao comércio atlântico."
+      "r": "O sistema de plantation articulava grandes propriedades, monocultura, produção para exportação e trabalho escravizado, com forte conexão ao comércio atlântico.",
+      "ex": {
+        "erradas": {
+          "A": "Descreve o oposto: pequena propriedade e trabalho livre.",
+          "C": "Não havia industrialização urbana nesse período.",
+          "D": "O ciclo do ouro (Minas) veio depois, no século XVIII.",
+          "E": "O capital mercantil europeu participou, inclusive com financiamento."
+        },
+        "macete": "Plantation: latifúndio + monocultura + exportação + trabalho escravizado."
+      }
     },
     {
       "id": "pmba-aut-071",
@@ -1279,7 +1909,16 @@
         "E": "à proclamação da República em 1500."
       },
       "gabarito": "A",
-      "r": "A Inconfidência Mineira foi influenciada por ideias iluministas e pelo descontentamento de setores da elite com a tributação e a política colonial portuguesa, incluindo a ameaça de cobrança da derrama."
+      "r": "A Inconfidência Mineira foi influenciada por ideias iluministas e pelo descontentamento de setores da elite com a tributação e a política colonial portuguesa, incluindo a ameaça de cobrança da derrama.",
+      "ex": {
+        "erradas": {
+          "B": "Os participantes contestavam o domínio fiscal da Coroa.",
+          "C": "Não houve defesa de domínio espanhol.",
+          "D": "Não houve consenso pela abolição.",
+          "E": "1500 é o ano da chegada dos portugueses; a República é de 1889."
+        },
+        "macete": "Derrama + ideias iluministas + Tiradentes."
+      }
     },
     {
       "id": "pmba-aut-072",
@@ -1297,7 +1936,16 @@
         "E": "da abolição da escravidão, que ocorreu apenas naquele dia."
       },
       "gabarito": "A",
-      "r": "Em 15 de novembro de 1889, um movimento político-militar liderado por setores do Exército depôs D. Pedro II e instaurou a República, com governo provisório chefiado por Deodoro da Fonseca."
+      "r": "Em 15 de novembro de 1889, um movimento político-militar liderado por setores do Exército depôs D. Pedro II e instaurou a República, com governo provisório chefiado por Deodoro da Fonseca.",
+      "ex": {
+        "erradas": {
+          "B": "Quem caiu foi D. Pedro II; não houve D. Pedro III.",
+          "C": "O voto feminino só veio em 1932.",
+          "D": "A República rompe com a monarquia, não restaura o pacto colonial.",
+          "E": "A abolição foi em 1888."
+        },
+        "macete": "1889: um golpe político-militar depôs D. Pedro II; governo provisório de Deodoro da Fonseca."
+      }
     },
     {
       "id": "pmba-aut-073",
@@ -1315,7 +1963,16 @@
         "E": "vegetação homogênea sem espécies xerófitas."
       },
       "gabarito": "B",
-      "r": "A Caatinga apresenta espécies adaptadas ao clima semiárido, como plantas xerófitas, caducifólias e mecanismos de armazenamento de água."
+      "r": "A Caatinga apresenta espécies adaptadas ao clima semiárido, como plantas xerófitas, caducifólias e mecanismos de armazenamento de água.",
+      "ex": {
+        "erradas": {
+          "A": "Florestas densas e úmidas são típicas da Amazônia e da Mata Atlântica.",
+          "C": "Coníferas e temperaturas negativas são típicas de climas frios.",
+          "D": "Campos alagados são característicos do Pantanal.",
+          "E": "A Caatinga tem muitas espécies xerófitas."
+        },
+        "macete": "Caatinga: só no Brasil, plantas xerófitas e caducifólias."
+      }
     },
     {
       "id": "pmba-aut-074",
@@ -1333,7 +1990,16 @@
         "E": "no oeste, na fronteira com Tocantins."
       },
       "gabarito": "B",
-      "r": "A Chapada Diamantina situa-se na região central da Bahia e reúne serras, planaltos, vales, cachoeiras e áreas de conservação."
+      "r": "A Chapada Diamantina situa-se na região central da Bahia e reúne serras, planaltos, vales, cachoeiras e áreas de conservação.",
+      "ex": {
+        "erradas": {
+          "A": "O litoral norte não é a localização da Chapada.",
+          "C": "O extremo sul tem outro tipo de paisagem, junto ao Espírito Santo.",
+          "D": "A Baía de Todos-os-Santos fica no litoral.",
+          "E": "O oeste baiano tem outras características (cerrado)."
+        },
+        "macete": "Chapada Diamantina = centro da Bahia."
+      }
     },
     {
       "id": "pmba-aut-075",
@@ -1351,7 +2017,16 @@
         "E": "1 cm no mapa corresponde a 100 m no terreno."
       },
       "gabarito": "B",
-      "r": "Na escala 1:100.000, uma unidade no mapa equivale a 100.000 unidades no terreno. Assim, 1 cm equivale a 100.000 cm, ou 1.000 m = 1 km."
+      "r": "Na escala 1:100.000, uma unidade no mapa equivale a 100.000 unidades no terreno. Assim, 1 cm equivale a 100.000 cm, ou 1.000 m = 1 km.",
+      "ex": {
+        "erradas": {
+          "A": "100.000 km seria absurdo para 1 cm de mapa.",
+          "C": "Inverte a relação mapa e terreno.",
+          "D": "Troca mapa por terreno.",
+          "E": "1 cm = 100 m seria a escala 1:10.000."
+        },
+        "macete": "Corte cinco zeros: 100.000 cm = 1.000 m = 1 km."
+      }
     },
     {
       "id": "pmba-aut-076",
@@ -1369,7 +2044,16 @@
         "E": "desaparecimento dos problemas de mobilidade."
       },
       "gabarito": "C",
-      "r": "A urbanização desordenada pode ampliar ocupações em áreas de risco, impermeabilização do solo, déficit de saneamento e desigualdades no acesso a serviços."
+      "r": "A urbanização desordenada pode ampliar ocupações em áreas de risco, impermeabilização do solo, déficit de saneamento e desigualdades no acesso a serviços.",
+      "ex": {
+        "erradas": {
+          "A": "O crescimento desordenado tende a aumentar desigualdades.",
+          "B": "Aumenta os riscos de deslizamento e inundação.",
+          "D": "Gera desigualdade na distribuição de equipamentos.",
+          "E": "Costuma agravar os problemas de mobilidade."
+        },
+        "macete": "Sem planejamento: risco, déficit de infraestrutura e vulnerabilidade."
+      }
     },
     {
       "id": "pmba-aut-077",
@@ -1387,7 +2071,16 @@
         "E": "membros do Poder Judiciário."
       },
       "gabarito": "B",
-      "r": "O art. 42 da Constituição Federal estabelece que os membros das Polícias Militares e dos Corpos de Bombeiros Militares são militares dos Estados, do Distrito Federal e dos Territórios."
+      "r": "O art. 42 da Constituição Federal estabelece que os membros das Polícias Militares e dos Corpos de Bombeiros Militares são militares dos Estados, do Distrito Federal e dos Territórios.",
+      "ex": {
+        "erradas": {
+          "A": "Policiais militares não são servidores civis.",
+          "C": "Forças Armadas são federais; a PM é força auxiliar.",
+          "D": "Não são agentes políticos municipais.",
+          "E": "Não integram o Poder Judiciário."
+        },
+        "macete": "Art. 42: militares dos Estados, do Distrito Federal e dos Territórios."
+      }
     },
     {
       "id": "pmba-aut-078",
@@ -1405,7 +2098,16 @@
         "E": "à autorização para descumprir normas por conveniência pessoal."
       },
       "gabarito": "A",
-      "r": "A disciplina militar envolve a observância das normas e dos deveres institucionais. Deve ser compreendida em conjunto com a legalidade e os direitos fundamentais."
+      "r": "A disciplina militar envolve a observância das normas e dos deveres institucionais. Deve ser compreendida em conjunto com a legalidade e os direitos fundamentais.",
+      "ex": {
+        "erradas": {
+          "B": "Disciplina não é escolher quais ordens cumprir; ordem manifestamente ilegal não se cumpre.",
+          "C": "Há responsabilização por atos em serviço.",
+          "D": "Hierarquia e disciplina coexistem.",
+          "E": "Descumprir normas por conveniência pessoal é indisciplina."
+        },
+        "macete": "Disciplina = observância das normas e deveres da instituição, dentro da legalidade."
+      }
     },
     {
       "id": "pmba-aut-079",
@@ -1423,7 +2125,16 @@
         "E": "com finalidade de substituir as funções do Poder Judiciário."
       },
       "gabarito": "C",
-      "r": "A preservação da ordem pública é atribuição constitucional da Polícia Militar, exercida nos limites legais e com respeito aos direitos fundamentais e aos princípios que regem a Administração Pública."
+      "r": "A preservação da ordem pública é atribuição constitucional da Polícia Militar, exercida nos limites legais e com respeito aos direitos fundamentais e aos princípios que regem a Administração Pública.",
+      "ex": {
+        "erradas": {
+          "A": "A PM está sujeita à Constituição e às leis.",
+          "B": "O emprego da força deve ser proporcional; resistência verbal não autoriza uso irrestrito.",
+          "D": "Não é necessária autorização judicial para cada patrulhamento.",
+          "E": "A PM não substitui o Judiciário."
+        },
+        "macete": "Ordem pública: dentro das competências legais, com respeito aos direitos fundamentais."
+      }
     },
     {
       "id": "pmba-aut-080",
@@ -1441,7 +2152,16 @@
         "E": "é incompatível com qualquer forma de controle posterior."
       },
       "gabarito": "C",
-      "r": "O uso da força deve ser legal, necessário e proporcional à situação concreta, com prestação de contas e observância das normas nacionais e internacionais aplicáveis."
+      "r": "O uso da força deve ser legal, necessário e proporcional à situação concreta, com prestação de contas e observância das normas nacionais e internacionais aplicáveis.",
+      "ex": {
+        "erradas": {
+          "A": "O nível máximo sempre viola a proporcionalidade.",
+          "B": "A força não pode ser punição por desobediência passada.",
+          "D": "Exige avaliação das circunstâncias concretas.",
+          "E": "O controle posterior é parte da responsabilização."
+        },
+        "macete": "Uso da força: legalidade, necessidade e proporcionalidade, com responsabilização."
+      }
     }
   ]
 }
