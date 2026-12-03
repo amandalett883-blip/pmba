@@ -498,36 +498,7 @@ input:focus,select:focus{
 </main>
 
 <script>
-  const URL_BANCO_ONLINE =
-  "https://raw.githubusercontent.com/amandalett883-blip/pmba/main/questoes-policiais.json";
-
-let BANCO_ONLINE = [];
-let BANCO_CARREGADO = false;
-
-async function carregarBancoOnline() {
-  try {
-    const resposta = await fetch(URL_BANCO_ONLINE + "?t=" + Date.now());
-
-    if (!resposta.ok) {
-      throw new Error("Não foi possível acessar o banco online.");
-    }
-
-    const dados = await resposta.json();
-
-    BANCO_ONLINE = Array.isArray(dados) ? dados : dados.questoes || [];
-    BANCO_CARREGADO = true;
-
-    console.log("Questões online carregadas:", BANCO_ONLINE.length);
-
-    return BANCO_ONLINE;
-  } catch (erro) {
-    console.error("Erro ao carregar questões:", erro);
-    return [];
-  }
-}
-  
 const BANCO = [
-  
 // PORTUGUÊS
 {m:"Português",p:"Em 'Ele correu rapidamente', a palavra 'rapidamente' é um advérbio de modo.",c:true,r:"Certo. Advérbios são invariáveis e modificam o verbo indicando circunstância (neste caso, de modo)."},
 {m:"Português",p:"Ocorre crase na fusão da preposição 'a' com o artigo 'a', como em 'Fui à escola'.",c:true,r:"Certo. 'Ir' pede preposição 'a' e 'escola' admite artigo 'a': a + a = à."},
