@@ -2161,17 +2161,8 @@
           "E": "O controle posterior é parte da responsabilização."
         },
         "macete": "Uso da força: legalidade, necessidade e proporcionalidade, com responsabilização."
-      }
-    }
-  ]
-}
-{
-  "versao": 4,
-  "atualizado_em": "2026-12-03",
-  "observacao": "Banco autoral com 80 itens por matéria, organizado em quatro formas de julgamento para cada um de 20 tópicos-base. Não são questões oficiais nem foram extraídas de provas anteriores. Para legislação, confira sempre a redação vigente e o edital.",
-  "questoes": [
-    {
-      "id": "pmba-lote2-0001",
+      },
+         "id": "pmba-lote2-0001",
       "tipo": "certo_errado",
       "ano": 2026,
       "banca": "Autoral — estudo dirigido",
