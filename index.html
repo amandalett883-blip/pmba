@@ -769,18 +769,41 @@ function sair(){
   document.getElementById("tela-login").classList.remove("oculto");
 }
 
+
 function mostrar(tela){
-  ["hoje","materia","revisao","painel"].forEach(t => {
-    document.getElementById("tela-"+t).classList.add("oculto");
-    document.getElementById("b-"+t).classList.remove("ativo");
+  const telas = [
+    "hoje",
+    "pmba",
+    "ampliado",
+    "simulado",
+    "materia",
+    "revisao",
+    "painel"
+  ];
+
+  telas.forEach(t => {
+    const secao = document.getElementById("tela-" + t);
+    const botao = document.getElementById("b-" + t);
+
+    if(secao) secao.classList.add("oculto");
+    if(botao) botao.classList.remove("ativo");
   });
-  document.getElementById("tela-"+tela).classList.remove("oculto");
-  document.getElementById("b-"+tela).classList.add("ativo");
-  if(tela==="hoje") telaHoje();
-  if(tela==="materia") telaMaterias();
-  if(tela==="revisao") telaRevisao();
-  if(tela==="painel") telaPainel();
+
+  const secaoAtual = document.getElementById("tela-" + tela);
+  const botaoAtual = document.getElementById("b-" + tela);
+
+  if(secaoAtual) secaoAtual.classList.remove("oculto");
+  if(botaoAtual) botaoAtual.classList.add("ativo");
+
+  if(tela === "hoje") telaHoje();
+  if(tela === "pmba") telaTreinoPMBA();
+  if(tela === "ampliado") telaTreinoAmpliado();
+  if(tela === "simulado") telaSimulado();
+  if(tela === "materia") telaMaterias();
+  if(tela === "revisao") telaRevisao();
+  if(tela === "painel") telaPainel();
 }
+
 
 function sortearDia(){
   const ids = BANCO.map(q => q.id);
