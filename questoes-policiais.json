@@ -12837,3 +12837,490 @@
     "r": "O art. 125, §§ 4º e 5º, da Constituição Federal estabelece a distribuição de competências. O Conselho de Justiça julga os demais crimes militares. O juiz de direito do juízo militar julga singularmente crimes militares contra civis e ações judiciais contra atos disciplinares militares. Os crimes dolosos contra a vida de civis praticados por militares estaduais são julgados pelo Tribunal do Júri."
   }
 ]
+
+[
+  {
+    "id": "PORT-081",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Leia o texto: 'A autoridade de uma instituição não se consolida exclusivamente pela capacidade de impor normas. Consolida-se, sobretudo, quando aqueles que devem observá-las reconhecem a legitimidade das ações institucionais. Nesse sentido, a confiança pública não constitui mero complemento da atuação estatal, mas condição relevante para sua efetividade.' A partir da organização argumentativa do texto, é correto inferir que:",
+    "alternativas": {
+      "A": "A legitimidade institucional torna desnecessária a existência de normas coercitivas.",
+      "B": "A confiança pública decorre exclusivamente da capacidade estatal de impor sanções.",
+      "C": "A efetividade da atuação estatal relaciona-se também ao reconhecimento social da legitimidade de suas ações.",
+      "D": "A autoridade institucional e a confiança pública são conceitos necessariamente incompatíveis.",
+      "E": "O autor considera a imposição de normas suficiente para assegurar a legitimidade institucional."
+    },
+    "gabarito": "C",
+    "r": "O texto não elimina a importância da imposição de normas, mas sustenta que a legitimidade reconhecida pela sociedade e a confiança pública também contribuem para a efetividade institucional. As demais alternativas apresentam generalizações ou conclusões incompatíveis com a argumentação."
+  },
+  {
+    "id": "PORT-082",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Leia o trecho: 'Embora os indicadores tenham apresentado melhora, seria precipitado concluir que os problemas estruturais foram superados, uma vez que os resultados observados abrangem apenas determinado período.' Analise as afirmativas: I. A oração introduzida por 'embora' estabelece relação concessiva. II. A expressão 'uma vez que' introduz uma justificativa de natureza causal. III. A substituição de 'embora' por 'portanto', sem outras alterações, preservaria a relação semântica original. IV. O emprego de 'seria' contribui para a modalização da afirmação. Está correto o que se afirma em:",
+    "alternativas": {
+      "A": "I, II e IV, apenas.",
+      "B": "I e III, apenas.",
+      "C": "II e III, apenas.",
+      "D": "III e IV, apenas.",
+      "E": "I, II, III e IV."
+    },
+    "gabarito": "A",
+    "r": "A conjunção 'embora' introduz concessão, enquanto 'uma vez que' apresenta a causa ou justificativa da avaliação. O futuro do pretérito 'seria' contribui para atenuar a afirmação. A afirmativa III é incorreta porque 'portanto' estabelece relação conclusiva, não concessiva."
+  },
+  {
+    "id": "PORT-083",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Leia o período: 'Convém que os responsáveis pela operação reconheçam que determinadas decisões exigem avaliação criteriosa das circunstâncias.' As orações 'que os responsáveis pela operação reconheçam' e 'que determinadas decisões exigem avaliação criteriosa das circunstâncias' classificam-se, respectivamente, como:",
+    "alternativas": {
+      "A": "Subordinada substantiva objetiva direta e subordinada adjetiva restritiva.",
+      "B": "Subordinada substantiva predicativa e subordinada substantiva subjetiva.",
+      "C": "Subordinada adverbial causal e subordinada substantiva objetiva indireta.",
+      "D": "Subordinada substantiva completiva nominal e subordinada adjetiva explicativa.",
+      "E": "Subordinada substantiva subjetiva e subordinada substantiva objetiva direta."
+    },
+    "gabarito": "E",
+    "r": "A primeira oração exerce a função de sujeito do verbo 'convém': isso convém. A segunda completa diretamente o sentido do verbo 'reconheçam': reconheçam isso. Portanto, são orações subordinadas substantivas subjetiva e objetiva direta, respectivamente."
+  },
+  {
+    "id": "PORT-084",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Considere os períodos: I. 'Os policiais que concluíram o treinamento foram convocados.' II. 'Os policiais, que concluíram o treinamento, foram convocados.' Considerando o emprego das vírgulas e a classificação das orações subordinadas adjetivas, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "Os dois períodos possuem necessariamente o mesmo sentido.",
+      "B": "Em I, a oração restringe o conjunto de policiais; em II, apresenta uma informação explicativa sobre o conjunto referido.",
+      "C": "Em I, a oração é explicativa; em II, é restritiva.",
+      "D": "As vírgulas do período II são facultativas e não interferem na interpretação.",
+      "E": "O período I contém uma oração subordinada substantiva subjetiva."
+    },
+    "gabarito": "B",
+    "r": "No período I, a oração adjetiva restritiva delimita os policiais convocados àqueles que concluíram o treinamento. No período II, a oração explicativa apresenta a conclusão do treinamento como característica do conjunto de policiais referido. A pontuação modifica o alcance semântico da informação."
+  },
+  {
+    "id": "PORT-085",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Considerando a regência verbal estabelecida pela norma-padrão tradicional da língua portuguesa, assinale a alternativa integralmente correta.",
+    "alternativas": {
+      "A": "Os agentes assistiram o treinamento e obedeceram as determinações superiores.",
+      "B": "O candidato aspirava o cargo e preferia mais estudar do que descansar.",
+      "C": "A medida implicará em mudanças e os servidores visavam o aperfeiçoamento profissional.",
+      "D": "Os agentes assistiram à palestra, obedeceram às orientações e aspiravam ao aperfeiçoamento profissional.",
+      "E": "O servidor preferia a atividade operacional do que a administrativa e desobedecia as normas."
+    },
+    "gabarito": "D",
+    "r": "Na regência tradicional, assistir, no sentido de presenciar, exige a preposição 'a'; obedecer também exige essa preposição; aspirar, no sentido de desejar, rege 'a'. Preferir apresenta a construção 'preferir uma coisa a outra', e implicar, no sentido de acarretar, é tradicionalmente transitivo direto."
+  },
+  {
+    "id": "PORT-086",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Complete corretamente as lacunas: 'O relatório foi encaminhado ___ autoridade competente, que se referiu ___ normas aplicáveis ___quela situação e determinou que os servidores permanecessem ___ disposição da administração.'",
+    "alternativas": {
+      "A": "à – as – à – a",
+      "B": "a – às – a – à",
+      "C": "à – às – à – à",
+      "D": "a – as – à – a",
+      "E": "à – às – a – a"
+    },
+    "gabarito": "C",
+    "r": "Encaminhar algo à autoridade envolve preposição 'a' e artigo feminino. Referir-se às normas exige a mesma fusão no plural. Em 'àquela', ocorre a fusão da preposição 'a' com a vogal inicial do pronome demonstrativo 'aquela'. A expressão 'à disposição' é uma locução feminina consagrada com crase."
+  },
+  {
+    "id": "PORT-087",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Analise as construções quanto à concordância verbal: I. 'Deve haver razões suficientes para a revisão do procedimento.' II. 'Fazem três meses que a operação foi concluída.' III. 'Podem existir divergências entre os relatórios.' IV. 'Tratam-se de medidas administrativas excepcionais.' Estão de acordo com a norma-padrão:",
+    "alternativas": {
+      "A": "I e III, apenas.",
+      "B": "I e II, apenas.",
+      "C": "II e IV, apenas.",
+      "D": "III e IV, apenas.",
+      "E": "I, II, III e IV."
+    },
+    "gabarito": "A",
+    "r": "O verbo haver, com sentido de existir, é impessoal e mantém o auxiliar no singular. Existir possui sujeito e admite concordância no plural. Fazer, indicando tempo decorrido, é impessoal: 'Faz três meses'. Em 'Trata-se de medidas', o pronome 'se' indetermina o sujeito, mantendo o verbo no singular."
+  },
+  {
+    "id": "PORT-088",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Assinale a alternativa em que todas as construções respeitam as regras de concordância nominal da norma-padrão.",
+    "alternativas": {
+      "A": "Seguem anexo as declarações; as servidoras estavam meias preocupadas.",
+      "B": "É proibido a entrada; foram apresentado bastantes documentos.",
+      "C": "Os documentos seguem anexas; havia bastante irregularidades.",
+      "D": "As agentes permaneceram alertas; elas próprias declararam estar quites, mas estavam meias cansadas.",
+      "E": "Seguem anexas as declarações; as servidoras estavam meio preocupadas e apresentaram bastantes justificativas."
+    },
+    "gabarito": "E",
+    "r": "O adjetivo 'anexas' concorda com 'declarações'. 'Meio', quando advérbio de intensidade, é invariável. 'Bastantes', empregado com valor quantitativo junto a substantivo plural, admite flexão. As demais alternativas apresentam pelo menos um erro de concordância."
+  },
+  {
+    "id": "PORT-089",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Considere as seguintes construções: I. 'Publicaram-se os resultados da investigação.' II. 'Necessita-se de profissionais especializados.' III. 'Os servidores cumprimentaram-se mutuamente.' IV. 'O agente feriu-se durante a atividade.' O vocábulo 'se' exerce, respectivamente, as funções de:",
+    "alternativas": {
+      "A": "Índice de indeterminação do sujeito; partícula apassivadora; pronome reflexivo; conjunção integrante.",
+      "B": "Partícula apassivadora; índice de indeterminação do sujeito; pronome recíproco; pronome reflexivo.",
+      "C": "Pronome reflexivo; partícula apassivadora; conjunção condicional; pronome recíproco.",
+      "D": "Conjunção integrante; pronome reflexivo; partícula apassivadora; índice de indeterminação do sujeito.",
+      "E": "Partícula apassivadora; pronome recíproco; índice de indeterminação do sujeito; conjunção condicional."
+    },
+    "gabarito": "B",
+    "r": "Em I, há voz passiva sintética, equivalente a 'os resultados foram publicados'. Em II, o verbo transitivo indireto acompanhado de 'se' apresenta sujeito indeterminado. Em III, a ação é recíproca. Em IV, na leitura reflexiva da construção, a ação recai sobre o próprio sujeito."
+  },
+  {
+    "id": "PORT-090",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Considere as frases: I. 'Jamais comunicaram-me o resultado.' II. 'Entregar-lhe-ei os documentos amanhã.' III. 'Não se devem divulgar informações sigilosas.' IV. 'Me informaram sobre a alteração do procedimento.' Considerando as regras tradicionais de colocação pronominal da norma-padrão escrita, estão corretas:",
+    "alternativas": {
+      "A": "I e II, apenas.",
+      "B": "I e IV, apenas.",
+      "C": "II e IV, apenas.",
+      "D": "II e III, apenas.",
+      "E": "I, II, III e IV."
+    },
+    "gabarito": "D",
+    "r": "Em I, o advérbio negativo 'jamais' exige próclise: 'Jamais me comunicaram'. Em II, a mesóclise é admitida com o futuro do presente na ausência de elemento atrativo. Em III, a negação determina a próclise. Em IV, a gramática normativa tradicional não admite iniciar o período com pronome pessoal oblíquo átono."
+  },
+  {
+    "id": "PORT-091",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Leia o período: 'Os resultados não foram divulgados porque os responsáveis ainda não haviam concluído a análise dos documentos.' Assinale a alternativa que preserva o sentido original, a relação causal e a correção gramatical.",
+    "alternativas": {
+      "A": "Ainda que os responsáveis não houvessem concluído a análise dos documentos, os resultados não foram divulgados.",
+      "B": "Os responsáveis não concluíram a análise dos documentos, embora os resultados tenham sido divulgados.",
+      "C": "Como os responsáveis ainda não haviam concluído a análise dos documentos, os resultados não foram divulgados.",
+      "D": "Os resultados não foram divulgados para que os responsáveis não concluíssem a análise dos documentos.",
+      "E": "Caso os responsáveis concluíssem a análise dos documentos, os resultados não seriam divulgados."
+    },
+    "gabarito": "C",
+    "r": "A conjunção 'como', posicionada no início do período, assume valor causal e preserva a relação entre a análise não concluída e a ausência de divulgação. As demais alternativas introduzem concessão, finalidade, condição ou alteração dos fatos apresentados."
+  },
+  {
+    "id": "PORT-092",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Leia o texto: 'O planejamento das ações preventivas exige conhecimento das características locais. Esse conhecimento, entretanto, não deve limitar-se aos dados estatísticos, pois a realidade social apresenta dimensões que nem sempre podem ser expressas numericamente.' Analise: I. A expressão 'Esse conhecimento' estabelece coesão referencial anafórica. II. O vocábulo 'entretanto' introduz oposição ou ressalva. III. A conjunção 'pois' apresenta justificativa para a afirmação anterior. IV. A expressão 'nem sempre' equivale semanticamente a 'nunca'. Está correto o que se afirma em:",
+    "alternativas": {
+      "A": "I, II e III, apenas.",
+      "B": "I e IV, apenas.",
+      "C": "II e IV, apenas.",
+      "D": "III e IV, apenas.",
+      "E": "I, II, III e IV."
+    },
+    "gabarito": "A",
+    "r": "A expressão 'Esse conhecimento' retoma informação anterior, caracterizando anáfora. 'Entretanto' estabelece contraste, enquanto 'pois' introduz uma justificativa. 'Nem sempre' indica que algo não ocorre em todas as situações, diferentemente de 'nunca', que expressa negação absoluta."
+  },
+  {
+    "id": "PORT-093",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Considere o enunciado: 'O comandante deixou de adotar procedimentos exclusivamente reativos.' Com base nos conceitos de pressuposição e inferência, assinale a alternativa correta.",
+    "alternativas": {
+      "A": "O enunciado afirma que o comandante jamais adotou procedimentos reativos.",
+      "B": "O enunciado garante que todos os problemas institucionais foram solucionados.",
+      "C": "O enunciado pressupõe que a atuação preventiva foi completamente abandonada.",
+      "D": "O enunciado implica necessariamente que nenhuma medida reativa será adotada no futuro.",
+      "E": "A expressão 'deixou de' pressupõe que anteriormente eram adotados procedimentos exclusivamente reativos."
+    },
+    "gabarito": "E",
+    "r": "A construção aspectual 'deixar de' indica interrupção de uma prática anterior, funcionando como marcador de pressuposição. O enunciado não afirma que todas as medidas reativas foram eliminadas, mas que deixou de existir a adoção exclusivamente reativa."
+  },
+  {
+    "id": "PORT-094",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Considere o período: 'Os responsáveis haviam encaminhado os relatórios à comissão antes da divulgação dos resultados.' A transposição correta para a voz passiva analítica, preservando o tempo verbal, os complementos e o sentido original, é:",
+    "alternativas": {
+      "A": "Os relatórios foram encaminhados à comissão pelos responsáveis antes da divulgação dos resultados.",
+      "B": "Os relatórios haviam sido encaminhados à comissão pelos responsáveis antes da divulgação dos resultados.",
+      "C": "A comissão havia encaminhado os relatórios aos responsáveis antes da divulgação dos resultados.",
+      "D": "Os relatórios seriam encaminhados à comissão pelos responsáveis antes da divulgação dos resultados.",
+      "E": "Os responsáveis haviam sido encaminhados à comissão pelos relatórios antes da divulgação dos resultados."
+    },
+    "gabarito": "B",
+    "r": "Na transformação para a voz passiva analítica, o objeto direto 'os relatórios' torna-se sujeito paciente, e o sujeito original torna-se agente da passiva. A construção 'haviam sido encaminhados' preserva o pretérito mais-que-perfeito composto da forma ativa 'haviam encaminhado'."
+  },
+  {
+    "id": "PORT-095",
+    "tipo": "multipla_escolha",
+    "m": "Português",
+    "nivel": "avancado",
+    "p": "Leia o texto: 'Não basta que uma instituição disponha de recursos tecnológicos sofisticados; é indispensável que seus integrantes saibam utilizá-los de maneira responsável. A tecnologia, por mais eficiente que seja, não substitui o discernimento humano, especialmente quando estão em jogo direitos fundamentais.' Analise as afirmativas: I. As orações introduzidas por 'que' após 'basta' e 'é indispensável' exercem função substantiva subjetiva. II. O pronome 'los', em 'utilizá-los', retoma 'recursos tecnológicos sofisticados'. III. A expressão 'por mais eficiente que seja' estabelece relação concessiva. IV. O texto defende que a eficiência tecnológica torna dispensável o discernimento humano. Está correto o que se afirma em:",
+    "alternativas": {
+      "A": "I e IV, apenas.",
+      "B": "II e III, apenas.",
+      "C": "II, III e IV, apenas.",
+      "D": "I, II e III, apenas.",
+      "E": "I, II, III e IV."
+    },
+    "gabarito": "D",
+    "r": "As orações indicadas em I exercem função de sujeito das respectivas estruturas principais. O pronome oblíquo 'los' retoma os recursos tecnológicos. A construção 'por mais eficiente que seja' possui valor concessivo. A afirmativa IV contradiz expressamente a tese central do texto, que destaca a indispensabilidade do discernimento humano."
+  }
+]
+
+[
+  {
+    "id": "MAT-081",
+    "tipo": "multipla_escolha",
+    "m": "Matemática",
+    "nivel": "avancado",
+    "p": "Em determinado município, foram registradas 2.400 ocorrências durante um trimestre. No trimestre seguinte, houve redução de 25% nesse número. No terceiro trimestre, ocorreu aumento de 20% em relação ao segundo. Para que o quarto trimestre apresente redução acumulada de 28% em relação ao primeiro, qual deverá ser a redução percentual em relação ao terceiro trimestre?",
+    "alternativas": {
+      "A": "12%",
+      "B": "18%",
+      "C": "20%",
+      "D": "22%",
+      "E": "28%"
+    },
+    "gabarito": "C",
+    "r": "Segundo trimestre: 2.400 × 0,75 = 1.800 ocorrências. Terceiro trimestre: 1.800 × 1,20 = 2.160. A meta do quarto trimestre corresponde a 2.400 × 0,72 = 1.728 ocorrências. A redução necessária será de 2.160 - 1.728 = 432 ocorrências. Percentualmente: 432 ÷ 2.160 × 100 = 20%. Porcentagens sucessivas devem ser calculadas sobre as respectivas bases, e não simplesmente somadas ou subtraídas."
+  },
+  {
+    "id": "MAT-082",
+    "tipo": "multipla_escolha",
+    "m": "Matemática",
+    "nivel": "avancado",
+    "p": "Uma unidade dispõe de 8 policiais, sendo 5 com formação especializada e 3 sem essa formação. Uma equipe de 4 policiais deverá ser constituída, contendo pelo menos 2 profissionais especializados e pelo menos 1 profissional sem especialização. Quantas equipes distintas poderão ser formadas, desconsiderando a ordem de escolha?",
+    "alternativas": {
+      "A": "60",
+      "B": "45",
+      "C": "50",
+      "D": "65",
+      "E": "70"
+    },
+    "gabarito": "A",
+    "r": "Existem duas configurações possíveis. Caso 1: dois especializados e dois não especializados. C(5,2) × C(3,2) = 10 × 3 = 30. Caso 2: três especializados e um não especializado. C(5,3) × C(3,1) = 10 × 3 = 30. Somando os casos mutuamente exclusivos: 30 + 30 = 60 equipes."
+  },
+  {
+    "id": "MAT-083",
+    "tipo": "multipla_escolha",
+    "m": "Matemática",
+    "nivel": "avancado",
+    "p": "Em um grupo de 12 policiais, 7 possuem certificação em primeiros socorros e 5 não possuem. Três policiais são selecionados aleatoriamente, sem reposição. Qual é a probabilidade de pelo menos dois dos selecionados possuírem a certificação?",
+    "alternativas": {
+      "A": "7/22",
+      "B": "21/44",
+      "C": "35/66",
+      "D": "7/12",
+      "E": "7/11"
+    },
+    "gabarito": "E",
+    "r": "O número total de grupos possíveis é C(12,3) = 220. Exatamente dois certificados: C(7,2) × C(5,1) = 21 × 5 = 105. Exatamente três certificados: C(7,3) = 35. Casos favoráveis: 105 + 35 = 140. Portanto, P = 140/220 = 7/11, aproximadamente 63,64%."
+  },
+  {
+    "id": "MAT-084",
+    "tipo": "multipla_escolha",
+    "m": "Matemática",
+    "nivel": "avancado",
+    "p": "Uma unidade possui 30 veículos, distribuídos entre motocicletas, automóveis e caminhonetes. O total de rodas desses veículos, desconsiderando os estepes, é igual a 100. Sabe-se que o número de automóveis corresponde ao dobro do número de caminhonetes menos uma unidade. Quantos automóveis existem nessa unidade?",
+    "alternativas": {
+      "A": "11",
+      "B": "13",
+      "C": "14",
+      "D": "15",
+      "E": "17"
+    },
+    "gabarito": "B",
+    "r": "Sejam M, A e C as quantidades de motocicletas, automóveis e caminhonetes. Temos M + A + C = 30; 2M + 4A + 4C = 100; A = 2C - 1. Multiplicando a primeira equação por 2 e subtraindo-a da segunda, obtemos 2A + 2C = 40, logo A + C = 20. Substituindo: 2C - 1 + C = 20. Assim, 3C = 21 e C = 7. Portanto, A = 2 × 7 - 1 = 13 automóveis. Restam 10 motocicletas."
+  },
+  {
+    "id": "MAT-085",
+    "tipo": "multipla_escolha",
+    "m": "Matemática",
+    "nivel": "avancado",
+    "p": "Considere as seguintes proposições: P: O relatório foi concluído. Q: A documentação foi encaminhada. R: A chefia foi comunicada. A proposição composta é dada por (P → Q) ∧ (Q → R). Sabendo que essa proposição composta é verdadeira e que R é falsa, qual conclusão é logicamente necessária?",
+    "alternativas": {
+      "A": "P é verdadeira e Q é falsa.",
+      "B": "P e Q são verdadeiras.",
+      "C": "P é falsa e Q é verdadeira.",
+      "D": "P e Q são falsas.",
+      "E": "Não é possível determinar os valores lógicos de P e Q."
+    },
+    "gabarito": "D",
+    "r": "Como a conjunção é verdadeira, ambas as implicações são verdadeiras. Em Q → R, sabendo que R é falsa, Q necessariamente é falsa, pois uma implicação somente é falsa quando o antecedente é verdadeiro e o consequente é falso. Aplicando o mesmo raciocínio a P → Q, conclui-se que P também é falsa. Trata-se da aplicação sucessiva do modus tollens."
+  },
+  {
+    "id": "MAT-086",
+    "tipo": "multipla_escolha",
+    "m": "Matemática",
+    "nivel": "avancado",
+    "p": "O custo mensal de manutenção de determinada frota é modelado pela função C(x) = 2x² - 120x + 5.000, em reais, sendo x um índice inteiro de utilização entre 0 e 60. Considerando o modelo matemático apresentado, qual é o menor custo mensal possível?",
+    "alternativas": {
+      "A": "R$ 2.800,00",
+      "B": "R$ 3.000,00",
+      "C": "R$ 3.200,00",
+      "D": "R$ 3.600,00",
+      "E": "R$ 5.000,00"
+    },
+    "gabarito": "C",
+    "r": "A função é quadrática e possui coeficiente a = 2, positivo, portanto apresenta valor mínimo no vértice da parábola. A coordenada x do vértice é -b/(2a) = 120/4 = 30. Substituindo na função: C(30) = 2 × 900 - 120 × 30 + 5.000 = 1.800 - 3.600 + 5.000 = 3.200. O menor custo possível é R$ 3.200,00."
+  },
+  {
+    "id": "MAT-087",
+    "tipo": "multipla_escolha",
+    "m": "Matemática",
+    "nivel": "avancado",
+    "p": "Uma aplicação financeira de R$ 12.000,00 rende juros compostos de 2% ao mês durante três meses. Ao final desse período, incide um tributo hipotético de 15% exclusivamente sobre o rendimento obtido. Desconsiderando outras taxas, qual será o valor líquido resgatado, arredondado para centavos?",
+    "alternativas": {
+      "A": "R$ 12.624,32",
+      "B": "R$ 12.720,00",
+      "C": "R$ 12.734,50",
+      "D": "R$ 12.612,00",
+      "E": "R$ 12.600,00"
+    },
+    "gabarito": "A",
+    "r": "Nos juros compostos, M = C × (1 + i)^n. Assim, M = 12.000 × (1,02)^3 = 12.000 × 1,061208 = R$ 12.734,496. O rendimento bruto é R$ 734,496. O tributo corresponde a 734,496 × 0,15 = R$ 110,1744. O resgate líquido será 12.734,496 - 110,1744 = R$ 12.624,3216, ou R$ 12.624,32 após arredondamento."
+  },
+  {
+    "id": "MAT-088",
+    "tipo": "multipla_escolha",
+    "m": "Matemática",
+    "nivel": "avancado",
+    "p": "Um terreno retangular destinado à construção de uma unidade possui perímetro de 180 metros. Seu comprimento excede a largura em 30 metros. Será construída, internamente e ao longo de todo o contorno do terreno, uma faixa pavimentada de largura uniforme igual a 3 metros. Qual será a área dessa faixa?",
+    "alternativas": {
+      "A": "432 m²",
+      "B": "468 m²",
+      "C": "480 m²",
+      "D": "540 m²",
+      "E": "504 m²"
+    },
+    "gabarito": "E",
+    "r": "Se a largura é L, o comprimento é L + 30. Pelo perímetro: 2[L + (L + 30)] = 180. Logo, 4L + 60 = 180 e L = 30 m. O comprimento é 60 m. A área total é 60 × 30 = 1.800 m². A faixa interna reduz cada dimensão em 6 metros, resultando em uma região central de 54 × 24 = 1.296 m². Portanto, a área pavimentada é 1.800 - 1.296 = 504 m²."
+  },
+  {
+    "id": "MAT-089",
+    "tipo": "multipla_escolha",
+    "m": "Matemática",
+    "nivel": "avancado",
+    "p": "Em uma avaliação, a média das notas de 20 policiais foi igual a 7,4. Posteriormente, constatou-se que a nota de um participante havia sido registrada como 4,0, quando o valor correto era 8,0. Além disso, cinco novos participantes foram incluídos, obtendo média igual a 9,0. Qual será a nova média geral após essas alterações?",
+    "alternativas": {
+      "A": "7,68",
+      "B": "7,88",
+      "C": "8,00",
+      "D": "8,12",
+      "E": "8,20"
+    },
+    "gabarito": "B",
+    "r": "A soma original das notas é 20 × 7,4 = 148. Corrigindo a nota incorreta, acrescentam-se 8 - 4 = 4 pontos, resultando em 152. Os cinco novos participantes acrescentam 5 × 9 = 45 pontos. A nova soma é 152 + 45 = 197, distribuída entre 25 participantes. A média corrigida será 197/25 = 7,88."
+  },
+  {
+    "id": "MAT-090",
+    "tipo": "multipla_escolha",
+    "m": "Matemática",
+    "nivel": "avancado",
+    "p": "Uma central recebe registros provenientes de três regiões. A região A representa 50% dos registros, a região B representa 30% e a região C representa 20%. As probabilidades de determinado registro conter inconsistências são, respectivamente, 2%, 4% e 9%. Escolhido aleatoriamente um registro que apresenta inconsistência, qual é a probabilidade de ele ter origem na região C?",
+    "alternativas": {
+      "A": "18%",
+      "B": "20%",
+      "C": "30%",
+      "D": "45%",
+      "E": "60%"
+    },
+    "gabarito": "D",
+    "r": "Aplicando o teorema de Bayes, calculamos inicialmente a probabilidade total de inconsistência. Região A: 0,50 × 0,02 = 0,010. Região B: 0,30 × 0,04 = 0,012. Região C: 0,20 × 0,09 = 0,018. A probabilidade total é 0,010 + 0,012 + 0,018 = 0,040. Portanto, P(C | inconsistência) = 0,018/0,040 = 0,45 = 45%."
+  },
+  {
+    "id": "MAT-091",
+    "tipo": "multipla_escolha",
+    "m": "Matemática",
+    "nivel": "avancado",
+    "p": "Um reservatório de água pode ser completamente preenchido por uma bomba A em 6 horas ou por uma bomba B em 8 horas. Uma válvula de drenagem, quando aberta, esvazia o reservatório cheio em 12 horas. Estando o reservatório inicialmente vazio, as duas bombas e a válvula são acionadas simultaneamente, mantendo vazões constantes. Em quanto tempo o reservatório ficará completamente cheio?",
+    "alternativas": {
+      "A": "4 horas",
+      "B": "4 horas e 30 minutos",
+      "C": "4 horas e 48 minutos",
+      "D": "5 horas e 20 minutos",
+      "E": "6 horas"
+    },
+    "gabarito": "C",
+    "r": "A bomba A preenche 1/6 do reservatório por hora. A bomba B preenche 1/8 por hora. A válvula retira 1/12 por hora. A vazão líquida é 1/6 + 1/8 - 1/12 = 4/24 + 3/24 - 2/24 = 5/24 do reservatório por hora. O tempo necessário será 1 ÷ (5/24) = 24/5 = 4,8 horas. Como 0,8 × 60 = 48 minutos, o tempo total será de 4 horas e 48 minutos."
+  },
+  {
+    "id": "MAT-092",
+    "tipo": "multipla_escolha",
+    "m": "Matemática",
+    "nivel": "avancado",
+    "p": "Em um levantamento realizado com 150 policiais, verificou-se que 85 possuem formação A, 70 possuem formação B e 60 possuem formação C. Além disso, 35 possuem A e B, 30 possuem A e C, 25 possuem B e C, e 15 possuem as três formações. As interseções entre dois conjuntos incluem aqueles que possuem as três formações. Quantos policiais não possuem nenhuma dessas formações?",
+    "alternativas": {
+      "A": "10",
+      "B": "15",
+      "C": "20",
+      "D": "25",
+      "E": "30"
+    },
+    "gabarito": "A",
+    "r": "Pelo princípio da inclusão e exclusão, n(A ∪ B ∪ C) = n(A) + n(B) + n(C) - n(A ∩ B) - n(A ∩ C) - n(B ∩ C) + n(A ∩ B ∩ C). Substituindo: 85 + 70 + 60 - 35 - 30 - 25 + 15 = 140. Portanto, o número de policiais sem nenhuma das três formações é 150 - 140 = 10."
+  },
+  
+{
+  "id": "MAT-093",
+  "tipo": "multipla_escolha",
+  "m": "Matemática",
+  "nivel": "avancado",
+  "p": "Uma unidade iniciou um programa de capacitação com 24 participantes no primeiro mês. A cada mês seguinte, o número de novos participantes aumenta em 6 em relação ao mês anterior. Nenhum participante é contabilizado mais de uma vez. Ao final de quantos meses o total acumulado atingirá exatamente 684 participantes?",
+  "alternativas": {
+    "A": "8 meses",
+    "B": "9 meses",
+    "C": "10 meses",
+    "D": "11 meses",
+    "E": "12 meses"
+  },
+  "gabarito": "E",
+  "r": "Os números mensais formam uma progressão aritmética com primeiro termo a1 = 24 e razão r = 6. Pela fórmula da soma: Sn = n[2a1 + (n - 1)r]/2. Substituindo: 684 = n[48 + 6(n - 1)]/2. Simplificando: 684 = 21n + 3n². Dividindo por 3 e reorganizando: n² + 7n - 228 = 0. O discriminante é 49 + 912 = 961. Assim, n = (-7 ± 31)/2. Descartando a raiz negativa, obtemos n = 12 meses. Conferência: o décimo segundo termo é 24 + 11 × 6 = 90. A soma é 12 × (24 + 90)/2 = 684 participantes."
+},
+  {
+    "id": "MAT-094",
+    "tipo": "multipla_escolha",
+    "m": "Matemática",
+    "nivel": "avancado",
+    "p": "Em uma representação cartográfica de escala 1:25.000, uma área triangular possui base de 8 centímetros e altura perpendicular de 6 centímetros. Considerando a escala uniforme, qual é a área real da região representada, expressa em hectares?",
+    "alternativas": {
+      "A": "15 hectares",
+      "B": "150 hectares",
+      "C": "240 hectares",
+      "D": "300 hectares",
+      "E": "1.500 hectares"
+    },
+    "gabarito": "B",
+    "r": "Na escala 1:25.000, cada centímetro representa 25.000 centímetros reais, ou 250 metros. A base real é 8 × 250 = 2.000 metros. A altura real é 6 × 250 = 1.500 metros. A área triangular é (2.000 × 1.500)/2 = 1.500.000 m². Como um hectare corresponde a 10.000 m², a área real é 1.500.000/10.000 = 150 hectares."
+  },
+  {
+    "id": "MAT-095",
+    "tipo": "multipla_escolha",
+    "m": "Matemática",
+    "nivel": "avancado",
+    "p": "Os tempos de atendimento, em minutos, de cinco ocorrências foram 8, 10, 12, 14 e 16. Em outro conjunto de registros, cada um desses tempos foi reduzido em 20% e, posteriormente, acrescido de 3 minutos. Considerando a variância populacional, quais serão, respectivamente, a média e a variância do novo conjunto?",
+    "alternativas": {
+      "A": "9,6 e 5,12",
+      "B": "12,6 e 8",
+      "C": "15 e 6,4",
+      "D": "12,6 e 5,12",
+      "E": "12 e 11"
+    },
+    "gabarito": "D",
+    "r": "A média original é (8 + 10 + 12 + 14 + 16)/5 = 12. A variância populacional original é [(8 - 12)² + (10 - 12)² + (12 - 12)² + (14 - 12)² + (16 - 12)²]/5 = (16 + 4 + 0 + 4 + 16)/5 = 8. A transformação aplicada é Y = 0,8X + 3. A nova média é 0,8 × 12 + 3 = 12,6. A nova variância é (0,8)² × 8 = 0,64 × 8 = 5,12. A adição de uma constante altera a média, mas não modifica a variância."
+  }
+]
