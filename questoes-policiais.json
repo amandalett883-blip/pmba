@@ -94,3 +94,1354 @@
       "r": "O trabalho total é constante: 12 × 5 = 60 agente-horas. Em 3 horas, são necessários 60 ÷ 3 = 20 agentes."
     },
     {
+      "id": "pmba-aut-006",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Matemática",
+      "p": "Em um treinamento, 40% dos participantes são mulheres. Se há 18 mulheres, o total de participantes é",
+      "alternativas": {
+        "A": "36.",
+        "B": "40.",
+        "C": "42.",
+        "D": "45.",
+        "E": "48."
+      },
+      "gabarito": "D",
+      "r": "Se 18 correspondem a 40%, então o total é 18 ÷ 0,40 = 45 participantes."
+    },
+    {
+      "id": "pmba-aut-007",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Matemática",
+      "p": "Uma viatura percorre 150 km com 12 litros de combustível. Mantido o consumo médio, para percorrer 275 km serão necessários",
+      "alternativas": {
+        "A": "20 litros.",
+        "B": "21 litros.",
+        "C": "22 litros.",
+        "D": "23 litros.",
+        "E": "24 litros."
+      },
+      "gabarito": "C",
+      "r": "O consumo é 12/150 = 0,08 litro por quilômetro. Para 275 km: 275 × 0,08 = 22 litros."
+    },
+    {
+      "id": "pmba-aut-008",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Matemática",
+      "p": "A média aritmética de cinco avaliações foi 7,2. Quatro notas foram 6,0; 7,5; 8,0 e 7,0. A quinta nota foi",
+      "alternativas": {
+        "A": "7,0.",
+        "B": "7,2.",
+        "C": "7,3.",
+        "D": "7,5.",
+        "E": "7,8."
+      },
+      "gabarito": "D",
+      "r": "A soma das cinco notas é 5 × 7,2 = 36. As quatro conhecidas somam 28,5. Logo, a quinta nota é 36 − 28,5 = 7,5."
+    },
+    {
+      "id": "pmba-aut-009",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Informática",
+      "p": "Em uma mensagem de correio eletrônico, o campo Cco (cópia oculta) é utilizado para",
+      "alternativas": {
+        "A": "impedir que o destinatário responda à mensagem.",
+        "B": "criptografar automaticamente o conteúdo enviado.",
+        "C": "enviar cópia a destinatários sem revelar seus endereços aos demais destinatários.",
+        "D": "anexar arquivos executáveis com segurança.",
+        "E": "confirmar que a mensagem foi lida."
+      },
+      "gabarito": "C",
+      "r": "O campo Cco oculta dos demais destinatários os endereços nele inseridos. Ele não criptografa a mensagem nem garante confirmação de leitura."
+    },
+    {
+      "id": "pmba-aut-010",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Informática",
+      "p": "Um programa malicioso que bloqueia o acesso aos arquivos da vítima, geralmente por meio de criptografia, e exige pagamento para restaurá-los é classificado como",
+      "alternativas": {
+        "A": "spyware.",
+        "B": "ransomware.",
+        "C": "adware.",
+        "D": "firewall.",
+        "E": "keylogger."
+      },
+      "gabarito": "B",
+      "r": "Ransomware é um tipo de malware que sequestra dados ou sistemas, frequentemente criptografando arquivos e exigindo resgate. O pagamento não garante a recuperação."
+    },
+    {
+      "id": "pmba-aut-011",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Informática",
+      "p": "Em uma planilha eletrônica, a fórmula =$A$1+B1, inserida na célula C1 e copiada para C2, passa a ser",
+      "alternativas": {
+        "A": "=$A$2+B2",
+        "B": "=A1+B1",
+        "C": "=$A$1+B2",
+        "D": "=$A$1+B1",
+        "E": "=$A2+B$1"
+      },
+      "gabarito": "C",
+      "r": "A referência $A$1 é absoluta e não se altera. A referência B1 é relativa; ao copiar uma linha para baixo, passa a ser B2."
+    },
+    {
+      "id": "pmba-aut-012",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Informática",
+      "p": "A autenticação em dois fatores aumenta a segurança de uma conta porque",
+      "alternativas": {
+        "A": "substitui a necessidade de senha por uma pergunta pública.",
+        "B": "exige duas senhas iguais em todos os acessos.",
+        "C": "combina fatores distintos de verificação, dificultando o acesso indevido.",
+        "D": "impede qualquer tentativa de phishing.",
+        "E": "dispensa atualizações do sistema."
+      },
+      "gabarito": "C",
+      "r": "A autenticação multifator combina categorias distintas, como algo que a pessoa sabe (senha) e algo que possui (token ou celular). Ela reduz riscos, mas não elimina todos os ataques."
+    },
+    {
+      "id": "pmba-aut-013",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Penal",
+      "p": "De acordo com o Código Penal, há tentativa quando o agente",
+      "alternativas": {
+        "A": "inicia a preparação e desiste antes de praticar qualquer ato executório.",
+        "B": "inicia a execução, mas o crime não se consuma por circunstâncias alheias à sua vontade.",
+        "C": "consuma o crime e posteriormente se arrepende.",
+        "D": "deixa de agir quando não tinha dever jurídico de agir.",
+        "E": "pratica ato absolutamente incapaz de produzir o resultado, em qualquer hipótese."
+      },
+      "gabarito": "B",
+      "r": "O art. 14, II, do Código Penal define o crime tentado como aquele cuja execução foi iniciada, mas não se consuma por circunstâncias alheias à vontade do agente."
+    },
+    {
+      "id": "pmba-aut-014",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Penal",
+      "p": "Age em legítima defesa quem",
+      "alternativas": {
+        "A": "repele injusta agressão, atual ou iminente, usando moderadamente os meios necessários.",
+        "B": "reage a uma agressão passada para aplicar uma punição ao agressor.",
+        "C": "atua para proteger direito próprio ou alheio diante de perigo que provocou voluntariamente.",
+        "D": "utiliza qualquer meio, ainda que excessivo, para afastar uma ameaça futura e incerta.",
+        "E": "pratica o fato por medo de sofrer crítica social."
+      },
+      "gabarito": "A",
+      "r": "O art. 25 do Código Penal exige injusta agressão atual ou iminente, a direito próprio ou alheio, e uso moderado dos meios necessários."
+    },
+    {
+      "id": "pmba-aut-015",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Penal",
+      "p": "No concurso de pessoas, segundo o Código Penal, quem concorre de qualquer modo para o crime incide nas penas a este cominadas,",
+      "alternativas": {
+        "A": "sempre na mesma medida dos demais agentes.",
+        "B": "independentemente de sua culpabilidade.",
+        "C": "na medida de sua culpabilidade.",
+        "D": "somente se executar pessoalmente o núcleo do tipo.",
+        "E": "apenas se houver ajuste escrito entre os envolvidos."
+      },
+      "gabarito": "C",
+      "r": "O art. 29 do Código Penal estabelece que quem concorre para o crime incide nas penas a ele cominadas, na medida de sua culpabilidade."
+    },
+    {
+      "id": "pmba-aut-016",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Penal",
+      "p": "O funcionário público que, em razão do cargo, apropria-se de dinheiro de que tem a posse pratica, em tese, o crime de",
+      "alternativas": {
+        "A": "concussão.",
+        "B": "corrupção passiva.",
+        "C": "prevaricação.",
+        "D": "peculato.",
+        "E": "excesso de exação."
+      },
+      "gabarito": "D",
+      "r": "O peculato-apropriação está previsto no art. 312 do Código Penal: o funcionário público apropria-se de dinheiro, valor ou outro bem móvel, público ou particular, de que tem posse em razão do cargo."
+    },
+    {
+      "id": "pmba-aut-017",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Constitucional",
+      "p": "Nos termos da Constituição Federal, a segurança pública é",
+      "alternativas": {
+        "A": "dever exclusivo das Forças Armadas.",
+        "B": "dever do Estado, direito e responsabilidade de todos.",
+        "C": "responsabilidade exclusiva dos municípios.",
+        "D": "atividade facultativa dos órgãos policiais.",
+        "E": "competência privativa do Poder Judiciário."
+      },
+      "gabarito": "B",
+      "r": "O caput do art. 144 da Constituição Federal dispõe que a segurança pública é dever do Estado, direito e responsabilidade de todos."
+    },
+    {
+      "id": "pmba-aut-018",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Constitucional",
+      "p": "A Constituição Federal assegura que ninguém será submetido a tortura nem a tratamento",
+      "alternativas": {
+        "A": "desumano ou degradante.",
+        "B": "administrativo ou disciplinar.",
+        "C": "restritivo de liberdade em qualquer circunstância.",
+        "D": "que limite o exercício de atividade econômica.",
+        "E": "que envolva investigação criminal."
+      },
+      "gabarito": "A",
+      "r": "O art. 5º, III, da Constituição Federal estabelece que ninguém será submetido a tortura nem a tratamento desumano ou degradante."
+    },
+    {
+      "id": "pmba-aut-019",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Constitucional",
+      "p": "É correto afirmar que a casa é asilo inviolável do indivíduo, nela ninguém podendo penetrar sem consentimento do morador, salvo",
+      "alternativas": {
+        "A": "a qualquer hora, por ordem judicial.",
+        "B": "durante a noite, para cumprimento de mandado judicial.",
+        "C": "em flagrante delito, desastre, para prestar socorro ou, durante o dia, por determinação judicial.",
+        "D": "somente com autorização do Ministério Público.",
+        "E": "em qualquer investigação administrativa."
+      },
+      "gabarito": "C",
+      "r": "O art. 5º, XI, prevê as exceções: flagrante delito, desastre, prestação de socorro, ou, durante o dia, por determinação judicial."
+    },
+    {
+      "id": "pmba-aut-020",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Constitucional",
+      "p": "Conforme a Constituição Federal, às polícias militares cabem",
+      "alternativas": {
+        "A": "a polícia judiciária da União e a apuração de infrações penais federais.",
+        "B": "a polícia ostensiva e a preservação da ordem pública.",
+        "C": "exclusivamente a investigação de crimes dolosos contra a vida.",
+        "D": "a defesa externa do território nacional.",
+        "E": "a fiscalização das fronteiras marítimas."
+      },
+      "gabarito": "B",
+      "r": "O art. 144, § 5º, da Constituição Federal atribui às polícias militares a polícia ostensiva e a preservação da ordem pública."
+    },
+    {
+      "id": "pmba-aut-021",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Administrativo",
+      "p": "O poder de polícia administrativa permite à Administração Pública",
+      "alternativas": {
+        "A": "criar crimes e estabelecer penas privativas de liberdade.",
+        "B": "condicionar ou restringir o uso de bens, atividades e direitos em benefício do interesse público, nos limites legais.",
+        "C": "afastar a aplicação da lei por conveniência.",
+        "D": "julgar definitivamente conflitos entre particulares.",
+        "E": "delegar irrestritamente toda atividade estatal a particulares."
+      },
+      "gabarito": "B",
+      "r": "O poder de polícia limita ou disciplina direitos, interesses ou liberdades em razão do interesse público, observados a lei e os direitos fundamentais."
+    },
+    {
+      "id": "pmba-aut-022",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Administrativo",
+      "p": "Quando um agente público pratica ato visando finalidade diversa daquela prevista, explícita ou implicitamente, na regra de competência, ocorre",
+      "alternativas": {
+        "A": "excesso de poder.",
+        "B": "desvio de finalidade.",
+        "C": "convalidação automática.",
+        "D": "poder hierárquico regular.",
+        "E": "delegação de competência."
+      },
+      "gabarito": "B",
+      "r": "O desvio de finalidade, também chamado desvio de poder, ocorre quando a competência é exercida para alcançar finalidade distinta da prevista no ordenamento."
+    },
+    {
+      "id": "pmba-aut-023",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Administrativo",
+      "p": "A Administração Pública anula seus próprios atos quando",
+      "alternativas": {
+        "A": "forem inconvenientes, ainda que legais.",
+        "B": "houver vício de legalidade, respeitados os limites legais aplicáveis.",
+        "C": "deixar de existir interesse político em sua manutenção.",
+        "D": "um particular discordar de seu conteúdo.",
+        "E": "o ato for discricionário, independentemente de vício."
+      },
+      "gabarito": "B",
+      "r": "A autotutela permite à Administração anular atos ilegais e revogar atos válidos por conveniência e oportunidade, respeitados os direitos e limites legais."
+    },
+    {
+      "id": "pmba-aut-024",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Administrativo",
+      "p": "A responsabilidade civil objetiva do Estado, prevista no art. 37, § 6º, da Constituição Federal, exige, em regra,",
+      "alternativas": {
+        "A": "prova de dolo do agente público em todos os casos.",
+        "B": "demonstração de dano e nexo causal entre a atuação estatal e o prejuízo.",
+        "C": "condenação criminal prévia do agente.",
+        "D": "comprovação de culpa exclusiva da vítima.",
+        "E": "existência de contrato entre a vítima e o Estado."
+      },
+      "gabarito": "B",
+      "r": "A responsabilidade objetiva estatal, em regra, baseia-se na teoria do risco administrativo e exige conduta estatal, dano e nexo causal, sem necessidade de provar culpa do agente."
+    },
+    {
+      "id": "pmba-aut-025",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Igualdade Racial e de Gênero",
+      "p": "O princípio da igualdade material significa que",
+      "alternativas": {
+        "A": "todas as pessoas devem receber tratamento idêntico, ainda que estejam em situações distintas.",
+        "B": "a lei pode estabelecer privilégios sem justificativa constitucional.",
+        "C": "devem ser consideradas desigualdades concretas para promover igualdade efetiva, nos limites constitucionais.",
+        "D": "a igualdade somente se aplica aos direitos políticos.",
+        "E": "a Administração pode discriminar livremente grupos sociais."
+      },
+      "gabarito": "C",
+      "r": "A igualdade material busca reduzir desigualdades reais e admite medidas diferenciadas justificadas para alcançar igualdade efetiva, respeitando a Constituição."
+    },
+    {
+      "id": "pmba-aut-026",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Igualdade Racial e de Gênero",
+      "p": "A Lei nº 7.716/1989 trata dos crimes resultantes de",
+      "alternativas": {
+        "A": "abuso de autoridade exclusivamente no serviço público.",
+        "B": "preconceito de raça ou de cor, entre outras formas previstas na legislação.",
+        "C": "infrações disciplinares militares sem repercussão penal.",
+        "D": "crimes eleitorais praticados durante campanhas.",
+        "E": "atos de improbidade administrativa."
+      },
+      "gabarito": "B",
+      "r": "A Lei nº 7.716/1989 define crimes resultantes de preconceito de raça ou de cor e teve seu alcance ampliado por alterações legislativas, inclusive quanto a outras formas de discriminação."
+    },
+    {
+      "id": "pmba-aut-027",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Igualdade Racial e de Gênero",
+      "p": "A Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (CEDAW) tem como objetivo central",
+      "alternativas": {
+        "A": "restringir a participação feminina na vida pública.",
+        "B": "eliminar a discriminação contra a mulher e promover a igualdade de direitos.",
+        "C": "substituir integralmente as constituições nacionais.",
+        "D": "disciplinar exclusivamente relações de trabalho privadas.",
+        "E": "estabelecer direitos políticos apenas para mulheres."
+      },
+      "gabarito": "B",
+      "r": "A CEDAW é tratado internacional voltado à eliminação da discriminação contra a mulher e à promoção da igualdade substantiva."
+    },
+    {
+      "id": "pmba-aut-028",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Igualdade Racial e de Gênero",
+      "p": "Uma política pública que reserva vagas a grupos historicamente sub-representados, com critérios legais e finalidade de corrigir desigualdades, é exemplo de",
+      "alternativas": {
+        "A": "ação afirmativa.",
+        "B": "censura prévia.",
+        "C": "privilégio incompatível, em qualquer hipótese, com a igualdade.",
+        "D": "responsabilidade penal objetiva.",
+        "E": "poder disciplinar."
+      },
+      "gabarito": "A",
+      "r": "Ações afirmativas são medidas específicas destinadas a enfrentar desigualdades históricas e ampliar oportunidades de grupos sub-representados, observados os parâmetros constitucionais."
+    },
+    {
+      "id": "pmba-aut-029",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "História",
+      "p": "A transferência da Corte portuguesa para o Brasil, em 1808, teve como consequência importante",
+      "alternativas": {
+        "A": "o fechamento dos portos brasileiros ao comércio internacional.",
+        "B": "a abertura dos portos às nações amigas e a instalação de instituições administrativas no território colonial.",
+        "C": "a imediata proclamação da República.",
+        "D": "a extinção da escravidão em todo o Império português.",
+        "E": "a independência política automática do Brasil."
+      },
+      "gabarito": "B",
+      "r": "A chegada da Corte em 1808 levou à abertura dos portos às nações amigas e à criação ou transferência de órgãos e instituições, alterando a condição política e econômica do Brasil."
+    },
+    {
+      "id": "pmba-aut-030",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "História",
+      "p": "A Independência do Brasil, proclamada em 1822, caracterizou-se, entre outros aspectos, pela",
+      "alternativas": {
+        "A": "implantação imediata de uma república federativa.",
+        "B": "manutenção da monarquia, sob D. Pedro I, e continuidade de estruturas sociais escravistas.",
+        "C": "abolição imediata da escravidão e distribuição de terras.",
+        "D": "separação entre Brasil e Portugal sem conflitos ou disputas políticas.",
+        "E": "adoção do voto universal para toda a população."
+      },
+      "gabarito": "B",
+      "r": "A independência manteve a monarquia e não promoveu ruptura imediata com estruturas sociais, econômicas e escravistas existentes."
+    },
+    {
+      "id": "pmba-aut-031",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "História",
+      "p": "A Conjuração Baiana de 1798 distinguiu-se por",
+      "alternativas": {
+        "A": "defender a restauração do domínio holandês na Bahia.",
+        "B": "reunir exclusivamente grandes proprietários rurais em defesa do absolutismo.",
+        "C": "apresentar propostas republicanas e igualitárias, com participação de setores populares e defesa do fim de privilégios e da escravidão.",
+        "D": "pretender transferir a capital do Brasil para o Rio de Janeiro.",
+        "E": "ser movimento organizado pela Corte portuguesa após 1808."
+      },
+      "gabarito": "C",
+      "r": "A Conjuração Baiana, também chamada Revolta dos Alfaiates, teve caráter popular e ideias republicanas, igualitárias e anticoloniais, incluindo reivindicações abolicionistas."
+    },
+    {
+      "id": "pmba-aut-032",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "História",
+      "p": "A abolição legal da escravidão no Brasil ocorreu por meio da Lei Áurea, assinada em",
+      "alternativas": {
+        "A": "1822.",
+        "B": "1850.",
+        "C": "1871.",
+        "D": "1888.",
+        "E": "1889."
+      },
+      "gabarito": "D",
+      "r": "A Lei nº 3.353, de 13 de maio de 1888, declarou extinta a escravidão no Brasil. A abolição não foi acompanhada de políticas amplas de integração social e econômica dos libertos."
+    },
+    {
+      "id": "pmba-aut-033",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Geografia",
+      "p": "O clima semiárido, predominante em grande parte do interior nordestino, caracteriza-se principalmente por",
+      "alternativas": {
+        "A": "chuvas abundantes e bem distribuídas durante todo o ano.",
+        "B": "baixa irregularidade pluviométrica, elevada umidade e temperaturas sempre baixas.",
+        "C": "precipitações escassas e irregulares, altas taxas de evaporação e períodos de estiagem.",
+        "D": "neve frequente no inverno e verões amenos.",
+        "E": "ausência completa de vegetação natural."
+      },
+      "gabarito": "C",
+      "r": "O semiárido apresenta chuvas escassas e irregulares, elevada evapotranspiração e estiagens recorrentes. A Caatinga é a vegetação característica de grande parte dessa região."
+    },
+    {
+      "id": "pmba-aut-034",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Geografia",
+      "p": "A Baía de Todos-os-Santos, localizada no litoral da Bahia, destaca-se por",
+      "alternativas": {
+        "A": "ser uma área exclusivamente de água doce, sem comunicação com o oceano.",
+        "B": "constituir uma das maiores baías do Brasil e abrigar ilhas e importantes atividades portuárias e econômicas.",
+        "C": "estar situada no extremo oeste do estado, na divisa com Goiás.",
+        "D": "ser formada por rios temporários do semiárido.",
+        "E": "não possuir ocupação urbana em suas margens."
+      },
+      "gabarito": "B",
+      "r": "A Baía de Todos-os-Santos é uma grande reentrância costeira no litoral baiano, com ilhas, municípios costeiros e atividades portuárias, pesqueiras e turísticas."
+    },
+    {
+      "id": "pmba-aut-035",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Geografia",
+      "p": "A transposição do rio São Francisco é um projeto associado principalmente",
+      "alternativas": {
+        "A": "à ampliação da oferta hídrica em áreas do semiárido nordestino.",
+        "B": "à drenagem de áreas alagadas da Amazônia.",
+        "C": "à criação de uma hidrovia entre o Sul e o Sudeste.",
+        "D": "à transferência de água do rio Paraná para o Nordeste.",
+        "E": "à eliminação de todos os efeitos das secas na região."
+      },
+      "gabarito": "A",
+      "r": "O Projeto de Integração do Rio São Francisco busca ampliar a segurança hídrica em áreas do semiárido, mas não elimina integralmente os efeitos das secas nem substitui a gestão dos recursos hídricos."
+    },
+    {
+      "id": "pmba-aut-036",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Geografia",
+      "p": "A urbanização brasileira, intensificada sobretudo a partir da segunda metade do século XX, esteve relacionada, entre outros fatores,",
+      "alternativas": {
+        "A": "à redução da industrialização e ao retorno generalizado da população ao campo.",
+        "B": "à industrialização, à concentração de serviços nas cidades e ao êxodo rural.",
+        "C": "à proibição legal da migração interna.",
+        "D": "à distribuição homogênea de empregos por todo o território.",
+        "E": "à extinção das atividades agropecuárias."
+      },
+      "gabarito": "B",
+      "r": "A industrialização e a concentração de oportunidades nas cidades, combinadas a mudanças no campo, impulsionaram o êxodo rural e a urbanização acelerada."
+    },
+    {
+      "id": "pmba-aut-037",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Legislação PM-BA",
+      "p": "No âmbito da Constituição Federal, as polícias militares e os corpos de bombeiros militares são instituições organizadas com base na",
+      "alternativas": {
+        "A": "hierarquia e disciplina.",
+        "B": "autonomia sindical e mandato eletivo.",
+        "C": "subordinação ao Poder Judiciário.",
+        "D": "independência em relação aos governadores.",
+        "E": "livre associação partidária."
+      },
+      "gabarito": "A",
+      "r": "O art. 42 da Constituição Federal define os membros das Polícias Militares e dos Corpos de Bombeiros Militares como militares dos Estados, organizados com base na hierarquia e disciplina."
+    },
+    {
+      "id": "pmba-aut-038",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Legislação PM-BA",
+      "p": "A Lei estadual baiana nº 7.990/2001 institui",
+      "alternativas": {
+        "A": "o Código de Trânsito Brasileiro.",
+        "B": "o Estatuto dos Policiais Militares do Estado da Bahia.",
+        "C": "a Lei Orgânica da Polícia Federal.",
+        "D": "o Estatuto dos Servidores Civis da União.",
+        "E": "o Código Penal Militar."
+      },
+      "gabarito": "B",
+      "r": "A Lei estadual nº 7.990/2001 dispõe sobre o Estatuto dos Policiais Militares do Estado da Bahia. Para questões sobre artigos específicos, consulte sempre a redação atualizada da lei."
+    },
+    {
+      "id": "pmba-aut-039",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Legislação PM-BA",
+      "p": "A hierarquia militar, em termos gerais, corresponde",
+      "alternativas": {
+        "A": "à ausência de níveis de autoridade entre os integrantes da corporação.",
+        "B": "à ordenação da autoridade em níveis diferentes, segundo postos e graduações, nos termos legais.",
+        "C": "à liberdade de cada militar para escolher seu superior imediato.",
+        "D": "à substituição da disciplina por decisões individuais.",
+        "E": "à igualdade de atribuições entre todos os graus hierárquicos."
+      },
+      "gabarito": "B",
+      "r": "Hierarquia é a ordenação da autoridade em níveis distintos, observadas as normas legais e regulamentares. Não se confunde com disciplina, embora ambos sejam pilares da organização militar."
+    },
+    {
+      "id": "pmba-aut-040",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Legislação PM-BA",
+      "p": "No contexto da ética e dos deveres funcionais do policial militar, a atuação profissional deve observar, entre outros parâmetros,",
+      "alternativas": {
+        "A": "a prevalência de interesses particulares sobre o interesse público.",
+        "B": "o cumprimento de ordens manifestamente ilegais, sem possibilidade de questionamento.",
+        "C": "a legalidade, a responsabilidade funcional e o respeito aos direitos fundamentais.",
+        "D": "a utilização da força como primeira resposta em qualquer ocorrência.",
+        "E": "a divulgação irrestrita de informações sigilosas."
+      },
+      "gabarito": "C",
+      "r": "A atuação policial deve respeitar a Constituição, as leis, os direitos fundamentais e os deveres funcionais. A obediência hierárquica não legitima ordem manifestamente ilegal."
+    },
+    {
+      "id": "pmba-aut-041",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Português",
+      "p": "Assinale a alternativa em que a substituição do termo destacado mantém o sentido da frase: “A medida foi adotada **a fim de** reduzir os riscos da operação.”",
+      "alternativas": {
+        "A": "apesar de",
+        "B": "com o propósito de",
+        "C": "em consequência de",
+        "D": "desde que",
+        "E": "por causa de"
+      },
+      "gabarito": "B",
+      "r": "“A fim de” indica finalidade e pode ser substituído por “com o propósito de”, sem alteração essencial do sentido."
+    },
+    {
+      "id": "pmba-aut-042",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Português",
+      "p": "A frase redigida de acordo com a norma-padrão de regência verbal é:",
+      "alternativas": {
+        "A": "Os candidatos aspiravam o cargo público.",
+        "B": "O comandante informou os agentes de que a escala mudou.",
+        "C": "A equipe obedeceu às orientações do supervisor.",
+        "D": "O servidor preferia mais o plantão noturno do que o diurno.",
+        "E": "O policial visou ao documento para comprovar a identidade."
+      },
+      "gabarito": "C",
+      "r": "No sentido de acatar, “obedecer” é transitivo indireto e rege a preposição “a”: obedecer às orientações. “Aspirar”, no sentido de desejar, também rege “a”; “preferir” não admite “mais... do que”."
+    },
+    {
+      "id": "pmba-aut-043",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Português",
+      "p": "Em “A equipe concluiu o relatório, portanto encaminhou-o à chefia”, o conectivo “portanto” estabelece relação de",
+      "alternativas": {
+        "A": "oposição.",
+        "B": "explicação.",
+        "C": "conclusão.",
+        "D": "condição.",
+        "E": "concessão."
+      },
+      "gabarito": "C",
+      "r": "“Portanto” é conjunção coordenativa conclusiva: introduz uma conclusão ou consequência lógica em relação ao que foi afirmado anteriormente."
+    },
+    {
+      "id": "pmba-aut-044",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Português",
+      "p": "Assinale a alternativa em que a pontuação está correta.",
+      "alternativas": {
+        "A": "Os agentes, após a reunião iniciaram a fiscalização.",
+        "B": "Os agentes após a reunião, iniciaram a fiscalização.",
+        "C": "Os agentes, após a reunião, iniciaram a fiscalização.",
+        "D": "Os agentes após, a reunião iniciaram a fiscalização.",
+        "E": "Os agentes após a reunião iniciaram, a fiscalização."
+      },
+      "gabarito": "C",
+      "r": "A expressão adverbial intercalada “após a reunião” está corretamente isolada por vírgulas. A pontuação evidencia seu deslocamento na oração."
+    },
+    {
+      "id": "pmba-aut-045",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Matemática",
+      "p": "Um produto utilizado em uma unidade custava R$ 240,00. Após um desconto de 15%, recebeu aumento de 10% sobre o preço já descontado. O preço final passou a ser",
+      "alternativas": {
+        "A": "R$ 220,40.",
+        "B": "R$ 224,40.",
+        "C": "R$ 226,80.",
+        "D": "R$ 228,00.",
+        "E": "R$ 230,40."
+      },
+      "gabarito": "B",
+      "r": "Desconto: 240 × 0,85 = 204. Aumento de 10% sobre 204: 204 × 1,10 = R$ 224,40."
+    },
+    {
+      "id": "pmba-aut-046",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Matemática",
+      "p": "Em uma escala, a razão entre o número de agentes do turno diurno e do noturno é 5:3. Se a equipe possui 64 agentes, quantos trabalham no turno noturno?",
+      "alternativas": {
+        "A": "18",
+        "B": "21",
+        "C": "24",
+        "D": "30",
+        "E": "40"
+      },
+      "gabarito": "C",
+      "r": "A razão totaliza 5 + 3 = 8 partes. Cada parte vale 64 ÷ 8 = 8. O turno noturno corresponde a 3 partes: 3 × 8 = 24 agentes."
+    },
+    {
+      "id": "pmba-aut-047",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Matemática",
+      "p": "Uma viatura percorreu 180 km em 2 horas e 15 minutos. Sua velocidade média nesse percurso foi de",
+      "alternativas": {
+        "A": "70 km/h.",
+        "B": "75 km/h.",
+        "C": "80 km/h.",
+        "D": "85 km/h.",
+        "E": "90 km/h."
+      },
+      "gabarito": "C",
+      "r": "2 horas e 15 minutos equivalem a 2,25 horas. Velocidade média = distância ÷ tempo = 180 ÷ 2,25 = 80 km/h."
+    },
+    {
+      "id": "pmba-aut-048",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Matemática",
+      "p": "Considere a sequência 4, 9, 19, 39, 79, ... . Mantido o padrão, o próximo termo é",
+      "alternativas": {
+        "A": "119.",
+        "B": "139.",
+        "C": "149.",
+        "D": "159.",
+        "E": "169."
+      },
+      "gabarito": "D",
+      "r": "Cada termo é obtido multiplicando o anterior por 2 e somando 1: 4×2+1=9; 9×2+1=19; ...; 79×2+1=159."
+    },
+    {
+      "id": "pmba-aut-049",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Informática",
+      "p": "Em segurança da informação, o princípio da disponibilidade está relacionado à garantia de que",
+      "alternativas": {
+        "A": "os dados sejam acessados apenas por pessoas autorizadas.",
+        "B": "a informação permaneça correta e não seja alterada indevidamente.",
+        "C": "os sistemas e dados estejam acessíveis quando necessários aos usuários autorizados.",
+        "D": "toda informação seja divulgada publicamente.",
+        "E": "as senhas sejam compartilhadas entre os integrantes da equipe."
+      },
+      "gabarito": "C",
+      "r": "A tríade clássica da segurança da informação inclui confidencialidade, integridade e disponibilidade. Disponibilidade significa acesso oportuno por usuários autorizados."
+    },
+    {
+      "id": "pmba-aut-050",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Informática",
+      "p": "Uma cópia de segurança (backup) é especialmente útil para",
+      "alternativas": {
+        "A": "aumentar automaticamente a velocidade da internet.",
+        "B": "recuperar dados em caso de perda, falha ou incidente.",
+        "C": "impedir fisicamente o roubo do computador.",
+        "D": "substituir todos os mecanismos de autenticação.",
+        "E": "eliminar a necessidade de atualização dos programas."
+      },
+      "gabarito": "B",
+      "r": "Backup é uma cópia dos dados que permite recuperação após exclusão acidental, falha, dano ou ataque. Deve ser planejado e testado periodicamente."
+    },
+    {
+      "id": "pmba-aut-051",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Informática",
+      "p": "No contexto da navegação na internet, o protocolo HTTPS indica que",
+      "alternativas": {
+        "A": "o site é necessariamente verdadeiro e livre de golpes.",
+        "B": "a comunicação entre navegador e servidor utiliza proteção criptográfica, sem garantir por si só a legitimidade do site.",
+        "C": "o usuário está protegido contra qualquer tipo de malware.",
+        "D": "o conteúdo acessado não pode ser registrado pelo provedor.",
+        "E": "a conexão não utiliza certificados digitais."
+      },
+      "gabarito": "B",
+      "r": "HTTPS utiliza TLS para proteger a comunicação e autenticar o servidor por certificado. O cadeado não garante que o site seja honesto ou que seu conteúdo seja seguro."
+    },
+    {
+      "id": "pmba-aut-052",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Informática",
+      "p": "Em um sistema operacional, a função principal de um gerenciador de arquivos é",
+      "alternativas": {
+        "A": "controlar exclusivamente a temperatura do processador.",
+        "B": "organizar, localizar, copiar, mover e excluir arquivos e pastas.",
+        "C": "substituir a memória RAM por armazenamento em nuvem.",
+        "D": "impedir a instalação de qualquer aplicativo.",
+        "E": "criptografar obrigatoriamente todos os documentos."
+      },
+      "gabarito": "B",
+      "r": "Gerenciadores de arquivos permitem operações de organização e manipulação de arquivos e diretórios, como criar pastas, copiar, mover, renomear e excluir."
+    },
+    {
+      "id": "pmba-aut-053",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Penal",
+      "p": "Segundo o Código Penal, salvo disposição em contrário, a tentativa é punida com a pena correspondente ao crime consumado, diminuída de",
+      "alternativas": {
+        "A": "um sexto a um terço.",
+        "B": "um a dois terços.",
+        "C": "um terço a dois terços.",
+        "D": "metade fixa.",
+        "E": "dois terços a três quartos."
+      },
+      "gabarito": "B",
+      "r": "O art. 14, parágrafo único, do Código Penal prevê a redução de um a dois terços, salvo disposição em contrário."
+    },
+    {
+      "id": "pmba-aut-054",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Penal",
+      "p": "O erro sobre elemento constitutivo do tipo legal de crime, nos termos do Código Penal,",
+      "alternativas": {
+        "A": "sempre exclui a ilicitude, ainda que evitável.",
+        "B": "exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.",
+        "C": "não produz qualquer consequência penal.",
+        "D": "transforma automaticamente o fato em contravenção.",
+        "E": "exclui a culpabilidade em todos os casos."
+      },
+      "gabarito": "B",
+      "r": "O art. 20 do Código Penal dispõe que o erro sobre elemento constitutivo do tipo exclui o dolo, mas permite a punição por crime culposo, se previsto em lei."
+    },
+    {
+      "id": "pmba-aut-055",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Penal",
+      "p": "Aquele que, por imprudência, negligência ou imperícia, dá causa ao resultado descrito em lei como crime pratica, em regra, crime",
+      "alternativas": {
+        "A": "doloso direto.",
+        "B": "preterdoloso necessariamente.",
+        "C": "culposo, quando houver previsão legal.",
+        "D": "impossível.",
+        "E": "putativo."
+      },
+      "gabarito": "C",
+      "r": "O art. 18, II, do Código Penal define crime culposo quando o agente dá causa ao resultado por imprudência, negligência ou imperícia. A modalidade culposa depende de previsão legal."
+    },
+    {
+      "id": "pmba-aut-056",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Penal",
+      "p": "A conduta de exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida caracteriza, em tese,",
+      "alternativas": {
+        "A": "concussão.",
+        "B": "peculato culposo.",
+        "C": "prevaricação.",
+        "D": "condescendência criminosa.",
+        "E": "abandono de função."
+      },
+      "gabarito": "A",
+      "r": "O art. 316 do Código Penal tipifica a concussão: exigir vantagem indevida em razão da função pública. Diferencia-se da corrupção passiva, que envolve solicitar ou receber, ou aceitar promessa."
+    },
+    {
+      "id": "pmba-aut-057",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Constitucional",
+      "p": "Constitui direito fundamental expressamente previsto no art. 5º da Constituição Federal:",
+      "alternativas": {
+        "A": "a censura prévia de manifestações artísticas por conveniência administrativa.",
+        "B": "a manifestação do pensamento, sendo vedado o anonimato.",
+        "C": "a prisão civil por qualquer dívida contratual.",
+        "D": "a perda automática da nacionalidade por crítica ao governo.",
+        "E": "a inviolabilidade absoluta da propriedade, sem possibilidade de desapropriação."
+      },
+      "gabarito": "B",
+      "r": "O art. 5º, IV, assegura a livre manifestação do pensamento, vedado o anonimato. Os demais itens contrariam garantias constitucionais."
+    },
+    {
+      "id": "pmba-aut-058",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Constitucional",
+      "p": "De acordo com a Constituição Federal, a prática do racismo constitui crime",
+      "alternativas": {
+        "A": "afiançável e sujeito à prescrição em cinco anos.",
+        "B": "inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei.",
+        "C": "de menor potencial ofensivo em qualquer hipótese.",
+        "D": "que depende de representação da vítima para ser processado.",
+        "E": "punível exclusivamente com multa."
+      },
+      "gabarito": "B",
+      "r": "O art. 5º, XLII, determina que a prática do racismo constitui crime inafiançável e imprescritível, sujeito à pena de reclusão, nos termos da lei."
+    },
+    {
+      "id": "pmba-aut-059",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Constitucional",
+      "p": "A Constituição Federal estabelece que é livre a associação para fins lícitos, vedada a de caráter",
+      "alternativas": {
+        "A": "cultural.",
+        "B": "esportivo.",
+        "C": "paramilitar.",
+        "D": "educacional.",
+        "E": "beneficente."
+      },
+      "gabarito": "C",
+      "r": "O art. 5º, XVII, assegura a liberdade de associação para fins lícitos, vedada a de caráter paramilitar."
+    },
+    {
+      "id": "pmba-aut-060",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Constitucional",
+      "p": "Segundo a Constituição Federal, a prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente",
+      "alternativas": {
+        "A": "apenas ao Ministério Público.",
+        "B": "ao juiz competente e à família do preso ou à pessoa por ele indicada.",
+        "C": "exclusivamente ao superior hierárquico do agente que efetuou a prisão.",
+        "D": "somente após o encerramento do inquérito policial.",
+        "E": "ao Poder Legislativo municipal."
+      },
+      "gabarito": "B",
+      "r": "O art. 5º, LXII, determina a comunicação imediata da prisão e do local onde a pessoa se encontra ao juiz competente e à família do preso ou à pessoa por ele indicada."
+    },
+    {
+      "id": "pmba-aut-061",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Administrativo",
+      "p": "O princípio da impessoalidade na Administração Pública exige que",
+      "alternativas": {
+        "A": "os atos administrativos sejam praticados para promoção pessoal da autoridade.",
+        "B": "a atuação administrativa busque a finalidade pública, sem favorecimentos ou perseguições pessoais.",
+        "C": "o agente público atue sem observar a lei quando houver urgência.",
+        "D": "a publicidade seja sempre dispensada.",
+        "E": "a Administração trate situações desiguais de forma arbitrariamente idêntica."
+      },
+      "gabarito": "B",
+      "r": "A impessoalidade veda favorecimentos e perseguições e exige atuação voltada à finalidade pública. Também impede a promoção pessoal de autoridades por meio de publicidade institucional."
+    },
+    {
+      "id": "pmba-aut-062",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Administrativo",
+      "p": "A revogação de um ato administrativo ocorre quando a Administração",
+      "alternativas": {
+        "A": "reconhece ilegalidade originária e retira o ato do ordenamento.",
+        "B": "considera o ato válido, mas deixa de considerá-lo conveniente ou oportuno, respeitados os limites legais.",
+        "C": "é obrigada a cumprir decisão judicial que anulou o ato.",
+        "D": "constata que o agente era absolutamente incompetente em qualquer hipótese.",
+        "E": "corrige erro material sem alterar o conteúdo do ato."
+      },
+      "gabarito": "B",
+      "r": "A revogação incide sobre ato válido, por razões de conveniência e oportunidade, com efeitos em regra prospectivos. A anulação decorre de ilegalidade."
+    },
+    {
+      "id": "pmba-aut-063",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Administrativo",
+      "p": "A presunção de legitimidade dos atos administrativos significa que",
+      "alternativas": {
+        "A": "todo ato administrativo é imune a controle judicial.",
+        "B": "o ato é considerado conforme o direito até prova em contrário, admitindo contestação.",
+        "C": "a Administração nunca precisa motivar seus atos.",
+        "D": "o ato ilegal se torna válido pelo decurso de qualquer prazo.",
+        "E": "o particular deve cumprir até mesmo ordem manifestamente criminosa."
+      },
+      "gabarito": "B",
+      "r": "A presunção de legitimidade é relativa (juris tantum), podendo ser afastada por prova em contrário e sujeita a controle administrativo e judicial."
+    },
+    {
+      "id": "pmba-aut-064",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Administrativo",
+      "p": "O poder disciplinar da Administração Pública consiste na prerrogativa de",
+      "alternativas": {
+        "A": "aplicar sanções a servidores e demais pessoas sujeitas à disciplina administrativa, observados o devido processo e a lei.",
+        "B": "editar leis em sentido formal sem participação do Legislativo.",
+        "C": "julgar crimes comuns com força de coisa julgada judicial.",
+        "D": "restringir direitos de qualquer cidadão sem fundamento legal.",
+        "E": "substituir o controle judicial dos atos administrativos."
+      },
+      "gabarito": "A",
+      "r": "O poder disciplinar permite apurar infrações e aplicar sanções administrativas a servidores e a particulares sujeitos a vínculo especial com a Administração, respeitando a legalidade, o contraditório e a ampla defesa."
+    },
+    {
+      "id": "pmba-aut-065",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Igualdade Racial e de Gênero",
+      "p": "A discriminação indireta ocorre quando",
+      "alternativas": {
+        "A": "há necessariamente uma declaração expressa de intenção discriminatória.",
+        "B": "uma regra aparentemente neutra produz desvantagem desproporcional a determinado grupo, sem justificativa legítima adequada.",
+        "C": "uma pessoa recebe tratamento mais favorável em razão de critério objetivo e constitucionalmente legítimo.",
+        "D": "a distinção decorre exclusivamente de decisão judicial.",
+        "E": "não existe qualquer impacto diferenciado entre grupos."
+      },
+      "gabarito": "B",
+      "r": "A discriminação indireta pode resultar de práticas ou critérios aparentemente neutros que geram efeitos desproporcionais sobre grupo protegido, ainda que não haja intenção discriminatória explícita."
+    },
+    {
+      "id": "pmba-aut-066",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Igualdade Racial e de Gênero",
+      "p": "A Lei Maria da Penha (Lei nº 11.340/2006) prevê mecanismos para coibir e prevenir a violência doméstica e familiar contra a mulher. Entre esses mecanismos estão",
+      "alternativas": {
+        "A": "medidas protetivas de urgência.",
+        "B": "a substituição automática de toda pena por multa.",
+        "C": "a exigência de conciliação obrigatória antes de qualquer proteção.",
+        "D": "a exclusão da atuação policial nos casos domésticos.",
+        "E": "a autorização para divulgação pública irrestrita dos dados da vítima."
+      },
+      "gabarito": "A",
+      "r": "A Lei nº 11.340/2006 prevê medidas protetivas de urgência, que podem ser aplicadas para proteger a mulher em situação de violência doméstica e familiar."
+    },
+    {
+      "id": "pmba-aut-067",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Igualdade Racial e de Gênero",
+      "p": "A Convenção Interamericana para Prevenir, Punir e Erradicar a Violência contra a Mulher é conhecida como Convenção de",
+      "alternativas": {
+        "A": "Genebra.",
+        "B": "Belém do Pará.",
+        "C": "Viena.",
+        "D": "Roma.",
+        "E": "Haia."
+      },
+      "gabarito": "B",
+      "r": "A Convenção de Belém do Pará, de 1994, é instrumento interamericano voltado à prevenção, punição e erradicação da violência contra a mulher."
+    },
+    {
+      "id": "pmba-aut-068",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Igualdade Racial e de Gênero",
+      "p": "A promoção da igualdade racial no serviço público deve orientar-se, entre outros aspectos, pela",
+      "alternativas": {
+        "A": "reprodução de estereótipos na abordagem de cidadãos.",
+        "B": "adoção de critérios discriminatórios sem fundamento legal.",
+        "C": "prestação de atendimento respeitoso, sem discriminação racial e com observância dos direitos fundamentais.",
+        "D": "restrição de acesso a serviços públicos conforme a origem étnica.",
+        "E": "presunção de suspeição baseada exclusivamente na cor da pele."
+      },
+      "gabarito": "C",
+      "r": "A atuação estatal deve respeitar a dignidade, a igualdade e a não discriminação, vedando abordagens e decisões baseadas em estereótipos raciais."
+    },
+    {
+      "id": "pmba-aut-069",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "História",
+      "p": "O sistema de capitanias hereditárias, implantado pela Coroa portuguesa no século XVI, tinha como um de seus objetivos",
+      "alternativas": {
+        "A": "transferir a administração colonial a particulares, estimulando ocupação e exploração do território.",
+        "B": "garantir independência política imediata às capitanias.",
+        "C": "abolir o trabalho compulsório indígena e africano.",
+        "D": "criar uma federação republicana na América portuguesa.",
+        "E": "impedir qualquer atividade econômica fora do litoral."
+      },
+      "gabarito": "A",
+      "r": "As capitanias hereditárias foram grandes parcelas de terra entregues a donatários, com o objetivo de promover ocupação, defesa e exploração econômica, transferindo parte dos custos à iniciativa privada."
+    },
+    {
+      "id": "pmba-aut-070",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "História",
+      "p": "A economia açucareira colonial, especialmente no Nordeste, caracterizou-se predominantemente por",
+      "alternativas": {
+        "A": "pequena propriedade, policultura e trabalho assalariado livre.",
+        "B": "latifúndio, monocultura voltada à exportação e utilização de trabalho escravizado.",
+        "C": "industrialização urbana e mercado interno como único destino.",
+        "D": "produção exclusivamente voltada ao abastecimento das minas de ouro.",
+        "E": "ausência de participação do capital mercantil europeu."
+      },
+      "gabarito": "B",
+      "r": "O sistema de plantation articulava grandes propriedades, monocultura, produção para exportação e trabalho escravizado, com forte conexão ao comércio atlântico."
+    },
+    {
+      "id": "pmba-aut-071",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "História",
+      "p": "O movimento conhecido como Inconfidência Mineira, ocorrido no final do século XVIII, esteve relacionado, entre outros fatores,",
+      "alternativas": {
+        "A": "à reação de setores da elite colonial à política fiscal portuguesa, especialmente à ameaça da derrama.",
+        "B": "à defesa da manutenção do monopólio comercial português sem qualquer contestação.",
+        "C": "à luta pela restauração do domínio espanhol em Minas Gerais.",
+        "D": "à abolição imediata e consensual da escravidão por todos os participantes.",
+        "E": "à proclamação da República em 1500."
+      },
+      "gabarito": "A",
+      "r": "A Inconfidência Mineira foi influenciada por ideias iluministas e pelo descontentamento de setores da elite com a tributação e a política colonial portuguesa, incluindo a ameaça de cobrança da derrama."
+    },
+    {
+      "id": "pmba-aut-072",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "História",
+      "p": "A Proclamação da República no Brasil, em 15 de novembro de 1889, resultou",
+      "alternativas": {
+        "A": "da deposição da monarquia e da instalação de um governo republicano provisório.",
+        "B": "da coroação de D. Pedro III.",
+        "C": "da aprovação imediata do voto universal feminino.",
+        "D": "da restauração do pacto colonial português.",
+        "E": "da abolição da escravidão, que ocorreu apenas naquele dia."
+      },
+      "gabarito": "A",
+      "r": "Em 15 de novembro de 1889, um movimento político-militar liderado por setores do Exército depôs D. Pedro II e instaurou a República, com governo provisório chefiado por Deodoro da Fonseca."
+    },
+    {
+      "id": "pmba-aut-073",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Geografia",
+      "p": "A Caatinga é um bioma exclusivamente brasileiro, caracterizado por",
+      "alternativas": {
+        "A": "florestas densas e úmidas durante todo o ano.",
+        "B": "vegetação adaptada à irregularidade das chuvas e a períodos de seca.",
+        "C": "predomínio de coníferas e temperaturas negativas.",
+        "D": "campos alagados permanentemente.",
+        "E": "vegetação homogênea sem espécies xerófitas."
+      },
+      "gabarito": "B",
+      "r": "A Caatinga apresenta espécies adaptadas ao clima semiárido, como plantas xerófitas, caducifólias e mecanismos de armazenamento de água."
+    },
+    {
+      "id": "pmba-aut-074",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Geografia",
+      "p": "A Chapada Diamantina, importante unidade de relevo e área turística da Bahia, localiza-se predominantemente",
+      "alternativas": {
+        "A": "no litoral norte, junto à divisa com Sergipe.",
+        "B": "na porção central do estado.",
+        "C": "no extremo sul, junto à divisa com o Espírito Santo.",
+        "D": "na faixa costeira da Baía de Todos-os-Santos.",
+        "E": "no oeste, na fronteira com Tocantins."
+      },
+      "gabarito": "B",
+      "r": "A Chapada Diamantina situa-se na região central da Bahia e reúne serras, planaltos, vales, cachoeiras e áreas de conservação."
+    },
+    {
+      "id": "pmba-aut-075",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Geografia",
+      "p": "A escala cartográfica 1:100.000 significa que",
+      "alternativas": {
+        "A": "1 cm no mapa corresponde a 100.000 km no terreno.",
+        "B": "1 cm no mapa corresponde a 100.000 cm no terreno, isto é, 1 km.",
+        "C": "100.000 cm no mapa correspondem a 1 cm no terreno.",
+        "D": "1 km no mapa corresponde a 100.000 cm no terreno.",
+        "E": "1 cm no mapa corresponde a 100 m no terreno."
+      },
+      "gabarito": "B",
+      "r": "Na escala 1:100.000, uma unidade no mapa equivale a 100.000 unidades no terreno. Assim, 1 cm equivale a 100.000 cm, ou 1.000 m = 1 km."
+    },
+    {
+      "id": "pmba-aut-076",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Geografia",
+      "p": "O crescimento urbano sem planejamento pode contribuir para",
+      "alternativas": {
+        "A": "redução automática das desigualdades socioespaciais.",
+        "B": "eliminação dos riscos de deslizamento e inundação.",
+        "C": "ocupação de áreas ambientalmente frágeis, déficit de infraestrutura e aumento da vulnerabilidade socioambiental.",
+        "D": "distribuição igualitária de equipamentos públicos.",
+        "E": "desaparecimento dos problemas de mobilidade."
+      },
+      "gabarito": "C",
+      "r": "A urbanização desordenada pode ampliar ocupações em áreas de risco, impermeabilização do solo, déficit de saneamento e desigualdades no acesso a serviços."
+    },
+    {
+      "id": "pmba-aut-077",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Legislação PM-BA",
+      "p": "De acordo com a Constituição Federal, os membros das Polícias Militares e dos Corpos de Bombeiros Militares dos Estados são denominados",
+      "alternativas": {
+        "A": "servidores civis especiais.",
+        "B": "militares dos Estados, do Distrito Federal e dos Territórios.",
+        "C": "integrantes das Forças Armadas em serviço estadual.",
+        "D": "agentes políticos municipais.",
+        "E": "membros do Poder Judiciário."
+      },
+      "gabarito": "B",
+      "r": "O art. 42 da Constituição Federal estabelece que os membros das Polícias Militares e dos Corpos de Bombeiros Militares são militares dos Estados, do Distrito Federal e dos Territórios."
+    },
+    {
+      "id": "pmba-aut-078",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Legislação PM-BA",
+      "p": "A disciplina militar, em sentido institucional, está relacionada",
+      "alternativas": {
+        "A": "à observância rigorosa e ao cumprimento das leis, regulamentos, normas e disposições que fundamentam o organismo militar.",
+        "B": "à possibilidade de cada integrante escolher quais ordens cumprir, independentemente de sua legalidade.",
+        "C": "à ausência de responsabilização por atos praticados em serviço.",
+        "D": "à substituição da hierarquia por decisões exclusivamente individuais.",
+        "E": "à autorização para descumprir normas por conveniência pessoal."
+      },
+      "gabarito": "A",
+      "r": "A disciplina militar envolve a observância das normas e dos deveres institucionais. Deve ser compreendida em conjunto com a legalidade e os direitos fundamentais."
+    },
+    {
+      "id": "pmba-aut-079",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Legislação PM-BA",
+      "p": "A atuação da Polícia Militar na preservação da ordem pública deve ocorrer",
+      "alternativas": {
+        "A": "sem sujeição à Constituição ou às leis.",
+        "B": "com emprego irrestrito da força sempre que houver resistência verbal.",
+        "C": "dentro das competências constitucionais e legais, respeitando direitos e garantias fundamentais.",
+        "D": "exclusivamente após autorização judicial individual para cada patrulhamento.",
+        "E": "com finalidade de substituir as funções do Poder Judiciário."
+      },
+      "gabarito": "C",
+      "r": "A preservação da ordem pública é atribuição constitucional da Polícia Militar, exercida nos limites legais e com respeito aos direitos fundamentais e aos princípios que regem a Administração Pública."
+    },
+    {
+      "id": "pmba-aut-080",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral — estilo FCC",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Legislação PM-BA",
+      "p": "Em relação ao uso da força na atividade policial, é correto afirmar que",
+      "alternativas": {
+        "A": "deve ser utilizado sempre o nível máximo de força disponível.",
+        "B": "a força pode ser aplicada como punição por desobediência passada.",
+        "C": "deve observar legalidade, necessidade, proporcionalidade e responsabilização.",
+        "D": "não exige avaliação das circunstâncias concretas.",
+        "E": "é incompatível com qualquer forma de controle posterior."
+      },
+      "gabarito": "C",
+      "r": "O uso da força deve ser legal, necessário e proporcional à situação concreta, com prestação de contas e observância das normas nacionais e internacionais aplicáveis."
+    }
+  ]
+}
