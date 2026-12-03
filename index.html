@@ -498,6 +498,33 @@ input:focus,select:focus{
 </main>
 
 <script>
+  const URL_BANCO_ONLINE =
+  "https://raw.githubusercontent.com/amandalett883-blip/pmba/main/questoes-policiais.json";
+
+let BANCO_ONLINE = [];
+
+async function carregarBancoOnline(){
+  try {
+    const resposta = await fetch(URL_BANCO_ONLINE + "?t=" + Date.now());
+
+    if(!resposta.ok){
+      throw new Error("Erro ao acessar o banco online.");
+    }
+
+    const dadosOnline = await resposta.json();
+
+    BANCO_ONLINE = Array.isArray(dadosOnline)
+      ? dadosOnline
+      : (dadosOnline.questoes || []);
+
+    console.log("Banco online carregado:", BANCO_ONLINE.length);
+
+    return BANCO_ONLINE;
+  } catch(erro) {
+    console.error("Falha ao carregar banco online:", erro);
+    return [];
+  }
+}
 const BANCO = [
 // PORTUGUÊS
 {m:"Português",p:"Em 'Ele correu rapidamente', a palavra 'rapidamente' é um advérbio de modo.",c:true,r:"Certo. Advérbios são invariáveis e modificam o verbo indicando circunstância (neste caso, de modo)."},
