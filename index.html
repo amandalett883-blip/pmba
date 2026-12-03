@@ -774,6 +774,7 @@ function telaRevisao(){
   el.innerHTML = '<div class="caixa"><h2>Revisão de erros</h2><p class="subtexto">Você tem <b>' + erradas.length + '</b> questão(ões) pendente(s) de revisão. Elas saem da fila assim que você acerta.</p>' + (erradas.length ? '<button class="btn" onclick="iniciar([' + erradas.join(',') + '])">Revisar agora</button>' : '') + '</div><div id="area-cartao"></div>';
 }
 
+
 function desenharCartao(){
   const area = document.getElementById("area-cartao");
   if(!area) return;
@@ -783,6 +784,54 @@ function desenharCartao(){
     area.innerHTML = '<div class="caixa"><h2>Bateria concluída! 🎯</h2><p class="subtexto">Você concluiu este conjunto com <b>' + sessaoAcertos + '</b> acerto(s) em <b>' + sessaoFeitas + '</b> questão(ões) (<b>' + pctSessao + '%</b>). Confira o desempenho geral na aba Progresso.</p><button class="btn claro" onclick="mostrar(\'painel\')">Ver progresso</button></div>';
     return;
   }
+
+  const q = BANCO[fila[pos]];
+  const multipla = q.tipo === "multipla";
+
+  const gabaritoTexto = multipla ? q.gabarito : (q.c ? "CERTO" : "ERRADO");
+  const escolhaTexto = multipla
+    ? escolhaAtual
+    : (escolhaAtual === true ? "CERTO" : (escolhaAtual === false ? "ERRADO" : ""));
+
+  const pctTrilha = Math.round(((pos + (respondido ? 1 : 0)) * 100) / fila.length);
+  const resumoBateria = sessaoFeitas ? ' • Bateria: ' + sessaoAcertos + '/' + sessaoFeitas : '';
+
+  let h = '<div class="caixa">';
+  h += '<div class="meta-topo"><span class="tag">' + q.m + '</span><span class="contador">Questão ' + (pos+1) + ' de ' + fila.length + resumoBateria + '</span></div>';
+  h += '<div class="trilha-progresso"><div style="width:' + pctTrilha + '%"></div></div>';
+  h += '<div class="cartao">' + q.p + '</div>';
+
+  if(multipla){
+    h += '<div class="alternativas">';
+    Object.entries(q.alternativas).forEach(([letra, texto]) => {
+      h += '<button class="btn claro" style="display:block;width:100%;text-align:left;margin:8px 0" ' +
+        (respondido ? 'disabled' : '') +
+        ' onclick="julgar(\'' + letra + '\')"><b>' + letra + ')</b> ' + texto + '</button>';
+    });
+    h += '</div>';
+  } else if(!respondido){
+    h += '<div class="acoes-julgamento">';
+    h += '<button class="btn verde" onclick="julgar(true)">Certo</button>';
+    h += '<button class="btn verm" onclick="julgar(false)">Errado</button>';
+    h += '</div>';
+    h += '<div class="atalho-dica">Atalhos: <b>1</b> ou <b>C</b> para Certo • <b>2</b> ou <b>E</b> para Errado</div>';
+  }
+
+  if(respondido){
+    if(acertouAtual){
+      h += '<div class="feedback ok"><b>Você acertou! Gabarito: ' + gabaritoTexto + '.</b>';
+    } else {
+      h += '<div class="feedback err"><b>Você errou! Você marcou ' + escolhaTexto + ', mas o gabarito é ' + gabaritoTexto + '.</b>';
+    }
+    h += '<div class="explicacao">' + q.r + '</div>';
+    h += '<div class="aviso-salvo">✓ Salvo no perfil de ' + usuario + '</div></div>';
+    h += '<p style="margin:14px 0 0"><button class="btn" onclick="proxima()">Próxima questão</button> <span class="atalho-dica" style="margin-left:6px">ou pressione <b>Enter</b> / <b>Espaço</b></span></p>';
+  }
+
+  h += '</div>';
+  area.innerHTML = h;
+}
+
 
   const q = BANCO[fila[pos]];
   const gabaritoTexto = q.c ? "CERTA" : "ERRADA";
