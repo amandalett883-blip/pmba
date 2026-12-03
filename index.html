@@ -868,6 +868,34 @@ function telaTreinoAmpliado(){
     '<div id="area-cartao"></div>';
 }
 
+function telaSimulado(){
+  const el = document.getElementById("tela-simulado");
+  const disponiveis = BANCO.length;
+
+  el.innerHTML =
+    '<div class="caixa">' +
+      '<h2>Simulado PMBA</h2>' +
+      '<p class="subtexto">Simulado com 80 questões selecionadas aleatoriamente do banco de estudos.</p>' +
+      '<p><b>' + disponiveis + '</b> questão(ões) disponíveis no banco.</p>' +
+      (disponiveis >= 80
+        ? '<button class="btn" onclick="iniciarSimulado80()">Iniciar simulado</button>'
+        : '<p class="subtexto">Você precisa cadastrar pelo menos 80 questões para iniciar o simulado. Atualmente existem ' + disponiveis + '.</p>') +
+    '</div>' +
+    '<div id="area-cartao"></div>';
+}
+
+function iniciarSimulado80(){
+  if(BANCO.length < 80){
+    alert("São necessárias pelo menos 80 questões cadastradas.");
+    return;
+  }
+
+  const ids = BANCO.map(q => q.id);
+  const selecionadas = embaralhar(ids).slice(0, 80);
+
+  iniciar(selecionadas);
+}
+
 function telaMaterias(){
   const el = document.getElementById("tela-materia");
   let h = '<div class="caixa"><h2>Treino por matéria</h2><p class="subtexto">Selecione uma disciplina do edital para iniciar uma bateria embaralhada.</p><select id="sel-mat">';
