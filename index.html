@@ -624,23 +624,14 @@ function embaralhar(lista){
   return copia;
 }
 
-async function ativarSessao(nome){
+function ativarSessao(nome){
   usuario = nome;
   localStorage.setItem("pmba_ultimo", nome);
-
-  dados = JSON.parse(localStorage.getItem(chave())) || {
-    hist:{},
-    sorteio:[]
-  };
-
+  dados = JSON.parse(localStorage.getItem(chave())) || {hist:{}, sorteio:[]};
   document.getElementById("tela-login").classList.add("oculto");
   document.getElementById("menu").classList.remove("oculto");
-
   mostrar("hoje");
-
-  await carregarBancoOnline();
-}  
-
+}
 function entrar(){
   const nome = document.getElementById("usuario").value.trim().toLowerCase();
   if(!nome){ alert("Digite um nome de usuário."); return; }
