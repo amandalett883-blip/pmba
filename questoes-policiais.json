@@ -1,7 +1,7 @@
 {
-  "versao": 4,
+  "versao": 2,
   "atualizado_em": "2026-12-02",
-  "observacao": "Banco completo com 80 questões autorais para estudo da PMBA Soldado, em estilo semelhante ao de provas objetivas da FCC. Não são questões oficiais nem foram extraídas de provas anteriores.",
+  "observacao": "Questões autorais para estudo, elaboradas em estilo semelhante ao de provas objetivas da FCC. Não são questões oficiais nem foram extraídas de provas anteriores.",
   "questoes": [
     {
       "id": "pmba-aut-001",
@@ -722,7 +722,14 @@
       },
       "gabarito": "C",
       "r": "A atuação policial deve respeitar a Constituição, as leis, os direitos fundamentais e os deveres funcionais. A obediência hierárquica não legitima ordem manifestamente ilegal."
-    },
+    }
+  ]
+}
+{
+  "versao": 3,
+  "atualizado_em": "2026-12-02",
+  "observacao": "Segundo lote de questões autorais para estudo, em estilo semelhante ao de provas objetivas da FCC. Não são questões oficiais nem foram extraídas de provas anteriores. IDs pmba-aut-041 a pmba-aut-080.",
+  "questoes": [
     {
       "id": "pmba-aut-041",
       "tipo": "multipla",
