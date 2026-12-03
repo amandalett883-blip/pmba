@@ -1,0 +1,337 @@
+{
+  "versao": 1,
+  "atualizado_em": "2026-12-03",
+  "observacao": "Questões autorais de Direito Militar (nível avançado). Não são questões oficiais. Confira sempre a redação vigente das leis e do edital.",
+  "questoes": [
+    {
+      "id": "DM-081",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Após a entrada em vigor da Lei nº 13.491/2017, um policial militar estadual, durante atividade de policiamento ostensivo, pratica contra um civil delito previsto exclusivamente na legislação penal comum, sem envolver crime doloso contra a vida. Analise: I. A ausência de previsão do delito na parte especial do CPM impede necessariamente sua classificação como crime militar. II. A condição funcional do agente e as circunstâncias do fato podem determinar a natureza militar do delito. III. Reconhecida a natureza militar do crime, compete ao juiz de direito do juízo militar julgá-lo singularmente. Está correto o que se afirma em:",
+      "alternativas": {
+        "A": "I, apenas.",
+        "B": "I e II, apenas.",
+        "C": "II e III, apenas.",
+        "D": "I e III, apenas.",
+        "E": "I, II e III."
+      },
+      "gabarito": "C",
+      "r": "A afirmativa I é falsa, pois a Lei nº 13.491/2017 ampliou o art. 9º, II, do CPM para alcançar delitos previstos em outras leis penais. A afirmativa II é verdadeira, especialmente diante das circunstâncias do art. 9º, II, c. A afirmativa III também é verdadeira, conforme o art. 125, § 5º, da Constituição Federal, ressalvada a competência do Tribunal do Júri.",
+      "ex": {
+        "macete": "Depois da Lei 13.491/2017, crime militar pode estar também na lei penal comum (art. 9º, II, CPM). Civil como vítima: juiz singular. Doloso contra a vida: Júri."
+      }
+    },
+    {
+      "id": "DM-082",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Um policial militar estadual pratica, em serviço, crime doloso contra a vida de um civil. A defesa sustenta que a Lei nº 13.491/2017 transferiu todos os crimes dessa natureza para a Justiça Militar. Considerando a Constituição Federal e o Código Penal Militar, assinale a alternativa correta.",
+      "alternativas": {
+        "A": "O julgamento compete ao Tribunal do Júri, pois as hipóteses excepcionais do art. 9º, § 2º, do CPM referem-se aos militares das Forças Armadas.",
+        "B": "O julgamento compete necessariamente ao Conselho Permanente de Justiça.",
+        "C": "A competência pertence ao Superior Tribunal Militar, independentemente da condição estadual do agente.",
+        "D": "O julgamento compete ao juiz militar singular porque a vítima é civil.",
+        "E": "A competência será determinada exclusivamente pelo Comandante-Geral da Polícia Militar."
+      },
+      "gabarito": "A",
+      "r": "O art. 125, § 4º, da Constituição Federal e o art. 9º, § 1º, do CPM preservam a competência do Tribunal do Júri para crimes dolosos contra a vida de civis praticados por militares estaduais. As exceções do § 2º dizem respeito aos militares das Forças Armadas em contextos legalmente especificados.",
+      "ex": {
+        "macete": "Policial militar estadual que comete doloso contra a vida de civil é julgado pelo Tribunal do Júri."
+      }
+    },
+    {
+      "id": "DM-083",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Um policial militar estadual e um civil participam conjuntamente de fato criminoso contra o patrimônio sob administração da Polícia Militar. Admitindo-se a configuração de crime militar em relação ao policial e inexistindo competência federal ou eleitoral, analise: I. O policial militar poderá ser processado pela Justiça Militar Estadual. II. O civil deverá necessariamente ser julgado pela Justiça Militar Estadual em razão da conexão. III. A competência penal da Justiça Militar Estadual não alcança civis, conforme entendimento consolidado do STJ. Assinale a alternativa correta.",
+      "alternativas": {
+        "A": "I, II e III estão corretas.",
+        "B": "Somente II está correta.",
+        "C": "Somente III está correta.",
+        "D": "Somente I e II estão corretas.",
+        "E": "Somente I e III estão corretas."
+      },
+      "gabarito": "E",
+      "r": "O art. 125, § 4º, da Constituição Federal restringe a competência penal da Justiça Militar Estadual aos militares estaduais. A Súmula 53 do STJ estabelece a competência da Justiça Comum Estadual para julgar civis acusados de crimes contra instituições militares estaduais. A conexão não modifica essa delimitação constitucional.",
+      "ex": {
+        "macete": "A Justiça Militar Estadual só julga militares estaduais. Civil vai para a Justiça Comum (Súmula 53 do STJ)."
+      }
+    },
+    {
+      "id": "DM-084",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Durante determinado contexto fático, um policial militar pratica duas infrações autônomas. Após análise das circunstâncias do art. 9º do CPM, conclui-se que uma constitui crime militar e a outra permanece classificada como crime comum de competência estadual. A defesa requer a reunião obrigatória dos processos perante a Justiça Militar. Segundo a jurisprudência do STJ, qual solução é adequada?",
+      "alternativas": {
+        "A": "Reunir obrigatoriamente ambos os processos perante a Justiça Militar.",
+        "B": "Processar o crime militar perante a Justiça Militar Estadual e o crime comum perante a Justiça Comum Estadual.",
+        "C": "Remeter ambos os processos à Justiça Federal.",
+        "D": "Atribuir o julgamento dos dois delitos ao Tribunal do Júri, independentemente da natureza das infrações.",
+        "E": "Permitir que a autoridade militar escolha livremente o órgão julgador."
+      },
+      "gabarito": "B",
+      "r": "A Súmula 90 do STJ determina a separação das competências quando o policial militar pratica simultaneamente crime militar e crime comum. O primeiro será julgado pela Justiça Militar Estadual e o segundo pela Justiça Comum. A classificação de cada delito deve considerar a redação atual do art. 9º do CPM.",
+      "ex": {
+        "macete": "Crime militar e crime comum ao mesmo tempo: dois processos, cada um na sua justiça (Súmula 90 do STJ)."
+      }
+    },
+    {
+      "id": "DM-085",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Dois policiais militares possuem a mesma graduação. Durante determinada atividade institucional, um deles exerce regularmente autoridade funcional sobre o outro. O subordinado pratica violência injustificada contra aquele que exerce o comando. A defesa sustenta a impossibilidade de enquadramento como violência contra superior porque ambos possuem a mesma graduação. Assinale a alternativa correta.",
+      "alternativas": {
+        "A": "A defesa está correta, pois a superioridade depende exclusivamente da diferença de graduação.",
+        "B": "A superioridade funcional somente existe nas Forças Armadas.",
+        "C": "A igualdade de graduação impede qualquer responsabilização penal militar.",
+        "D": "A superioridade pode decorrer da função exercida, permitindo o exame do enquadramento no art. 157 do CPM.",
+        "E": "O conceito de superior depende exclusivamente da idade dos militares."
+      },
+      "gabarito": "D",
+      "r": "O art. 24, II, do CPM, na redação dada pela Lei nº 14.688/2023, reconhece como superior o militar que exerce autoridade funcional sobre outro de igual posto ou graduação. Presentes os demais elementos do tipo penal, poderá configurar-se violência contra superior, prevista no art. 157.",
+      "ex": {
+        "macete": "Superior não é só quem tem posto ou graduação maior: a autoridade pela função também conta. Confira o texto atual do art. 24 do CPM."
+      }
+    },
+    {
+      "id": "DM-086",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Um superior determina que seu subordinado pratique ato manifestamente criminoso contra pessoa sob custódia. O subordinado compreende a ilegalidade da determinação, mas a executa alegando receio de receber avaliação funcional desfavorável. Analise: I. A obediência hierárquica não constitui justificativa automática para o cumprimento de ordem manifestamente criminosa. II. O superior poderá responder penalmente pela determinação ilícita. III. O simples receio de avaliação funcional negativa caracteriza necessariamente coação irresistível. Está correto o que se afirma em:",
+      "alternativas": {
+        "A": "I, apenas.",
+        "B": "II e III, apenas.",
+        "C": "I e II, apenas.",
+        "D": "III, apenas.",
+        "E": "I, II e III."
+      },
+      "gabarito": "C",
+      "r": "O art. 38 do CPM disciplina a coação irresistível e a obediência hierárquica. Seu § 2º admite a responsabilização do inferior quando a ordem é manifestamente criminosa ou quando existem excessos na execução. O simples temor de consequência funcional desfavorável não caracteriza automaticamente coação irresistível, devendo ainda ser considerada a restrição do art. 40 nos crimes que violam dever militar.",
+      "ex": {
+        "macete": "Ordem manifestamente criminosa não se cumpre: quem obedece também responde. Medo de avaliação ruim não é coação irresistível."
+      }
+    },
+    {
+      "id": "DM-087",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Considere duas situações hipotéticas. Na primeira, um militar sacrifica bem jurídico de valor consideravelmente inferior para afastar perigo certo e atual, não provocado por ele, inexistindo outro meio de evitá-lo e não possuindo dever legal de enfrentar o perigo. Na segunda, o militar sacrifica direito alheio de valor superior ao protegido, em circunstâncias nas quais não era razoavelmente exigível conduta diversa, preenchidos os demais requisitos legais. Qual alternativa distingue corretamente os institutos aplicáveis?",
+      "alternativas": {
+        "A": "A primeira situação pode configurar estado de necessidade justificante, enquanto a segunda pode configurar estado de necessidade exculpante.",
+        "B": "Ambas configuram necessariamente legítima defesa.",
+        "C": "A primeira exclui exclusivamente a culpabilidade e a segunda exclui necessariamente a tipicidade.",
+        "D": "O CPM não diferencia estado de necessidade justificante e exculpante.",
+        "E": "A segunda situação configura necessariamente crime impossível."
+      },
+      "gabarito": "A",
+      "r": "O CPM adota tratamento diferenciado para o estado de necessidade. O art. 43 disciplina a modalidade justificante, relacionada à exclusão do crime. O art. 39 prevê modalidade exculpante, fundada na inexigibilidade de conduta diversa, inclusive quando o direito sacrificado possui valor superior, observados os requisitos legais.",
+      "ex": {
+        "macete": "Justificante (art. 43): exclui o crime, o bem salvo vale mais. Exculpante (art. 39): afasta a culpabilidade, não se podia exigir outra conduta."
+      }
+    },
+    {
+      "id": "DM-088",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Um policial militar reage legitimamente a uma agressão injusta e atual. Após cessar completamente a agressão e inexistir perigo atual ou iminente, o militar, consciente dessa circunstância, pratica nova violência motivada exclusivamente por vingança. Considerando a teoria das causas de exclusão do crime, assinale a alternativa correta.",
+      "alternativas": {
+        "A": "A legítima defesa inicial torna lícitas todas as condutas posteriores.",
+        "B": "A segunda conduta constitui necessariamente excesso culposo.",
+        "C": "O exercício da função policial impede a responsabilização pelo excesso.",
+        "D": "A violência posterior permanece justificada enquanto o agente estiver em serviço.",
+        "E": "A conduta posterior não está abrangida pela legítima defesa, podendo gerar responsabilidade penal dolosa."
+      },
+      "gabarito": "E",
+      "r": "O art. 44 do CPM exige agressão atual ou iminente e utilização moderada dos meios necessários. Encerrada a agressão, a violência deliberadamente praticada por vingança não permanece justificada. O art. 46 prevê a punição do excesso doloso, sem prejuízo da análise da autonomia da conduta posterior.",
+      "ex": {
+        "macete": "Acabou a agressão, acabou a legítima defesa. O que vem depois por vingança é crime doloso."
+      }
+    },
+    {
+      "id": "DM-089",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Três militares reúnem-se e recusam coletivamente o cumprimento de ordem legal de superior, preenchendo os elementos do art. 149 do CPM. Nenhum deles está armado. Em outra situação, um militar isoladamente recusa ordem legal relativa a assunto de serviço. Considerando exclusivamente os elementos distintivos desses delitos, assinale a alternativa correta.",
+      "alternativas": {
+        "A": "Ambas as situações configuram necessariamente revolta.",
+        "B": "A primeira situação pode configurar motim, enquanto a segunda pode configurar recusa de obediência.",
+        "C": "A primeira situação configura deserção e a segunda configura motim.",
+        "D": "A inexistência de agentes armados impede a configuração do motim.",
+        "E": "A recusa individual de ordem legal constitui necessariamente mera transgressão disciplinar."
+      },
+      "gabarito": "B",
+      "r": "O art. 149 do CPM tipifica o motim, caracterizado pela atuação coletiva nas hipóteses previstas no dispositivo. Quando os agentes estão armados, incide a modalidade denominada revolta. A recusa individual de ordem superior relativa a assunto ou dever militar pode configurar o delito do art. 163.",
+      "ex": {
+        "macete": "Coletivo = motim. Coletivo e armado = revolta. Individual = recusa de obediência (art. 163)."
+      }
+    },
+    {
+      "id": "DM-090",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Um policial militar abandona injustificadamente o posto que lhe foi designado antes do término do serviço e permanece ausente da unidade por seis dias, retornando voluntariamente. Considerando exclusivamente os tipos penais dos arts. 187 e 195 do CPM, analise: I. A deserção ordinária exige ausência não autorizada por período superior a oito dias. II. O abandono de posto não depende do transcurso do prazo exigido para a deserção. III. O retorno voluntário antes de oito dias impede necessariamente a responsabilização por abandono de posto. Está correto o que se afirma em:",
+      "alternativas": {
+        "A": "I, II e III.",
+        "B": "II e III, apenas.",
+        "C": "III, apenas.",
+        "D": "I e II, apenas.",
+        "E": "I e III, apenas."
+      },
+      "gabarito": "D",
+      "r": "A deserção ordinária, prevista no art. 187 do CPM, exige ausência superior a oito dias. O abandono de posto, previsto no art. 195, possui elementos próprios e pode consumar-se antes desse prazo. O retorno voluntário não elimina automaticamente a responsabilidade pelo abandono anteriormente consumado.",
+      "ex": {
+        "macete": "Deserção: mais de oito dias fora. Abandono de posto não espera prazo nenhum para se consumar."
+      }
+    },
+    {
+      "id": "DM-091",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Dois militares respondem por fatos distintos. O primeiro contribuiu culposamente para a prática de peculato por terceiro e reparou integralmente o dano antes da sentença irrecorrível. O segundo apropriou-se dolosamente de valores públicos sob sua posse funcional e também restituiu integralmente os valores antes da sentença irrecorrível. Considerando a regra especial do art. 303, § 4º, do CPM, assinale a alternativa correta.",
+      "alternativas": {
+        "A": "A reparação extingue obrigatoriamente a punibilidade de ambos.",
+        "B": "A reparação não produz efeitos jurídicos em nenhuma das situações.",
+        "C": "A extinção especial da punibilidade aplica-se ao peculato culposo, não se estendendo automaticamente ao peculato doloso.",
+        "D": "Somente o autor do peculato doloso terá a punibilidade extinta.",
+        "E": "A reparação transforma ambos os delitos em infrações exclusivamente disciplinares."
+      },
+      "gabarito": "C",
+      "r": "O art. 303, § 4º, do CPM estabelece regra específica para o peculato culposo do § 3º. A reparação anterior à sentença irrecorrível extingue a punibilidade, enquanto a reparação posterior reduz a pena pela metade. Essa causa especial não se aplica automaticamente ao peculato doloso.",
+      "ex": {
+        "macete": "Reparar o dano antes da sentença extingue a punibilidade só no peculato culposo. Depois da sentença, a pena cai pela metade."
+      }
+    },
+    {
+      "id": "DM-092",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Durante um IPM, o defensor requer acesso a depoimentos e laudos periciais já formalmente incorporados aos autos e relevantes à defesa. Requer também conhecimento antecipado de diligências ainda em andamento, cuja divulgação poderia comprometer a investigação. A autoridade militar indefere integralmente ambos os pedidos com fundamento no sigilo do inquérito. À luz da Súmula Vinculante nº 14 do STF, assinale a alternativa correta.",
+      "alternativas": {
+        "A": "O defensor possui direito de acesso aos elementos já documentados e pertinentes à defesa, mas não necessariamente às diligências em andamento ainda não documentadas.",
+        "B": "O sigilo permite impedir integralmente o acesso defensivo até o julgamento definitivo.",
+        "C": "O defensor possui direito irrestrito de acompanhar previamente qualquer diligência investigativa.",
+        "D": "A Súmula Vinculante nº 14 não possui aplicação em investigações militares.",
+        "E": "Somente o investigado que estiver preso poderá ter acesso aos elementos documentados."
+      },
+      "gabarito": "A",
+      "r": "A Súmula Vinculante nº 14 do STF assegura acesso defensivo aos elementos probatórios já formalizados e relevantes ao exercício da defesa. O sigilo previsto no art. 16 do CPPM não autoriza a supressão indiscriminada dessa garantia. Diligências em andamento podem permanecer reservadas quando necessário à sua eficácia.",
+      "ex": {
+        "macete": "SV 14: a defesa vê o que já está documentado. Diligência ainda em andamento pode ficar reservada."
+      }
+    },
+    {
+      "id": "DM-093",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Em processo penal militar cuja instrução foi iniciada muito depois do julgamento do HC 127.900 pelo STF, o magistrado determina que o acusado seja interrogado antes da produção das provas testemunhais, fundamentando-se exclusivamente na sequência originalmente prevista no CPPM. A defesa impugna tempestivamente a decisão. Considerando a orientação firmada pelo Supremo Tribunal Federal, assinale a alternativa correta.",
+      "alternativas": {
+        "A": "O interrogatório inicial é obrigatório em qualquer processo penal militar.",
+        "B": "O art. 400 do CPP jamais pode ser aplicado à Justiça Militar.",
+        "C": "O interrogatório deve ocorrer necessariamente antes do recebimento da denúncia.",
+        "D": "A ordem dos atos processuais pode ser definida livremente pela autoridade investigadora.",
+        "E": "A orientação do STF determina a realização do interrogatório ao final da instrução criminal também no processo penal militar."
+      },
+      "gabarito": "E",
+      "r": "No HC 127.900, julgado em 3 de março de 2016, o Plenário do STF reconheceu a aplicação da regra do art. 400 do CPP ao processo penal militar. O interrogatório ao final da instrução amplia a possibilidade de defesa do acusado, observada a modulação temporal estabelecida no julgamento.",
+      "ex": {
+        "macete": "HC 127.900: o interrogatório é o último ato da instrução, também na Justiça Militar."
+      }
+    },
+    {
+      "id": "DM-094",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Um IPM é instaurado para investigar militar que permanece solto durante toda a apuração. Próximo ao encerramento do prazo ordinário, verifica-se a existência de exame pericial já iniciado e ainda não concluído. Após a conclusão das diligências, o encarregado entende que o fato não constitui crime. Analise: I. O prazo ordinário do IPM é de quarenta dias. II. Nas hipóteses legais, admite-se prorrogação por vinte dias pela autoridade competente. III. A conclusão pela inexistência de crime autoriza a autoridade militar a arquivar autonomamente os autos. Está correto o que se afirma em:",
+      "alternativas": {
+        "A": "I, apenas.",
+        "B": "I e II, apenas.",
+        "C": "II e III, apenas.",
+        "D": "I e III, apenas.",
+        "E": "I, II e III."
+      },
+      "gabarito": "B",
+      "r": "O art. 20 do CPPM estabelece prazo ordinário de quarenta dias para o IPM quando o indiciado está solto. O § 1º admite prorrogação por vinte dias nas circunstâncias legalmente previstas. O art. 24 impede que a autoridade militar arquive autonomamente o inquérito, mesmo quando conclui pela inexistência de crime.",
+      "ex": {
+        "macete": "IPM com indiciado solto: 40 dias, mais 20 de prorrogação. A autoridade militar não arquiva o inquérito sozinha."
+      }
+    },
+    {
+      "id": "DM-095",
+      "tipo": "multipla",
+      "ano": 2026,
+      "banca": "Autoral",
+      "prova": "PMBA Soldado — Banco autoral",
+      "m": "Direito Militar",
+      "nivel": "avancado",
+      "p": "Considere quatro situações envolvendo a Justiça Militar Estadual: I. Policial militar acusado de crime militar contra outro militar, sem hipótese especial de julgamento singular. II. Policial militar acusado de crime militar contra civil, sem envolver crime doloso contra a vida. III. Policial militar que ajuíza ação judicial contra ato disciplinar militar. IV. Policial militar acusado de crime doloso contra a vida de civil. Assinale a alternativa que apresenta, respectivamente, os órgãos competentes para julgamento em primeiro grau.",
+      "alternativas": {
+        "A": "Juiz militar singular; Conselho de Justiça; Justiça Federal; Tribunal do Júri.",
+        "B": "Conselho de Justiça; Tribunal do Júri; Justiça do Trabalho; juiz militar singular.",
+        "C": "Tribunal do Júri; Conselho de Justiça; Justiça Comum Federal; Superior Tribunal Militar.",
+        "D": "Conselho de Justiça; juiz de direito do juízo militar singularmente; juiz de direito do juízo militar singularmente; Tribunal do Júri.",
+        "E": "Conselho de Justiça; Conselho de Justiça; Conselho de Justiça; Conselho de Justiça."
+      },
+      "gabarito": "D",
+      "r": "O art. 125, §§ 4º e 5º, da Constituição Federal estabelece a distribuição de competências. O Conselho de Justiça julga os demais crimes militares. O juiz de direito do juízo militar julga singularmente crimes militares contra civis e ações judiciais contra atos disciplinares militares. Os crimes dolosos contra a vida de civis praticados por militares estaduais são julgados pelo Tribunal do Júri.",
+      "ex": {
+        "macete": "Conselho de Justiça: demais crimes militares. Juiz singular: crimes contra civis e ações contra atos disciplinares. Júri: doloso contra a vida de civil."
+      }
+    }
+  ]
+}

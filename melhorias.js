@@ -29,6 +29,25 @@
     });
   }
 
+  /* ---------- Explicações mais claras ----------
+     - Variações "É incorreto afirmar que:" / "Julgue a frase como falsa:" explicam por que o gabarito é esse.
+     - Questões sem explicação mostram um aviso útil em vez de um espaço vazio. */
+  function melhorarExplicacoes(){
+    const invertida = /^\s*(é incorreto afirmar que|julgue a frase como falsa)\s*:/i;
+    BANCO.forEach(q => {
+      if(q._explMelhorada) return;
+      q._explMelhorada = true;
+      const base = String(q.r || "").replace(/^\s*(certo|errado)\.?\s*/i, "").trim();
+      if(q.tipo !== "multipla" && invertida.test(String(q.p))){
+        q.r = q.c
+          ? "Certo. A frase depois dos dois-pontos é, de fato, falsa. " + base
+          : "Errado. A frase depois dos dois-pontos é verdadeira, então dizer que ela é incorreta ou falsa é um erro. " + base;
+      } else if(!base){
+        q.r = "Ainda não há explicação cadastrada para esta questão. Use o botão “Perguntar à IA” abaixo para entender o gabarito.";
+      }
+    });
+  }
+
   window.ativarSessao = async function(nome){
     usuario = nome;
     localStorage.setItem("pmba_ultimo", nome);
@@ -41,17 +60,34 @@
     try { await integrarBancoOnline(); }
     catch(erro){ console.error("Erro ao integrar banco:", erro); }
 
+    melhorarExplicacoes();
     migrar();
     sortearDia();
     salvar();
     mostrar("hoje");
   };
 
+  // "Hoje": ordem totalmente aleatória a cada visita; o que você acertou nos últimos 3 dias vai para o final.
   window.sortearDia = function(){
-    const novas = BANCO.filter(q => !hist(q)).map(q => q.id);
-    const resto = BANCO.filter(q => hist(q)).map(q => q.id);
-    dados.sorteio = embaralhar(novas).concat(embaralhar(resto));
+    const limite = Date.now() - 3 * 24 * 3600 * 1000;
+    const recentes = [], outras = [];
+    BANCO.forEach(q => {
+      const r = hist(q);
+      const acertouHa = r && r.ultimo === "acerto" && r.ultimoAcerto && r.ultimoAcerto > limite;
+      (acertouHa ? recentes : outras).push(q.id);
+    });
+    dados.sorteio = embaralhar(outras).concat(embaralhar(recentes));
   };
+
+  window.telaHoje = function(){
+    sortearDia();
+    document.getElementById("tela-hoje").innerHTML =
+      '<div class="caixa"><h2>Questões do dia</h2><p class="subtexto">Olá, <b>' + esc(usuario) +
+      '</b>! A ordem muda toda vez que você entra. O que você acertou nos últimos 3 dias fica para o final (' +
+      dados.sorteio.length + ' questões).</p>' +
+      '<button class="btn" onclick="iniciar(dados.sorteio, true)">Começar bateria</button></div><div id="area-cartao"></div>';
+  };
+
 
   window.telaRevisao = function(){
     const erradas = BANCO.filter(q => hist(q) && hist(q).ultimo === "erro").map(q => q.id);
@@ -76,8 +112,37 @@
   };
 
   /* ---------- 3. Simulado equilibrado + resultado por matéria ---------- */
-  const _iniciar = window.iniciar;
-  window.iniciar = function(lista){ sim = null; _iniciar(lista); };
+  /* ---------- Ordem aleatória a cada bateria ----------
+     - As questões são embaralhadas toda vez que você começa (ou mantém a ordem do "Hoje", que já vem sorteada).
+     - Nas questões de múltipla escolha, as alternativas também mudam de posição a cada bateria. */
+  function embaralharAlternativas(){
+    const fixa = /^(todas|nenhuma|ambas|(iv|i{1,3})\b)/i; // "I e II, apenas", "todas as anteriores"... mantêm a ordem
+    BANCO.forEach(q => {
+      if(q.tipo !== "multipla" || !q.alternativas) return;
+      if(!q._orig) q._orig = {alt: {...q.alternativas}, gab: q.gabarito, err: (q.ex && q.ex.erradas) ? {...q.ex.erradas} : null};
+      const o = q._orig, letras = Object.keys(o.alt);
+      if(letras.some(l => fixa.test(String(o.alt[l]).trim()))) return;
+      const ordem = embaralhar(letras); // ordem[i] = letra original que vai para a posição i
+      const novas = {}, novoErr = {};
+      letras.forEach((nl, i) => {
+        const ol = ordem[i];
+        novas[nl] = o.alt[ol];
+        if(o.err && o.err[ol] !== undefined) novoErr[nl] = o.err[ol];
+        if(ol === o.gab) q.gabarito = nl;
+      });
+      q.alternativas = novas;
+      if(q.ex && o.err) q.ex.erradas = novoErr;
+    });
+  }
+
+  window.iniciar = function(lista, manterOrdem){
+    sim = null;
+    embaralharAlternativas();
+    fila = manterOrdem ? lista.slice() : embaralhar(lista);
+    pos = 0; respondido = false; acertouAtual = false; escolhaAtual = null;
+    sessaoFeitas = 0; sessaoAcertos = 0;
+    desenharCartao();
+  };
 
   window.iniciarSimulado80 = function(){
     const grupos = {};
@@ -137,7 +202,7 @@
 
     const k = chaveQ(q);
     const r = dados.hist[k] || {acertos:0, erros:0, ultimo:null};
-    if(acertouAtual){ r.acertos++; r.ultimo = "acerto"; } else { r.erros++; r.ultimo = "erro"; }
+    if(acertouAtual){ r.acertos++; r.ultimo = "acerto"; r.ultimoAcerto = Date.now(); } else { r.erros++; r.ultimo = "erro"; }
     dados.hist[k] = r;
 
     if(!Array.isArray(dados.dias)) dados.dias = [];
@@ -198,6 +263,84 @@
       '<button class="btn cinza" onclick="zerar()">Zerar progresso</button></div>';
 
     document.getElementById("tela-painel").innerHTML = h;
+  };
+
+  /* ---------- Banco online tolerante a "dois JSONs colados" ----------
+     Se o arquivo tiver vários objetos { ... } um depois do outro, junta as questões de todos. */
+  function normalizarLista(lista){
+    lista.forEach(q => {
+      if(!q || typeof q !== "object") return;
+      const t = String(q.tipo || "").toLowerCase().replace(/[\s-]+/g, "_");
+      if(t === "multipla" || t === "multipla_escolha" || t === "múltipla" || t === "multipla_escolha_") q.tipo = "multipla";
+    });
+    return lista;
+  }
+
+  const _extrairLista = window.extrairLista;
+  window.extrairLista = function(texto){
+    try { return normalizarLista(_extrairLista(texto)); }
+    catch(erroOriginal){
+      const partes = [];
+      let prof = 0, ini = -1, emTexto = false, escape = false;
+      for(let i = 0; i < texto.length; i++){
+        const ch = texto[i];
+        if(emTexto){
+          if(escape) escape = false;
+          else if(ch === "\\") escape = true;
+          else if(ch === '"') emTexto = false;
+          continue;
+        }
+        if(ch === '"') emTexto = true;
+        else if(ch === "{"){ if(prof === 0) ini = i; prof++; }
+        else if(ch === "}"){
+          prof--;
+          if(prof === 0 && ini >= 0){ partes.push(texto.slice(ini, i + 1)); ini = -1; }
+        }
+      }
+      if(partes.length < 2) throw erroOriginal;
+      const todas = [];
+      partes.forEach(p => todas.push(..._extrairLista(p)));
+      return normalizarLista(todas);
+    }
+  };
+
+  /* ---------- Vários arquivos de questões ----------
+     Para adicionar um assunto novo, basta subir um .json na raiz do repositório e colocar o nome aqui. */
+  const ARQUIVOS_BANCO = ["questoes-policiais.json", "questoes-direito-militar.json"];
+
+  window.carregarBancoOnline = async function(){
+    const base = URL_BANCO_ONLINE.slice(0, URL_BANCO_ONLINE.lastIndexOf("/") + 1);
+    const todas = [], erros = [];
+    let usouCache = false;
+
+    for(const nome of ARQUIVOS_BANCO){
+      const principal = nome === ARQUIVOS_BANCO[0];
+      const chaveCache = principal ? CACHE_BANCO : CACHE_BANCO + "_" + nome;
+      try {
+        const resp = await fetch(base + nome + "?t=" + Date.now(), {cache: "no-store"});
+        if(!resp.ok){
+          if(resp.status === 404 && !principal) continue; // arquivo extra ainda não enviado: ignora
+          throw new Error(nome + ": o GitHub respondeu com o erro " + resp.status + ".");
+        }
+        const texto = await resp.text();
+        const lista = extrairLista(texto);
+        try { localStorage.setItem(chaveCache, texto); } catch(_){}
+        todas.push(...lista);
+      } catch(erro){
+        const motivo = (erro instanceof TypeError)
+          ? nome + ": não foi possível conectar ao GitHub (sem internet, bloqueio de rede ou extensão/antivírus)."
+          : (erro && erro.message ? (erro.message.startsWith(nome) ? erro.message : nome + ": " + erro.message) : String(erro));
+        erros.push(motivo);
+        try {
+          const cache = localStorage.getItem(chaveCache);
+          if(cache){ todas.push(...extrairLista(cache)); usouCache = true; }
+        } catch(_){}
+      }
+    }
+
+    BANCO_ONLINE = todas;
+    const origem = erros.length === 0 ? "online" : ((usouCache || todas.length) ? "cache" : "nenhuma");
+    return {questoes: todas, origem, erro: erros.length ? erros.join(" | ") : null};
   };
 
   /* ---------- 5. Atalhos não disparam com Ctrl/Alt/Cmd (Ctrl+C copiava e marcava "Certo") ---------- */
