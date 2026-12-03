@@ -638,6 +638,40 @@ BANCO.forEach((q, i) => q.id = i);
 const NOMES_MAT = [...new Set(BANCO.map(q => q.m))];
 let usuario = null, dados = null, fila = [], pos = 0, respondido = false, acertouAtual = false, escolhaAtual = null;
 let sessaoFeitas = 0, sessaoAcertos = 0;
+  async function integrarBancoOnline(){
+  const questoesOnline = await carregarBancoOnline();
+  let adicionadas = 0;
+
+  questoesOnline.forEach(oq => {
+    if(!oq.id || !oq.m || !oq.p) return;
+
+    if(BANCO.some(q => q._onlineId === oq.id)) return;
+
+    const nova = {
+      ...oq,
+      id: BANCO.length,
+      _onlineId: oq.id
+    };
+
+    if(nova.tipo === "multipla"){
+      if(!nova.alternativas || !nova.gabarito) return;
+    } else {
+      nova.c = oq.c;
+      if(typeof nova.c !== "boolean") return;
+    }
+
+    BANCO.push(nova);
+
+    if(!NOMES_MAT.includes(nova.m)){
+      NOMES_MAT.push(nova.m);
+    }
+
+    adicionadas++;
+  });
+
+  console.log("Novas questões adicionadas:", adicionadas);
+  return adicionadas;
+}
   
 async function integrarBancoOnline(){
   const questoesOnline = await carregarBancoOnline();
