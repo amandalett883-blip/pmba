@@ -688,14 +688,21 @@ function embaralhar(lista){
   return copia;
 }
 
-function ativarSessao(nome){
+async function ativarSessao(nome){
   usuario = nome;
   localStorage.setItem("pmba_ultimo", nome);
   dados = JSON.parse(localStorage.getItem(chave())) || {hist:{}, sorteio:[]};
+
   document.getElementById("tela-login").classList.add("oculto");
   document.getElementById("menu").classList.remove("oculto");
+
+  await integrarBancoOnline();
+
+  sortearDia();
+  salvar();
   mostrar("hoje");
 }
+  
 function entrar(){
   const nome = document.getElementById("usuario").value.trim().toLowerCase();
   if(!nome){ alert("Digite um nome de usuário."); return; }
