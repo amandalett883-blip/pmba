@@ -722,6 +722,7 @@ function embaralhar(lista){
   return copia;
 }
 
+
 async function ativarSessao(nome){
   usuario = nome;
   localStorage.setItem("pmba_ultimo", nome);
@@ -730,12 +731,17 @@ async function ativarSessao(nome){
   document.getElementById("tela-login").classList.add("oculto");
   document.getElementById("menu").classList.remove("oculto");
 
-  await integrarBancoOnline();
+  try {
+    await integrarBancoOnline();
+  } catch(erro) {
+    console.error("Erro ao integrar banco:", erro);
+  }
 
   sortearDia();
   salvar();
   mostrar("hoje");
 }
+
   
 function entrar(){
   const nome = document.getElementById("usuario").value.trim().toLowerCase();
