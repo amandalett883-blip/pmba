@@ -849,6 +849,25 @@ function telaTreinoPMBA(){
     '<div id="area-cartao"></div>';
 }
 
+function telaTreinoAmpliado(){
+  const el = document.getElementById("tela-ampliado");
+
+  const ids = BANCO
+    .filter(q => q.prova && !q.prova.toUpperCase().includes("PMBA"))
+    .map(q => q.id);
+
+  el.innerHTML =
+    '<div class="caixa">' +
+      '<h2>Treino Ampliado</h2>' +
+      '<p class="subtexto">Questões de outros concursos, instituições e bancas para ampliar sua preparação.</p>' +
+      '<p><b>' + ids.length + '</b> questão(ões) disponíveis.</p>' +
+      (ids.length
+        ? '<button class="btn" onclick="iniciar([' + ids.join(",") + '])">Começar treino ampliado</button>'
+        : '<p class="subtexto">Ainda não existem questões de outros concursos cadastradas no banco.</p>') +
+    '</div>' +
+    '<div id="area-cartao"></div>';
+}
+
 function telaMaterias(){
   const el = document.getElementById("tela-materia");
   let h = '<div class="caixa"><h2>Treino por matéria</h2><p class="subtexto">Selecione uma disciplina do edital para iniciar uma bateria embaralhada.</p><select id="sel-mat">';
