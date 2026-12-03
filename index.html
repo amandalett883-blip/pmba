@@ -865,16 +865,27 @@ function desenharCartao(){
   area.innerHTML = h;
 }
 
+
 function julgar(marcouCerto){
   if(respondido || pos >= fila.length) return;
+
   const q = BANCO[fila[pos]];
+
   escolhaAtual = marcouCerto;
-  acertouAtual = (marcouCerto === q.c);
+
+  if(q.tipo === "multipla"){
+    acertouAtual = (marcouCerto === q.gabarito);
+  } else {
+    acertouAtual = (marcouCerto === q.c);
+  }
+
   respondido = true;
   sessaoFeitas++;
+
   if(acertouAtual) sessaoAcertos++;
 
   const r = dados.hist[q.id] || {acertos:0, erros:0, ultimo:null};
+
   if(acertouAtual){
     r.acertos++;
     r.ultimo = "acerto";
@@ -882,10 +893,12 @@ function julgar(marcouCerto){
     r.erros++;
     r.ultimo = "erro";
   }
+
   dados.hist[q.id] = r;
   salvar();
   desenharCartao();
 }
+
 
 function proxima(){
   if(!respondido) return;
