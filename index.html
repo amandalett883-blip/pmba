@@ -2,8 +2,8 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PMBA Tático — Questões Certo ou Errado</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PMBA Tático — Questões e simulados</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -503,6 +503,35 @@ input:focus,select:focus{
   .caixa{padding:18px}
   .btn.verde,.btn.verm{flex:1 1 120px}
 }
+.cartao{white-space:pre-wrap;overflow-wrap:anywhere}
+.alternativas .btn{white-space:normal;overflow-wrap:anywhere;justify-content:flex-start}
+
+/* Ajustes responsivos: preservam o tema e o armazenamento existentes. */
+button, summary, select { touch-action: manipulation; }
+button:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.caixa, .feedback, .linha, .marca-texto { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+  header { position: relative; }
+  .topo-interno { padding: 12px max(12px, env(safe-area-inset-right)) 12px max(12px, env(safe-area-inset-left)); gap: 10px; }
+  nav { width: 100%; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 6px; }
+  nav button { min-height: 44px; padding: 6px; font-size: 13px; white-space: normal; line-height: 1.25; }
+  main { margin: 14px auto 24px; padding: 0 max(12px, env(safe-area-inset-right)) max(16px, env(safe-area-inset-bottom)) max(12px, env(safe-area-inset-left)); }
+  .caixa { padding: 16px; }
+  .cartao { display: block; text-align: left; min-height: 0; padding: 18px 14px; font-size: 17px; }
+  input, select { font-size: 16px; min-height: 48px; }
+  .btn { min-height: 48px; max-width: 100%; white-space: normal; margin: 6px 0; width: 100%; }
+  .acoes-julgamento { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .acoes-julgamento .btn { min-width: 0; }
+  .alternativas .btn { padding: 14px; line-height: 1.5; }
+  .feedback { padding: 14px; }
+  .grade { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+  .linha { flex-wrap: wrap; gap: 4px; }
+  .stat-card b { font-size: 24px; }
+  .stat-card span { font-size: 11px; }
+}
+@media (max-width: 360px) { nav { grid-template-columns: repeat(2,minmax(0,1fr)); } .caixa { padding: 12px; } }
+@media (hover: none) { .atalho-dica { display: none; } #aviso-ia { display: block; } .btn:hover, nav button:hover { transform: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
 </style>
 </head>
 <body>
@@ -512,14 +541,12 @@ input:focus,select:focus{
       <div class="escudo">PMBA</div>
       <div class="marca-texto">
         <h1>Estudos <span>PMBA</span></h1>
-        <small>Treino Tático • Certo ou Errado</small>
+        <small>Treino Tático • Certo ou Errado e A–E</small>
       </div>
     </div>
     
 <nav id="menu" class="oculto">
   <button onclick="mostrar('hoje')" id="b-hoje">Hoje</button>
-  <button onclick="mostrar('pmba')" id="b-pmba">Treino PMBA</button>
-  <button onclick="mostrar('ampliado')" id="b-ampliado">Treino ampliado</button>
   <button onclick="mostrar('simulado')" id="b-simulado">Simulado 80 questões</button>
   <button onclick="mostrar('materia')" id="b-materia">Matérias</button>
   <button onclick="mostrar('revisao')" id="b-revisao">Revisão</button>
@@ -536,7 +563,7 @@ input:focus,select:focus{
   <section id="tela-login" class="caixa">
     <h2>Acesso do Candidato</h2>
     <p class="subtexto">Digite seu nome de usuário ou matrícula. Se for o primeiro acesso, o perfil é criado automaticamente e fica salvo neste navegador.</p>
-    <input id="usuario" placeholder="Ex.: amanda_pmba" onkeydown="if(event.key==='Enter') entrar()">
+    <input id="usuario" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Ex.: amanda_pmba" onkeydown="if(event.key==='Enter') entrar()">
     <button class="btn" onclick="entrar()">Iniciar Estudos</button>
   </section>
 
@@ -562,7 +589,7 @@ let BANCO_ONLINE = [];
 function extrairLista(texto){
   let obj;
   try {
-    obj = JSON.parse(texto);
+    obj = JSON.parse(texto.replace(/^\uFEFF/, ""));
   } catch(e){
     throw new Error("o arquivo não é um JSON válido (" + e.message + "). Procure vírgula sobrando no fim de listas, aspas faltando ou comentários.");
   }
@@ -575,7 +602,7 @@ function extrairLista(texto){
 
 async function carregarBancoOnline(){
   try {
-    const resposta = await fetch(URL_BANCO_ONLINE + "?t=" + Date.now(), {cache:"no-store"});
+    const resposta = await fetch(URL_BANCO_ONLINE + "?t=" + Date.now(), {cache:"no-store", signal: AbortSignal.timeout(12000)});
 
     if(!resposta.ok){
       if(resposta.status === 404){
@@ -587,6 +614,7 @@ async function carregarBancoOnline(){
     const texto = await resposta.text();
     const lista = extrairLista(texto);
 
+    if(!lista.some(q => { try { normalizarQuestao(q); return true; } catch(_) { return false; } })) throw new Error("Banco sem questões válidas.");
     try { localStorage.setItem(CACHE_BANCO, texto); } catch(_){}
 
     BANCO_ONLINE = lista;
@@ -721,7 +749,9 @@ const BANCO = [
 ];
 
 BANCO.forEach((q, i) => q.id = i);
-const NOMES_MAT = [...new Set(BANCO.map(q => q.m))];
+const BASE_COUNT = BANCO.length;
+const NOMES_MAT = [...new Set([...BANCO.map(q => q.m), "Direito Militar"])];
+function histKey(q){ return q._onlineId === undefined ? String(q.id) : "online:" + String(q._onlineId); }
 let usuario = null, dados = null, fila = [], pos = 0, respondido = false, acertouAtual = false, escolhaAtual = null;
 let sessaoFeitas = 0, sessaoAcertos = 0;
 function hashTexto(t){
@@ -745,7 +775,7 @@ function mostrarStatusBanco(info){
   if(!el) return;
   let cls, html;
 
-  if(info.origem === "online" && info.problemas.length === 0){
+  if(info.origem === "online" && info.problemas.length === 0 && !info.repetidas){
     el.className = "aviso-banco ok oculto";
     el.innerHTML = "";
     return;
@@ -762,6 +792,7 @@ function mostrarStatusBanco(info){
     html = "<b>Não foi possível carregar o banco online.</b> Motivo: " + esc(info.erro) + " Você está estudando só com as " + BANCO.length + " questões que já vêm no site.";
   }
 
+  if(info.repetidas) html += " <b>" + info.repetidas + " duplicidade(s) bloqueada(s).</b>";
   if(info.problemas.length){
     html += "<ul>" + info.problemas.slice(0, 5).map(p => "<li>" + esc(p) + "</li>").join("") + "</ul>";
   }
@@ -770,51 +801,97 @@ function mostrarStatusBanco(info){
   el.innerHTML = html;
 }
 
+function normalizarQuestao(oq){
+  if(!oq || typeof oq !== "object" || Array.isArray(oq)) throw new Error("registro inválido");
+  if(typeof oq.m !== "string" || !oq.m.trim() || typeof oq.p !== "string" || !oq.p.trim()) throw new Error("matéria ou enunciado ausente");
+  const nova = {...oq, m:oq.m.trim(), p:oq.p.trim(), r:typeof oq.r === "string" ? oq.r : ""};
+  const tipo = String(oq.tipo || "").trim().toLowerCase();
+  if(["multipla", "multipla_escolha"].includes(tipo) || (!tipo && oq.alternativas)){
+    nova.tipo = "multipla";
+    if(!oq.alternativas || typeof oq.alternativas !== "object" || Array.isArray(oq.alternativas)) throw new Error("alternativas inválidas");
+    const alt = {};
+    for(const [k,v] of Object.entries(oq.alternativas)){
+      const letra = k.trim().toUpperCase();
+      if(!/^[A-E]$/.test(letra) || Object.hasOwn(alt,letra) || typeof v !== "string" || !v.trim()) throw new Error("alternativa inválida ou duplicada");
+      alt[letra] = v.trim();
+    }
+    if(Object.keys(alt).length !== 5) throw new Error("são necessárias cinco alternativas A–E");
+    nova.alternativas = Object.fromEntries([..."ABCDE"].map(k => [k,alt[k]]));
+    nova.gabarito = String(oq.gabarito || "").trim().toUpperCase();
+    if(!Object.hasOwn(alt,nova.gabarito)) throw new Error("gabarito inválido");
+  } else {
+    if(tipo && !["certo_errado","ce","certo_ou_errado"].includes(tipo)) throw new Error("tipo desconhecido");
+    nova.tipo = "certo_errado";
+    nova.c = lerCertoErrado(oq.c);
+    if(nova.c === null) throw new Error("campo c inválido");
+  }
+  nova.nivel = String(oq.nivel || "").trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  if(!["basico","intermediario","avancado"].includes(nova.nivel)) nova.nivel = "nao_classificado";
+  nova.prova = typeof oq.prova === "string" && oq.prova.trim() ? oq.prova.trim() : "PMBA — banco de estudos";
+  nova._onlineId = onlineId(oq);
+  return nova;
+}
+function onlineId(q){ return q.id !== undefined && q.id !== null && q.id !== "" ? String(q.id) : hashTexto(String(q.p)); }
+// Reproduz a ordem de aceitação do importador antigo, usando o cache anterior à atualização.
+let mapaLegado = null;
+try {
+  const cache = localStorage.getItem(CACHE_BANCO);
+  if(cache){
+    mapaLegado = {}; const vistos = new Set(); let i = BASE_COUNT;
+    for(const q of extrairLista(cache)){
+      if(!q || typeof q !== "object" || !q.m || !q.p) continue;
+      const id = q.id !== undefined && q.id !== null && q.id !== "" ? q.id : hashTexto(String(q.p));
+      if(vistos.has(id)) continue;
+      if(q.tipo === "multipla" ? (!q.alternativas || typeof q.alternativas !== "object" || !q.gabarito) : lerCertoErrado(q.c) === null) continue;
+      vistos.add(id); mapaLegado[i++] = "online:" + String(id);
+    }
+  }
+} catch(_) { mapaLegado = null; }
+function migrarHistorico(){
+  if(dados.versaoHist === 2) return;
+  try { localStorage.setItem(chave()+"_backup_antes_v2", JSON.stringify(dados)); } catch(_){}
+  let pendentes = 0;
+  for(const k of Object.keys(dados.hist)){
+    if(!/^\d+$/.test(k) || Number(k) < BASE_COUNT) continue;
+    const destino = mapaLegado && mapaLegado[k];
+    if(destino && !Object.hasOwn(dados.hist,destino)) { dados.hist[destino] = dados.hist[k]; delete dados.hist[k]; }
+    else pendentes++;
+  }
+  dados.versaoHist = 2;
+  dados.histPendentes = pendentes;
+}
+// Comparação conservadora: mantém acentos, sinais matemáticos e pontuação.
+function textoComparavel(t){
+  return String(t ?? "").normalize("NFC").toLocaleLowerCase("pt-BR").replace(/\s+/gu," ").trim();
+}
+function chaveConteudo(q){
+  const multipla = ["multipla", "multipla_escolha"].includes(q.tipo);
+  const partes = [multipla ? "multipla" : "ce", textoComparavel(q.p)];
+  if(multipla) partes.push(Object.values(q.alternativas || {}).map(textoComparavel).sort());
+  return JSON.stringify(partes);
+}
 async function integrarBancoOnline(){
   const res = await carregarBancoOnline();
   const jaTem = new Set(BANCO.filter(q => q._onlineId !== undefined).map(q => q._onlineId));
+  const conteudos = new Set(BANCO.map(chaveConteudo));
   let adicionadas = 0, ignoradas = 0, repetidas = 0;
   const problemas = [];
-
   res.questoes.forEach((oq, idx) => {
-    const ref = "Questão " + (idx + 1) + " do JSON";
-
-    if(!oq || typeof oq !== "object"){ ignoradas++; problemas.push(ref + ": não é um objeto."); return; }
-    if(!oq.m || !oq.p){ ignoradas++; problemas.push(ref + ': faltam os campos "m" (matéria) e/ou "p" (enunciado).'); return; }
-
-    const idOnline = (oq.id !== undefined && oq.id !== null && oq.id !== "") ? oq.id : hashTexto(String(oq.p));
-
-    // Evita adicionar a mesma questão duas vezes
-    if(jaTem.has(idOnline)){ repetidas++; return; }
-
-    const nova = { ...oq, id: BANCO.length, _onlineId: idOnline };
-
-    if(nova.tipo === "multipla"){
-      if(!nova.alternativas || typeof nova.alternativas !== "object" || !nova.gabarito){
-        ignoradas++; problemas.push(ref + ': múltipla escolha precisa de "alternativas" e "gabarito".'); return;
-      }
-      nova.gabarito = String(nova.gabarito).toUpperCase();
-    } else {
-      const c = lerCertoErrado(oq.c);
-      if(c === null){
-        ignoradas++; problemas.push(ref + ': o campo "c" precisa ser true ou false.'); return;
-      }
-      nova.c = c;
-      if(nova.r === undefined) nova.r = "";
-    }
-
-    BANCO.push(nova);
-    jaTem.add(idOnline);
-    if(!NOMES_MAT.includes(nova.m)) NOMES_MAT.push(nova.m);
-    adicionadas++;
+    try {
+      const nova = normalizarQuestao(oq);
+      const conteudo = chaveConteudo(nova);
+      if(jaTem.has(nova._onlineId)){ repetidas++; return; }
+      jaTem.add(nova._onlineId);
+      if(conteudos.has(conteudo)){ repetidas++; return; }
+      nova.id = BANCO.length;
+      BANCO.push(nova); conteudos.add(conteudo);
+      if(!NOMES_MAT.includes(nova.m)) NOMES_MAT.push(nova.m);
+      adicionadas++;
+    } catch(e){ ignoradas++; problemas.push("Questão " + (idx+1) + ": " + e.message); }
   });
-
-  console.log("Novas questões adicionadas:", adicionadas, "| ignoradas:", ignoradas, "| já existentes:", repetidas);
-  const info = { origem: res.origem, erro: res.erro, adicionadas, ignoradas, repetidas, problemas };
-  mostrarStatusBanco(info);
-  return info;
+  const info = {origem:res.origem, erro:res.erro, adicionadas, ignoradas, repetidas, problemas};
+  mostrarStatusBanco(info); return info;
 }
-
 
 function esc(t){
   return String(t == null ? "" : t)
@@ -847,7 +924,10 @@ function embaralhar(lista){
 async function ativarSessao(nome){
   usuario = nome;
   localStorage.setItem("pmba_ultimo", nome);
-  dados = JSON.parse(localStorage.getItem(chave())) || {hist:{}, sorteio:[]};
+  try { dados = JSON.parse(localStorage.getItem(chave())) || {hist:{}, sorteio:[]}; } catch(_) { alert("Histórico inválido. Faça backup dos dados do navegador antes de continuar."); usuario = null; return; }
+  if(!dados.hist || typeof dados.hist !== "object" || Array.isArray(dados.hist)){ alert("Histórico inválido."); usuario = null; return; }
+  migrarHistorico();
+  fila = [];
 
   document.getElementById("tela-login").classList.add("oculto");
   document.getElementById("menu").classList.remove("oculto");
@@ -881,6 +961,7 @@ function sair(){
 
 
 function mostrar(tela){
+  fila = []; pos = 0; respondido = false;
   const telas = [
     "hoje",
     "pmba",
@@ -917,9 +998,16 @@ function mostrar(tela){
 
 function sortearDia(){
   const ids = BANCO.map(q => q.id);
-  const novas = ids.filter(i => !dados.hist[i]);
-  const resto = ids.filter(i => dados.hist[i]);
+  const novas = ids.filter(i => !dados.hist[histKey(BANCO[i])]);
+  const resto = ids.filter(i => dados.hist[histKey(BANCO[i])]);
   dados.sorteio = embaralhar(novas).concat(embaralhar(resto));
+}
+
+function rolarQuestaoMobile(alvo){
+  if(!window.matchMedia("(max-width: 760px)").matches) return;
+  const tela = telaQuestaoAtiva();
+  const el = tela && tela.querySelector(alvo);
+  if(el) el.scrollIntoView({block:"start", behavior:"instant"});
 }
 
 function iniciar(lista){
@@ -931,19 +1019,20 @@ function iniciar(lista){
   sessaoFeitas = 0;
   sessaoAcertos = 0;
   desenharCartao();
+  rolarQuestaoMobile("#area-cartao");
 }
 
 function telaHoje(){
   sortearDia();
   const el = document.getElementById("tela-hoje");
-  el.innerHTML = '<div class="caixa"><h2>Questões do dia</h2><p class="subtexto">Olá, <b>' + esc(usuario) + '</b>! Julgue cada afirmação como <b>Certo</b> ou <b>Errado</b> (' + dados.sorteio.length + ' questões embaralhadas).</p><button class="btn" onclick="iniciar(dados.sorteio)">Começar bateria</button></div><div id="area-cartao"></div>';
+  el.innerHTML = '<div class="caixa"><h2>Questões do dia</h2><p class="subtexto">Olá, <b>' + esc(usuario) + '</b>! Responda questões de <b>Certo ou Errado</b> e <b>múltipla escolha</b> (' + dados.sorteio.length + ' questões embaralhadas).</p><button class="btn" onclick="iniciar(dados.sorteio)">Começar bateria</button></div><div id="area-cartao"></div>';
 }
 
 function telaTreinoPMBA(){
   const el = document.getElementById("tela-pmba");
 
   const ids = BANCO
-    .filter(q => q.prova && q.prova.toUpperCase().includes("PMBA"))
+    .filter(q => !q.prova || q.prova.toUpperCase().includes("PMBA"))
     .map(q => q.id);
 
   el.innerHTML =
@@ -1002,19 +1091,30 @@ function iniciarSimulado80(){
 
 function telaMaterias(){
   const el = document.getElementById("tela-materia");
-  let h = '<div class="caixa"><h2>Treino por matéria</h2><p class="subtexto">Selecione uma disciplina do edital para iniciar uma bateria embaralhada.</p><select id="sel-mat">';
-  NOMES_MAT.forEach(m => h += '<option>' + esc(m) + '</option>');
-  h += '</select><button class="btn" onclick="estudarMateria()">Estudar matéria</button></div><div id="area-cartao"></div>';
+  let h = '<div class="caixa"><h2>Treino por matéria</h2><p class="subtexto">Configure sua bateria de questões.</p><label for="sel-mat">Disciplina</label><select id="sel-mat"><option value="">Todas as matérias</option>';
+  NOMES_MAT.filter(m => m.trim().toLowerCase() !== "direito militar").forEach(m => h += '<option>' + esc(m) + '</option>');
+  h += '</select><label for="sel-tipo">Formato</label><select id="sel-tipo"><option value="">Todos</option><option value="certo_errado">Certo ou Errado</option><option value="multipla">Alternativas A–E</option></select>';
+  h += '<label for="sel-qtd">Quantidade</label><select id="sel-qtd"><option value="10">10</option><option value="20" selected>20</option><option value="40">40</option><option value="80">80</option><option value="0">Todas</option></select><p id="filtro-info" class="subtexto" aria-live="polite"></p><button class="btn" onclick="estudarMateria()">Começar treino</button></div><div id="area-cartao"></div>';
   el.innerHTML = h;
+  ["sel-mat","sel-tipo","sel-qtd"].forEach(id => document.getElementById(id).addEventListener("change", atualizarFiltro));
+  atualizarFiltro();
 }
-
+function questoesFiltradas(){
+  const m = document.getElementById("sel-mat").value, t = document.getElementById("sel-tipo").value;
+  return BANCO.filter(q => (!m || q.m === m) && (!t || (q.tipo || "certo_errado") === t)).map(q => q.id);
+}
+function atualizarFiltro(){
+  document.getElementById("filtro-info").textContent = questoesFiltradas().length + " questões disponíveis com estes filtros.";
+}
 function estudarMateria(){
-  const m = document.getElementById("sel-mat").value;
-  iniciar(BANCO.filter(q => q.m === m).map(q => q.id));
+  const ids = embaralhar(questoesFiltradas());
+  const qtd = Number(document.getElementById("sel-qtd").value);
+  if(!ids.length){ alert("Nenhuma questão disponível com estes filtros."); return; }
+  iniciar(qtd ? ids.slice(0,qtd) : ids);
 }
 
 function telaRevisao(){
-  const erradas = BANCO.filter(q => dados.hist[q.id] && dados.hist[q.id].ultimo === "erro").map(q => q.id);
+  const erradas = BANCO.filter(q => dados.hist[histKey(q)] && dados.hist[histKey(q)].ultimo === "erro").map(q => q.id);
   const el = document.getElementById("tela-revisao");
   el.innerHTML = '<div class="caixa"><h2>Revisão de erros</h2><p class="subtexto">Você tem <b>' + erradas.length + '</b> questão(ões) pendente(s) de revisão. Elas saem da fila assim que você acerta.</p>' + (erradas.length ? '<button class="btn" onclick="iniciar([' + erradas.join(',') + '])">Revisar agora</button>' : '') + '</div><div id="area-cartao"></div>';
 }
@@ -1043,7 +1143,7 @@ function desenharCartao(){
   const resumoBateria = sessaoFeitas ? ' • Bateria: ' + sessaoAcertos + '/' + sessaoFeitas : '';
 
   let h = '<div class="caixa">';
-  h += '<div class="meta-topo"><span class="tag">' + esc(q.m) + '</span><span class="contador">Questão ' + (pos+1) + ' de ' + fila.length + resumoBateria + '</span></div>';
+  h += '<div class="meta-topo"><span class="tag">' + esc(q.m) + (q.nivel && q.nivel !== 'nao_classificado' ? ' • ' + esc(q.nivel) : '') + '</span><span class="contador">Questão ' + (pos+1) + ' de ' + fila.length + resumoBateria + '</span></div>';
   h += '<div class="trilha-progresso"><div style="width:' + pctTrilha + '%"></div></div>';
   h += '<div class="cartao">' + esc(q.p) + '</div>';
 
@@ -1097,7 +1197,7 @@ function julgar(marcouCerto){
 
   if(acertouAtual) sessaoAcertos++;
 
-  const r = dados.hist[q.id] || {acertos:0, erros:0, ultimo:null};
+  const r = dados.hist[histKey(q)] || {acertos:0, erros:0, ultimo:null};
 
   if(acertouAtual){
     r.acertos++;
@@ -1107,9 +1207,10 @@ function julgar(marcouCerto){
     r.ultimo = "erro";
   }
 
-  dados.hist[q.id] = r;
+  dados.hist[histKey(q)] = r;
   salvar();
   desenharCartao();
+  rolarQuestaoMobile(".feedback");
 }
 
 
@@ -1192,6 +1293,7 @@ function proxima(){
   acertouAtual = false;
   escolhaAtual = null;
   desenharCartao();
+  rolarQuestaoMobile("#area-cartao");
 }
 
 function telaPainel(){
@@ -1208,10 +1310,14 @@ function telaPainel(){
   h += '<div class="stat-card"><b>' + pct + '%</b><span>Aproveitamento</span></div>';
   h += '</div></div>';
 
+  const chavesAtivas = new Set(BANCO.map(histKey));
+  const historicosOcultos = Object.keys(dados.hist).filter(k => !chavesAtivas.has(k)).length;
+  if(historicosOcultos) h += '<div class="caixa"><p class="subtexto">' + historicosOcultos + ' registro(s) de questões indisponíveis ou duplicadas continuam preservados no total geral e no backup.</p></div>';
+  if(dados.histPendentes) h += '<div class="caixa"><p class="subtexto">Há registros antigos preservados no total geral, mas sem associação segura a uma questão. Exporte seu backup.</p></div>';
   h += '<div class="caixa"><h3>Aproveitamento por matéria</h3>';
   NOMES_MAT.forEach(m => {
     let a = 0, e = 0;
-    BANCO.filter(q => q.m === m).forEach(q => { const r = dados.hist[q.id]; if(r){ a += r.acertos; e += r.erros; } });
+    BANCO.filter(q => q.m === m).forEach(q => { const r = dados.hist[histKey(q)]; if(r){ a += r.acertos; e += r.erros; } });
     const t = a + e, p = t ? Math.round(a*100/t) : 0;
     h += '<div class="linha"><span>' + esc(m) + '</span><small>' + a + ' acertos • ' + e + ' erros (' + p + '%)</small></div>';
     h += '<div class="barra"><div style="width:' + p + '%"></div></div>';
@@ -1246,7 +1352,10 @@ function importar(ev){
     try{
       const obj = JSON.parse(leitor.result);
       if(!obj.dados || typeof obj.dados.hist !== "object"){ alert("Arquivo inválido."); return; }
+      if(Array.isArray(obj.dados.hist) || !obj.dados.hist || !Object.values(obj.dados.hist).every(r => r && Number.isFinite(r.acertos) && Number.isFinite(r.erros) && r.acertos >= 0 && r.erros >= 0)){ alert("Histórico inválido."); return; }
+      if(!confirm("Substituir o progresso atual pelo backup?")) return;
       dados = obj.dados;
+      migrarHistorico();
       salvar();
       alert("Progresso restaurado com sucesso!");
       telaPainel();
@@ -1259,7 +1368,7 @@ function importar(ev){
 
 function zerar(){
   if(confirm("Tem certeza? Isso apaga todo o seu progresso.")){
-    dados = {hist:{}, sorteio:[]};
+    dados = {hist:{}, sorteio:[], versaoHist:2};
     salvar();
     telaPainel();
   }
@@ -1295,6 +1404,6 @@ window.onload = () => {
   if(u) ativarSessao(u);
 };
 </script>
+  <!-- Funcionalidades principais incorporadas neste arquivo; script externo desativado para evitar conflitos. -->
 </body>
 </html>
-
